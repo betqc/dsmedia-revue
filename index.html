@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La revue de 6 h</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,650&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbf9,#121316);--paper:light-dark(#ffffff,#181a1f);
+--ink:light-dark(#17181b,#ecebe7);--soft:light-dark(#55575d,#a9abb2);
+--line:light-dark(#e3e2dd,#2a2d34);--blue:light-dark(#1b3fae,#9db2ff);
+--head:light-dark(#13246b,#0c1330);--headink:#f4f3ee;--sun:#ffb547}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Libre Franklin",-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(5vw,18px)}
+header{background:var(--head);color:var(--headink);position:relative;overflow:hidden}
+header .wrap{position:relative;padding-top:30px;padding-bottom:26px}
+.horizon{position:absolute;right:-20px;bottom:0;width:min(62%,420px);height:100%;pointer-events:none}
+.mast{font:650 15px/1 "Libre Franklin",sans-serif;letter-spacing:.01em;opacity:.8;margin:0 0 14px}
+h1{font:650 clamp(32px,8vw,48px)/1.05 "Newsreader",Georgia,serif;margin:0;text-wrap:balance;max-width:14ch;position:relative}
+.meta{margin:12px 0 0;font-size:14px;opacity:.75;position:relative}
+nav.eds{display:flex;gap:8px;overflow-x:auto;padding:14px max(5vw,18px);max-width:720px;margin:0 auto;scrollbar-width:none}
+nav.eds::-webkit-scrollbar{display:none}
+nav.eds[hidden]{display:none}
+article p b{font-weight:700}
+nav.eds a{flex:none;text-decoration:none;font-size:14px;padding:10px 14px;min-height:44px;display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;color:var(--soft);background:var(--paper)}
+nav.eds a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav.eds a:focus-visible,.src a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+main{padding-bottom:48px}
+section{margin-top:26px}
+h2.rub{font:700 15px/1 "Libre Franklin",sans-serif;color:var(--blue);margin:0;padding:0 0 10px;border-bottom:2px solid var(--ink)}
+article{padding:20px 0 22px;border-bottom:1px solid var(--line)}
+article:last-child{border-bottom:0}
+h3{font:650 clamp(22px,5.4vw,26px)/1.18 "Newsreader",Georgia,serif;margin:0 0 10px;text-wrap:balance}
+article p{margin:0 0 10px;max-width:68ch}
+article p.sub{font-weight:500}
+.src{font-size:14px;color:var(--soft);margin-top:4px}
+.src a{text-underline-offset:3px;text-decoration-color:var(--line);padding:6px 0;display:inline-block}
+.note{font-size:14px;color:var(--soft);border-left:3px solid var(--blue);padding:4px 0 4px 12px;margin:22px 0 0}
+footer{font-size:13px;color:var(--soft);padding:22px 0 40px;border-top:1px solid var(--line)}
+.empty{padding:40px 0;color:var(--soft)}
+.jump{position:relative;display:inline-flex;align-items:center;gap:8px;margin:16px 0 0;min-height:44px;padding:10px 16px;border-radius:999px;background:rgba(244,243,238,.12);border:1px solid rgba(244,243,238,.35);color:var(--headink);font:500 14px/1 "Libre Franklin",sans-serif;text-decoration:none}
+.jump:hover{background:rgba(244,243,238,.2)}
+.jump:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.jump[hidden]{display:none}
+section{scroll-margin-top:12px}
+@media(prefers-reduced-motion:no-preference){.sunrise{animation:rise 1.6s ease-out both}@keyframes rise{from{transform:translateY(26px);opacity:0}to{transform:none;opacity:1}}}
+</style>
+</head>
+<body>
+<header>
+  <svg class="horizon" viewBox="0 0 420 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+    <defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd27a"/><stop offset=".55" stop-color="#ffb547"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient></defs>
+    <g class="sunrise"><circle cx="270" cy="168" r="92" fill="url(#g)" opacity=".28"/><circle cx="270" cy="168" r="44" fill="#ffb547"/></g>
+    <rect x="0" y="168" width="420" height="40" fill="var(--head)"/>
+    <path d="M0 168 C60 160 110 172 170 166 S290 158 340 166 S400 170 420 166" fill="none" stroke="#f4f3ee" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M40 182 H140 M200 186 H330 M90 194 H250" stroke="#f4f3ee" stroke-opacity=".22" stroke-width="1.2" stroke-linecap="round"/>
+  </svg>
+  <div class="wrap">
+    <p class="mast">La revue de 6 h</p>
+    <h1 id="date">Revue du matin</h1>
+    <p class="meta" id="meta"></p>
+    <a class="jump" id="jump" href="#" hidden>Aller aux médias sociaux <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<nav class="eds" id="eds" aria-label="Éditions"></nav>
+<main class="wrap" id="main"></main>
+<div class="wrap"><footer>Mise à jour chaque matin avant 6 h, heure de l'Est. Chaque nouvelle renvoie à l'article d'où viennent les faits. Les sept dernières éditions restent consultables.</footer></div>
+<script>
+{
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '';
+  const main = document.getElementById('main');
+  const nav = document.getElementById('eds');
+  let eds = [];
+
+  const render = () => {
+    const want = location.hash.replace(/^#e-/, '');
+    const ed = eds.find(e => e.id === want) || eds[0];
+    if (!ed) { main.innerHTML = '<p class="empty">La première édition arrive demain matin, avant 6 h.</p>'; return; }
+    document.getElementById('date').textContent = ed.jour;
+    document.getElementById('meta').textContent = 'Préparée à ' + ed.heure + ', heure de l’Est';
+    nav.innerHTML = eds.length > 1 ? eds.map(e =>
+      '<a href="#e-' + esc(e.id) + '"' + (e === ed ? ' aria-current="page"' : '') + '>' + esc(e.court || e.id) + '</a>').join('') : '';
+    nav.hidden = eds.length < 2;
+    document.getElementById('jump').hidden = !(ed.rubriques || []).some(r => r.nom === 'Médias sociaux');
+    main.innerHTML = (ed.rubriques || []).map(r => '<section' + (r.nom === 'Médias sociaux' ? ' id="medias-sociaux"' : '') + '><h2 class="rub">' + esc(r.nom) + '</h2>' +
+        (r.items || []).map(it => '<article><h3>' + esc(it.titre) + '</h3>' +
+          (it.paras || []).map(p => typeof p === 'string' ? '<p>' + esc(p) + '</p>' : '<p>' + (p.etiquette ? '<b>' + esc(p.etiquette) + '.</b> ' : '') + esc(p.texte) + '</p>').join('') +
+          '<div class="src">' + (it.sources || []).filter(s => safeUrl(s.url)).map(s =>
+            '<a href="' + safeUrl(s.url) + '" target="_blank" rel="noopener">' + esc(s.nom) + '</a>').join(' · ') +
+          '</div></article>').join('') + '</section>').join('');
+    window.scrollTo(0, 0);
+  };
+  window.addEventListener('hashchange', render);
+  document.getElementById('jump').addEventListener('click', e => {
+    e.preventDefault();
+    const s = document.getElementById('medias-sociaux');
+    if (s) s.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+  });
+  fetch('revue.json?v=' + Date.now(), {cache: 'no-store'})
+    .then(r => r.ok ? r.json() : {editions: []})
+    .catch(() => ({editions: []}))
+    .then(d => { eds = (d.editions || []).slice(0, 7); render(); });
+}
+</script>
+</body>
+</html>

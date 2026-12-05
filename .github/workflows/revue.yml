@@ -1,0 +1,82 @@
+# La revue de 6 h de Seb (DS Média), sur les crédits API de son forfait Ultra plutôt que sur son forfait Claude.
+# Chaque matin vers 4 h 13 (heure de l'Est), Claude Code (Opus) suit CONSIGNES.md, écrit edition.json,
+# le robot la valide (outils/valider.py), l'ajoute en tête de revue.json (7 éditions) et publie la page sur GitHub Pages.
+# GitHub retarde souvent les déclencheurs planifiés (40 à 60 minutes observés sur betqc-data) : d'où le départ à 4 h 13.
+# Plafond de dépense par passage : --max-budget-usd. Coût de chaque passage : couts.csv.
+# Pour l'arrêter : onglet Actions, « Revue de 6 h », « Disable workflow ».
+name: Revue de 6 h
+
+on:
+  schedule:
+    - cron: "13 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["CONSIGNES.md", ".github/workflows/revue.yml", "outils/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: revue
+  cancel-in-progress: false
+
+jobs:
+  revue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: Rédaction (Claude Code, Opus)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          AUJ="$(TZ=America/Toronto date '+%Y-%m-%d, %H h %M')"
+          claude -p "Nous sommes le ${AUJ} (heure de Toronto). Lis CONSIGNES.md et suis-le au complet." \
+            --model claude-opus-5-5 \
+            --allowedTools "WebSearch" "WebFetch" "Read" "Write" "Edit" "Bash(python3 outils/valider.py:*)" \
+            --max-budget-usd 4 \
+            --output-format json > passage.json || true
+          tail -c 600 passage.json || true
+      - name: Validation et fusion
+        run: |
+          test -f edition.json || { echo "Aucune édition produite"; exit 1; }
+          python3 outils/valider.py edition.json --fusionner revue.json
+      - name: Coût et dépôt
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, datetime, os
+          try:
+              d = json.load(open("passage.json"))
+          except Exception:
+              d = {}
+          ligne = f"{datetime.date.today().isoformat()},{d.get('total_cost_usd','')},{d.get('num_turns','')},{'ok' if os.path.exists('edition.json') else 'echec'}\n"
+          neuf = not os.path.exists("couts.csv")
+          with open("couts.csv", "a") as f:
+              if neuf:
+                  f.write("date,cout_usd,tours,etat\n")
+              f.write(ligne)
+          PY
+          rm -f edition.json passage.json
+          git config user.name "dsmedia-revue"
+          git config user.email "dsmedia-revue@users.noreply.github.com"
+          git add revue.json couts.csv
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Revue du $(TZ=America/Toronto date +%F)"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
