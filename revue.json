@@ -1,1 +1,196 @@
-{"editions": []}
+{
+ "editions": [
+  {
+   "id": "2026-12-05",
+   "jour": "Samedi 5 décembre 2026",
+   "court": "Sam. 5 déc.",
+   "heure": "18 h 24",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "La Russie a lancé des frappes de missiles et de drones de vendredi soir à samedi, qui ont fait au moins 12 morts, notamment à Kyiv, à Kaniv, à Zaporijjia et à Rivne. Selon Volodymyr Zelensky, Moscou a tiré 25 missiles de croisière, tous abattus, et 123 drones à longue portée, en plus de missiles balistiques que l'Ukraine n'a pas les moyens d'intercepter. À Kaniv, un barrage qui porte la seule route de la ville au-dessus du Dniepr a été endommagé et fermé. Vendredi, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'Ukraine, l'UE et l'OTAN ont demandé à Moscou de fixer une date pour des négociations; le Kremlin juge la participation européenne « très problématique ». Samedi, la cheffe du MI6, Blaise Metreweli, a estimé à plus de 600 000 le nombre de soldats russes tués depuis le début de l'invasion."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "La guerre entre les États-Unis et l'Iran se poursuit sans fin en vue. Un F-16 américain s'est abîmé vendredi près du détroit d'Ormuz; le pilote a été secouru et la cause fait l'objet d'une enquête, selon le commandement américain, tandis que l'Iran affirme que l'appareil a été abattu par un autre F-16 américain. Samedi, les Gardiens de la révolution ont dit avoir saisi un navire américain sans équipage et affirment que cinq pétroliers brûlent dans le détroit, ce qui n'a pas été confirmé de façon indépendante. Au Forum de Doha, le ministre iranien des Affaires étrangères, Abbas Araghchi, a dit que la suite des négociations dépend de Washington et que la proposition iranienne tient toujours."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Le cessez-le-feu entre Israël et le Hamas tient depuis plus d'un an, mais les conditions de vie se détériorent avec les pluies d'hiver. Douze camps de déplacés ont été inondés pendant la nuit, touchant plus de 4000 personnes, et des dizaines de milliers de tentes ont été inondées cette semaine. L'OMS rapporte 570 cas de méningite depuis la mi-octobre, quatre fois plus que l'an dernier à pareille date, surtout chez des bébés de moins d'un an."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Al Jazeera (Ukraine)",
+         "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+        },
+        {
+         "nom": "Radio-Canada (MI6)",
+         "url": "https://ici.radio-canada.ca/article/info/2305294/plus-600000-soldats-russes-tues-ukraine-cheffe-mi6"
+        },
+        {
+         "nom": "Radio-Canada (négociations)",
+         "url": "https://ici.radio-canada.ca/article/info/2305118/russie-ukraine-conflit-royaume-uni-france-europe"
+        },
+        {
+         "nom": "Al Jazeera (F-16)",
+         "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+        },
+        {
+         "nom": "Noovo Info / AP (Iran)",
+         "url": "https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/la-situation-reste-instable-concernant-la-guerre-avec-les-etats-unis-selon-liran/"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease"
+        }
+       ]
+      },
+      {
+       "titre": "Attaque meurtrière à la mine Reko Diq de Barrick au Pakistan",
+       "paras": [
+        "Une attaque armée avec prise d'otages a frappé vendredi soir le site minier de Reko Diq, au Baloutchistan, exploité par la minière canadienne Barrick. Le bilan fait état de trois étrangers tués (un Australien et deux Sud-Africains), de cinq civils pakistanais et d'un soldat, en plus de 14 blessés. Le Front de libération du Baloutchistan a revendiqué l'attaque, et l'armée a évacué plus de 1000 employés. Barrick détient 50 % du projet et avait annoncé en avril un réexamen en raison des risques pour la sécurité."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305252/pakistan-mine-attaque-canada-barrick"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Le chômage recule à 6,4 % au Canada et à 5,3 % au Québec",
+       "paras": [
+        "Le Canada a créé 24 000 emplois en novembre, ce qui met fin à trois mois de pertes, selon Statistique Canada. Le taux de chômage a reculé de 0,3 point à 6,4 %, surtout parce que moins de gens cherchaient un emploi. Au Québec, l'emploi a augmenté de 16 000 et le taux de chômage a baissé à 5,3 %, mais la province compte 89 000 emplois de moins qu'il y a un an. Le salaire horaire moyen a progressé de 2,4 % sur un an au pays. La Banque du Canada annonce sa prochaine décision sur les taux le 9 décembre."
+       ],
+       "sources": [
+        {
+         "nom": "Statistique Canada",
+         "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-fra.htm"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305006/taux-chomage-enquete-population-active-novembre"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Québec crée une cellule de crise contre les féminicides",
+       "paras": [
+        "Le gouvernement péquiste met sur pied une cellule de crise pour lutter contre les féminicides, dirigée par la ministre de la Condition féminine, Elsie Lefebvre, avec les ministres de la Justice et de la Sécurité publique. Plus de 20 féminicides présumés ont été recensés au Québec depuis le début de l'année. La cellule se réunira tous les trois mois à partir de cet hiver et invitera des groupes de la société civile. Elle n'obtient pas de budget supplémentaire; le gouvernement rappelle ses promesses de 70 à 80 places d'hébergement de plus et de 800 policiers additionnels."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada / La Presse canadienne",
+         "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
+        }
+       ]
+      },
+      {
+       "titre": "Le PQ veut prolonger de deux ans le moratoire sur les évictions",
+       "paras": [
+        "La ministre de l'Habitation, Elsie Lefebvre, a déposé le projet de loi 2, qui prolongerait de deux ans le moratoire interdisant d'évincer un locataire pour subdiviser, agrandir ou changer l'affectation d'un logement. Le moratoire, en vigueur depuis juin 2024, devait prendre fin à l'été 2027. Comme les avis d'éviction pour les baux du 30 juin 2027 doivent être envoyés avant le 31 décembre, la ministre vise une adoption avant Noël; selon elle, le projet de loi annulerait les avis déjà reçus. Québec solidaire a déposé jeudi son propre projet de loi, qui ajoute une trêve hivernale."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada / La Presse canadienne",
+         "url": "https://ici.radio-canada.ca/article/info/2305057/moratoire-evictions-prolongation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Boissons énergisantes interdites aux moins de 16 ans dès vendredi",
+       "paras": [
+        "À partir du 11 décembre, la vente de boissons énergisantes aux moins de 16 ans sera interdite partout au Québec, une première au Canada. La loi vise les boissons qui contiennent au moins 150 mg de caféine par litre avec d'autres ingrédients comme la taurine; le café et le thé sont exclus. Les amendes vont de 500 $ à 1500 $ pour un employé fautif et de 2500 $ à 15 000 $ pour un commerce, alors que le jeune qui achète risque 100 $. Les associations de détaillants réclament une liste officielle des produits visés et une campagne d'information du gouvernement."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305316/boisson-energisante-quebec-commerces"
+        },
+        {
+         "nom": "Gouvernement du Québec",
+         "url": "https://www.quebec.ca/sante/alimentation/saines-habitudes-alimentaires/boissons-energisantes/loi-boissons-energisantes"
+        }
+       ]
+      },
+      {
+       "titre": "Le Canadien met fin à sa série de six défaites",
+       "paras": [
+        "Le Canadien a battu les Panthers de la Floride 4 à 2 samedi après-midi au Centre Bell. Nick Suzuki a marqué le but gagnant en avantage numérique en troisième période, et Oliver Kapanen a compté deux fois. C'était la plus longue série de défaites de l'équipe depuis la saison 2022-2023; sa dernière victoire remontait au 19 novembre. Dylan Larkin, récemment acquis, avait perdu ses cinq premiers matchs avec le Tricolore."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2305308/canadien-montreal-fin-defaite-panthers"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Instagram et Facebook limitent la portée du contenu IA non étiqueté",
+       "paras": [
+        "Depuis le 2 décembre, Instagram retire des recommandations les images, vidéos et sons réalistes générés par IA que le créateur n'a pas étiquetés; les images photoréalistes sont maintenant incluses. Le créateur est avisé, peut ajouter l'étiquette pour récupérer sa portée ou demander une révision, et des publications répétées sans étiquette peuvent pénaliser tout le profil. Instagram et Edits affichent aussi un avis avant la publication quand le fichier contient des signaux d'IA, et une nouvelle étiquette indique le contenu capté avec la caméra d'Instagram. Facebook applique des règles semblables et remplace l'étiquette « AI Creator » des Pages par « AI-generated Page ». Les annonces ne précisent pas les pays visés, Canada compris."
+       ],
+       "sources": [
+        {
+         "nom": "Instagram (blogue des créateurs)",
+         "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+        },
+        {
+         "nom": "Social Media Today (Facebook)",
+         "url": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/"
+        },
+        {
+         "nom": "Social Media Today (Instagram)",
+         "url": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
+        }
+       ]
+      },
+      {
+       "titre": "Environ 42 % des publications LinkedIn montrent des signes d'IA",
+       "paras": [
+        "Selon un rapport de GPTZero, une entreprise de détection d'IA, environ 42 % des publications LinkedIn analysées de juin à octobre présentaient des signes de rédaction par IA, contre 25 % sur Facebook. Sur l'ensemble des plateformes étudiées, la part du contenu signalé est passée d'environ 10 % en février à un peu plus de 19 % en octobre. L'échantillon compte 43 millions de publications recueillies par l'extension de navigateur de GPTZero, une méthode qui peut fausser les comparaisons entre plateformes. LinkedIn a ajouté en août une option pour signaler le contenu IA de faible qualité."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/"
+        },
+        {
+         "nom": "GPTZero",
+         "url": "https://gptzero.me/news/scrolling-through-ghosts"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
