@@ -1,6 +1,190 @@
 {
  "editions": [
   {
+   "id": "2026-12-06",
+   "jour": "Dimanche 6 décembre 2026",
+   "court": "Dim. 6 déc.",
+   "heure": "12 h 55",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Les attaques russes ont fait 13 morts et 62 blessés en une journée, selon les autorités ukrainiennes, dont 5 morts et 40 blessés dans l'oblast de Zaporijjia. Samedi, un drone a frappé des gens rassemblés autour du sapin de Noël de la place des Artistes, au centre de Zaporijjia, blessant cinq personnes, dont une fillette de deux ans et son petit frère. Dans la nuit, la Russie a lancé 127 drones, dont 117 ont été abattus ou brouillés. De son côté, l'Ukraine dit avoir frappé une usine d'explosifs et un arsenal militaire dans la région de Nijni Novgorod. Volodymyr Zelensky est arrivé dimanche au Royaume-Uni pour une visite surprise, à la veille d'un sommet de la Plateforme de Crimée à Londres le 7 décembre."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Une tour de bureaux de Riyad a été touchée dimanche par un projectile, sans faire de blessés, selon la coalition dirigée par l'Arabie saoudite; l'auteur n'a pas été identifié. L'Iran affirme maintenant que six pétroliers ont explosé et pris feu en tentant de traverser le détroit d'Ormuz, ce qui reste non confirmé de façon indépendante. De hauts diplomates de six pays réunis à Doha ont appelé à intensifier les efforts diplomatiques, et le ministre iranien Abbas Araghchi a plaidé pour de nouveaux arrangements de sécurité collective dans le Golfe."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Israël affirme avoir tué Nafiz Sobahe, chef de la branche armée du Hamas à Gaza, dans une frappe nocturne sur un appartement de la ville de Gaza; des sources du Hamas ont confirmé sa mort à l'AFP. L'hôpital Al-Chifa a reçu six corps, dont ceux de deux enfants, et 12 blessés. C'est le cinquième chef militaire du Hamas tué depuis octobre 2023. Le cessez-le-feu d'octobre 2025 reste officiellement en vigueur; selon un décompte de l'AFP basé sur les données du ministère de la Santé de Gaza, plus de 1650 Palestiniens ont été tués depuis son entrée en vigueur."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent (frappes)",
+         "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"
+        },
+        {
+         "nom": "Kyiv Independent (Zelensky à Londres)",
+         "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+        },
+        {
+         "nom": "Al Jazeera (Golfe, en direct)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+        },
+        {
+         "nom": "Radio-Canada (Gaza)",
+         "url": "https://ici.radio-canada.ca/article/info/2305352/gaza-israel-mort-chef-hamas"
+        }
+       ]
+      },
+      {
+       "titre": "Israël attend le gouvernement de Gadi Eisenkot ce soir",
+       "paras": [
+        "Gadi Eisenkot a jusqu'à 23 h 59 dimanche, heure d'Israël (16 h 59 à Montréal), pour annoncer au président Isaac Herzog qu'il a formé un gouvernement ou demander une prolongation de deux semaines. Son bloc compte 47 sièges sur 120 et il a besoin de 61 sièges pour une majorité. Le parti ultraorthodoxe Judaïsme unifié de la Torah (7 sièges), qui réclame une exemption du service militaire pour les étudiants religieux, étudie sa plus récente offre, et le parti arabe Raam a promis son appui. Faute de majorité, Eisenkot s'est dit prêt à former un gouvernement minoritaire d'urgence; un vote de confiance à la Knesset devra suivre dans les sept jours."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Commerce entre provinces, le Québec se tient à l'écart d'une partie de l'entente",
+       "paras": [
+        "Réunis vendredi à Toronto, les responsables fédéral, provinciaux et territoriaux du commerce affirment que les négociations sur l'Accord canadien de reconnaissance mutuelle pour la vente de biens et de services sont pratiquement terminées, avec une signature prévue au début de 2027. L'accord éliminerait une bonne partie des formalités et des autorisations en double entre les provinces. Les parties ont aussi conclu une entente de principe sur une loi type pour faciliter la reconnaissance des compétences des travailleurs d'une province à l'autre. Le Québec ne participe pas à cette loi type et rejette le délai proposé de 10 jours pour reconnaître les qualifications; il veut garder le délai actuel de 30 jours prévu par l'Accord de libre-échange canadien."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info / La Presse canadienne",
+         "url": "https://www.noovo.info/nouvelles/economie/article/circulation-des-biens-et-des-travailleurs-entre-provinces-reserves-du-quebec/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Montréal souligne les 37 ans de la tuerie de Polytechnique",
+       "paras": [
+        "Une cérémonie sobre s'est tenue dimanche matin à Polytechnique Montréal, où des membres de la direction et des associations étudiantes ont déposé des roses blanches près de la plaque commémorative. Une autre cérémonie est prévue à 14 h à la place du 6-Décembre-1989, et à 17 h 10, l'heure des premiers coups de feu en 1989, 14 faisceaux s'allumeront un à un sur le mont Royal, suivis d'un quinzième pour toutes les victimes de féminicides. Le 6 décembre 1989, 14 femmes ont été tuées et 13 personnes blessées. Le groupe PolySeSouvient demande à Ottawa d'interdire les armes d'assaut et de fermer l'accès aux chargeurs de grande capacité. La commémoration survient au lendemain de l'annonce d'une cellule de crise sur les féminicides par le gouvernement péquiste."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305371/polytechnique-ceremonie-attentat-misogynie-37"
+        }
+       ]
+      },
+      {
+       "titre": "Des centaines d'« orphelins » du PEQ manifestent à Montréal",
+       "paras": [
+        "Près de 300 personnes ont manifesté samedi devant les bureaux du ministère de l'Immigration à Montréal pour réclamer la réouverture sans limite de temps du Programme de l'expérience québécoise (PEQ) et le retour du droit de travailler pour les personnes en attente. Lors de la réouverture temporaire du programme, du 2 juillet au 31 octobre, Québec a reçu 18 472 demandes, alors qu'il en prévoyait de 8000 à 12 000. Environ 31 000 personnes, conjoints et enfants compris, attendent une résidence permanente. La ministre Catherine Gentilcore demande de la patience; le Plan d'immigration 2027 sera déposé d'ici le 11 décembre et la cible de 35 000 résidents permanents par année ne sera pas révisée."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305305/programme-experience-quebecoise-immigration-manifestation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "La Victoire lance la défense de son titre devant une salle comble",
+       "paras": [
+        "La Victoire de Montréal a battu le Havoc de Hamilton 1 à 0 samedi soir à la Place Bell, pour son premier match de la saison 2026-2027 de la LPHF. Avant la rencontre, l'équipe a hissé la bannière de sa première Coupe Walter devant 10 172 spectateurs. Jessie Eldridge a marqué l'unique but en avantage numérique, et Ann-Renée Desbiens a réussi un jeu blanc de 24 arrêts. Marie-Philip Poulin, qui ne joue pas cette saison, a reçu la plus forte ovation de la soirée."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2305346/championnat-victoire-banniere-havoc-lphf"
+        }
+       ]
+      },
+      {
+       "titre": "Récolte record de 11 médailles en courte piste à Pékin",
+       "paras": [
+        "Le Canada a remporté 11 médailles (4 d'or, 5 d'argent et 2 de bronze) à l'étape de Pékin de la Coupe du monde de patinage de vitesse courte piste, un sommet pour une même étape depuis la création du format actuel en 2024-2025. Courtney Sarault a gagné l'or au 1000 m et au 1500 m et l'argent au 500 m, et elle prend la tête du classement général. William Dandjinou a récolté l'or au 1500 m, l'argent au 500 m et le bronze au 1000 m, et la Québécoise Danaé Blais a pris le bronze au 500 m. La prochaine étape aura lieu à Gdansk, en Pologne, du 5 au 7 février."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2305357/courtney-sarault-pekin-or-courte-piste"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Threads facilite la création et la découverte de communautés",
+       "paras": [
+        "Meta commence à déployer de nouvelles fonctions pour les communautés de Threads. Un utilisateur peut proposer n'importe quel sujet, qui devient une communauté après un vote, puis y inviter d'autres personnes. Les communautés apparaissent maintenant dans le fil Pour vous et dans la recherche, et les membres peuvent limiter les réponses aux seuls membres. Selon Meta, le nombre de communautés a plus que quintuplé depuis leur lancement. L'annonce ne précise pas les pays visés, Canada compris."
+       ],
+       "sources": [
+        {
+         "nom": "Meta",
+         "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
+        }
+       ]
+      },
+      {
+       "titre": "Un rapport marketing de LinkedIn repose sur des répondants générés par IA",
+       "paras": [
+        "LinkedIn a publié avec la firme Evidenza un rapport sur l'évolution du marketing B2B des jeunes entreprises, basé sur 7088 « répondants synthétiques », des personas générés par IA plutôt que de vraies personnes. Le rapport dégage quatre tendances, dont le poids des fondateurs, des employés et des clients dans les décisions d'achat et l'importance d'être cité par les robots conversationnels. Selon ces données synthétiques, 70 % des dirigeants prévoient de maintenir ou d'augmenter leurs investissements dans le contenu de leurs fondateurs et cadres. Social Media Today souligne l'absence de répondants humains et note que le directeur des produits de LinkedIn conseille Evidenza."
+       ],
+       "sources": [
+        {
+         "nom": "LinkedIn Marketing (blogue)",
+         "url": "https://www.linkedin.com/business/marketing/blog/startups/how-is-b2b-marketing-evolving-for-startups"
+        },
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/"
+        }
+       ]
+      },
+      {
+       "titre": "YouTube ajoute son assistant IA aux diffusions en direct",
+       "paras": [
+        "YouTube étend son assistant Ask YouTube à certaines diffusions en direct. Les spectateurs peuvent poser des questions sur ce qui se passe à l'écran ou creuser un sujet sans interrompre la diffusion, dans un volet de discussion intégré. La fonction, réservée pour l'instant à des directs sélectionnés, s'ajoute à son usage pour les recherches de magasinage lancé en septembre. L'article ne précise pas les pays visés, Canada compris."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-brings-ai-chatbot-to-livestreams/875938/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-05",
    "jour": "Samedi 5 décembre 2026",
    "court": "Sam. 5 déc.",
