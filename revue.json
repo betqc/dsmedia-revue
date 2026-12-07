@@ -1,6 +1,206 @@
 {
  "editions": [
   {
+   "id": "2026-12-07",
+   "jour": "Lundi 7 décembre 2026",
+   "court": "Lun. 7 déc.",
+   "heure": "17 h 52",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Les attaques russes ont fait 7 morts et 47 blessés en une journée, selon les autorités ukrainiennes. Lundi matin, une bombe planante a frappé un quartier résidentiel d'Izioum, dans la région de Kharkiv, tuant deux personnes et en blessant au moins 11, dont cinq enfants. Dans la nuit, la Russie a lancé 114 drones, dont 88 ont été abattus ou brouillés. En visite à Londres, Volodymyr Zelensky a rencontré le premier ministre Andy Burnham, qui a annoncé l'envoi d'un lot important de missiles de croisière à longue portée Storm Shadow dès janvier. Le chef du renseignement ukrainien, Kyrylo Budanov, espère un échange de plus de 1000 prisonniers d'ici la fin de la semaine."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Un pétrolier a été frappé lundi par un projectile inconnu dans le détroit d'Ormuz, selon l'agence maritime britannique UKMTO, après que la marine iranienne eut affirmé qu'un pétrolier avait heurté une mine dans la partie est du détroit. Le bilan et l'état de l'équipage restent inconnus. Le ministre iranien des Affaires étrangères, Abbas Araghchi, a appelé à une « vraie paix » avec les États-Unis tout en disant Téhéran prêt à riposter durement."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Une frappe israélienne sur un appartement du quartier Cheikh Radwan, à Gaza, a fait au moins deux morts et plusieurs blessés graves tôt lundi, au lendemain de la mort du chef de la branche armée du Hamas. Selon le diffuseur public israélien Kan, l'armée visait le commandant adjoint du bataillon de Jabalia du Hamas. Le ministère de la Santé de Gaza compte au moins 1739 morts depuis l'entrée en vigueur du cessez-le-feu d'octobre 2025. Les pluies et les inondations aggravent la situation des déplacés qui vivent sous la tente."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent (frappes)",
+         "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
+        },
+        {
+         "nom": "Radio-Canada (missiles britanniques)",
+         "url": "https://ici.radio-canada.ca/article/info/2305566/royaume-uni-missile-longue-portee-ukraine"
+        },
+        {
+         "nom": "Kyiv Independent (Storm Shadow)",
+         "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
+        },
+        {
+         "nom": "Al Jazeera (Golfe, en direct)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+        }
+       ]
+      },
+      {
+       "titre": "Gadi Eisenkot dit pouvoir former un gouvernement en Israël",
+       "paras": [
+        "Dimanche soir, à environ trois heures de l'échéance, le centriste Gadi Eisenkot a annoncé au président Isaac Herzog qu'il peut former un gouvernement d'urgence minoritaire pour succéder à Benyamin Nétanyahou, et il a refusé la prolongation de deux semaines. Son bloc compte 47 des 120 sièges de la Knesset, contre 46 pour le camp de Nétanyahou. Le parti arabe Raam (8 sièges) entend voter la confiance et la Liste unifiée (11 sièges) devrait s'abstenir, selon des médias. Le vote de confiance doit avoir lieu d'ici sept jours, possiblement mercredi, et une majorité relative suffit. Les négociations se poursuivent avec le parti ultraorthodoxe Judaïsme unifié de la Torah (7 sièges)."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada / AFP",
+         "url": "https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "L'ARC promet de simplifier l'impôt des petites entreprises",
+       "paras": [
+        "L'Agence du revenu du Canada a dévoilé lundi une feuille de route de trois ans, avec un plan en 14 points pour simplifier les déclarations des petites entreprises et des travailleurs autonomes. Parmi les mesures, l'ARC prévoit préremplir les déclarations pour les situations fiscales récurrentes, élargir le rappel téléphonique pour les entreprises, créer un portail en ligne et doter ses agents d'un assistant basé sur l'IA. L'annonce a été faite par Wayne Long, secrétaire d'État responsable de l'ARC. Les conservateurs jugent ces mesures superficielles et réclament une commission royale sur la Loi de l'impôt sur le revenu."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305570/arc-mesures-fiscales-petites-entreprises"
+        }
+       ]
+      },
+      {
+       "titre": "Wall Street passe aux transactions 23 heures sur 24",
+       "paras": [
+        "La Bourse de New York a lancé lundi sa première séance de 23 heures, suivie notamment par le Nasdaq, NYSE Arca et des marchés de Cboe. Les échanges ont lieu du dimanche 21 h au vendredi 20 h, heure de New York, avec une pause d'une heure chaque soir, et la séance principale garde ses heures habituelles. Les transactions hors séance représentent pour l'instant 0,9 % des volumes quotidiens moyens, et plusieurs intervenants doutent du succès de l'initiative."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305463/wall-street-bourse-23-heures-seance-new-york"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "St-Pierre Plamondon maintient la baisse de la taxe sur l'essence",
+       "paras": [
+        "Le premier ministre Paul St-Pierre Plamondon répète qu'il réduira la taxe sur l'essence d'ici la mi-janvier, à la fin de ses 100 premiers jours. Le PQ avait promis de couper de moitié la TVQ sur l'essence pendant au moins un an, soit environ 7 cents le litre, une mesure évaluée à 700 M$ sur deux ans. Le prix moyen de l'essence ordinaire est déjà d'environ 1,53 $ le litre au Québec, contre près de 1,96 $ au moment de la promesse. La baisse pourrait être annoncée jeudi, lors de la mise à jour économique du ministre des Finances, Nicolas Marceau; le Parti conservateur du Québec, qui détient la balance du pouvoir avec Québec solidaire, appuie la mesure."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305575/taxe-essence-quebec-promesse-pq"
+        }
+       ]
+      },
+      {
+       "titre": "La TVQ revient sur certains aliments, 22,5 M$ pour l'aide alimentaire",
+       "paras": [
+        "Le gouvernement péquiste annule l'exemption de TVQ en vigueur depuis le 15 juillet sur certains aliments, comme les fruits coupés, les noix salées, les barres tendres et les pâtisseries en portions individuelles; la date du retour de la taxe reste à confirmer par Revenu Québec. L'exemption coûtait environ 100 M$ par année. Lundi, à Moisson Montréal, le premier ministre a annoncé 22,5 M$ pour les organismes d'aide alimentaire, dont 11 M$ pour les popotes roulantes et 7,5 M$ pour les banques alimentaires. Selon Banques alimentaires du Québec, le réseau répond à 3,2 millions de demandes d'aide par mois, une hausse de 43 % en cinq ans."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305503/quebec-22-millions-aide-alimentaire-supplementaire"
+        },
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/retour-tvq-produits-epicerie-quebec"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Le Canadien échappe une avance contre les Sénateurs",
+       "paras": [
+        "Au lendemain de la victoire qui avait mis fin à sa série de six revers, le Canadien s'est incliné 2 à 1 dimanche au Centre Bell contre les Sénateurs d'Ottawa. Nick Suzuki a marqué en première période, son 500e point dans la LNH, mais Dylan Cozens et Stephen Halliday ont renversé la situation en moins d'une minute en troisième. Samuel Ersson a repoussé 32 tirs. C'est une septième défaite en huit matchs pour le Tricolore, qui reçoit les Golden Knights de Vegas mardi."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2305442/canadien-senateurs-erssen-suzuki-lnh"
+        }
+       ]
+      },
+      {
+       "titre": "Une tempête en plusieurs vagues balaie le Québec",
+       "paras": [
+        "Plus de 90 secteurs étaient sous avertissement d'Environnement Canada lundi, et Sept-Îles et Port-Cartier sont en alerte orange avec 30 à 40 cm de neige attendus d'ici mardi matin. Le Bas-Saint-Laurent et l'intérieur de la Gaspésie ont reçu de la pluie verglaçante, et des vents de 70 à 90 km/h touchent le sud de la province, de Montréal à Québec. Lundi matin, plus de 23 500 clients d'Hydro-Québec étaient privés d'électricité, surtout en Estrie et en Montérégie."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/tempete-hivernale-quebec-7-decembre-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Meta explique comment Threads recommande les publications",
+       "paras": [
+        "Meta a publié lundi un guide sur le fonctionnement des recommandations de Threads. Le fil de chaque utilisateur part des comptes suivis, des sujets qui l'intéressent et de ses communautés, puis Threads prédit s'il aimera, répondra, sauvegardera, partagera ou passera son chemin. Les premières réactions à une publication influencent sa diffusion à plus grande échelle, et les réponses peuvent elles-mêmes être recommandées à des gens qui ne suivent aucun des deux auteurs. Meta conseille d'être précis, de partager son expérience, de publier dans les communautés pertinentes et d'utiliser des étiquettes de sujet. Le guide ne précise pas les pays visés, Canada compris."
+       ],
+       "sources": [
+        {
+         "nom": "Meta",
+         "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
+        }
+       ]
+      },
+      {
+       "titre": "YouTube ouvre sa détection d'hypertrucages de visage à plus d'utilisateurs",
+       "paras": [
+        "Selon une vidéo de la chaîne Creator Insider publiée le 7 décembre, la détection de ressemblance de YouTube, qui repère les vidéos générées ou modifiées par IA montrant le visage d'une personne, arrive dans l'application mobile et s'ouvre à tous les utilisateurs connectés, avec ou sans chaîne. On peut s'y inscrire, recevoir des alertes et demander le retrait d'une vidéo. La page d'aide de YouTube réserve encore l'outil aux propriétaires et gestionnaires de chaînes de 18 ans et plus, une contradiction relevée par PPC Land. Les pays visés, Canada compris, ne sont pas précisés."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/"
+        },
+        {
+         "nom": "Aide YouTube",
+         "url": "https://support.google.com/youtube/answer/16440338"
+        }
+       ]
+      },
+      {
+       "titre": "TikTok publie son palmarès des tendances de 2026",
+       "paras": [
+        "TikTok a dévoilé son bilan annuel des moments, chansons et jeux qui ont marqué l'application en 2026. La chanson « hate that i made you love me » d'Ariana Grande arrive au premier rang aux États-Unis et dans le monde, et trois des dix artistes les plus populaires sont des groupes de K-pop. Les listes complètes sont accessibles en cherchant « 2026 trends » dans l'application. L'article ne présente aucun classement propre au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-06",
    "jour": "Dimanche 6 décembre 2026",
    "court": "Dim. 6 déc.",
