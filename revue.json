@@ -1,6 +1,210 @@
 {
  "editions": [
   {
+   "id": "2026-12-08",
+   "jour": "Mardi 8 décembre 2026",
+   "court": "Mar. 8 déc.",
+   "heure": "16 h 22",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Les attaques russes ont fait 7 morts et 49 blessés en Ukraine en 24 heures, selon le Kyiv Independent. À Poltava, une frappe sur un immeuble a endommagé plus de 200 appartements et blessé 8 personnes. Dans la nuit, la Russie a lancé 129 drones, dont 96 ont été abattus ou neutralisés. Donald Trump menace par ailleurs de réduire l'aide américaine à l'Ukraine si les démocrates bloquent le budget fédéral cette semaine. En visite en Finlande, Volodymyr Zelensky a dit espérer que Washington ne suspendra pas son soutien."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Washington a annoncé de nouvelles sanctions liées à l'Iran, qui visent des dizaines de personnes, de navires et d'entités au Royaume-Uni, en Moldavie et à Hong Kong. Les Gardiens de la révolution affirment que deux pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz, sur une route sud qu'ils jugent non autorisée. Cette affirmation n'a pas été confirmée de façon indépendante. Téhéran dit qu'il ne cédera pas aux sanctions et ne parle aux envoyés américains que par des intermédiaires."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/"
+        },
+        {
+         "nom": "Al Jazeera (Ukraine)",
+         "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine"
+        },
+        {
+         "nom": "Al Jazeera (Iran)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305688/iran-guide-supreme-pas-autorise-negociations-nucleaire"
+        }
+       ]
+      },
+      {
+       "titre": "Nétanyahou appelle à manifester contre le gouvernement Eisenkot",
+       "paras": [
+        "Benyamin Nétanyahou, premier ministre par intérim d'Israël, appelle ses partisans à manifester mercredi devant la Knesset contre le gouvernement que forme Gadi Eisenkot. Eisenkot doit obtenir la confiance des députés au plus tard le 14 décembre. Il se rapproche d'une entente avec le parti ultra-orthodoxe JUT, qui réclame une exemption du service militaire pour les étudiants religieux à temps plein. Ces concessions causent de la grogne chez certains de ses propres députés, et le vote pourrait se jouer à quelques voix."
+       ],
+       "sources": [
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Le taux d'inoccupation atteint 5 % à Montréal, un sommet en près de 30 ans",
+       "paras": [
+        "Selon les plus récentes données de la SCHL, le taux d'inoccupation des logements locatifs atteint 5 % à Montréal, son plus haut niveau en près de 30 ans. La hausse touche aussi la Rive-Nord et la Rive-Sud. À l'échelle du pays, le taux grimpe à 4,2 %, du jamais vu depuis 1997. Le loyer moyen d'un deux-chambres s'établit à 1 391 $ à Montréal, en hausse de 3,4 %. Quelque 20 000 nouveaux logements locatifs ont été ajoutés dans le Grand Montréal l'an dernier, un record, mais ils sont souvent plus chers."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305881/taux-inoccupation-logement-montreal-sommet-30-ans"
+        }
+       ]
+      },
+      {
+       "titre": "Une panne de plusieurs heures frappe le réseau de Bell",
+       "paras": [
+        "Les services de Bell ont été perturbés pendant plusieurs heures mardi, surtout en Ontario et au Manitoba. Bell attribue la panne à un problème d'alimentation électrique dans un centre de données de Toronto. Des clients de Telus, Koodo et Public Mobile ont aussi signalé des problèmes de couverture mobile. Bell assure que ses clients pouvaient toujours joindre le 911, et prévoyait un rétablissement complet plus tard dans la journée."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305888/panne-bell-reseau-cellulaire-service"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Partielles fédérales, le NPD gagne deux sièges à Montréal",
+       "paras": [
+        "Le NPD a remporté Laurier–Sainte-Marie, où Nimâ Machouf a battu le libéral Guy Cormier, et conservé Rosemont–La Petite-Patrie avec Pierre Céré, qui succède à Alexandre Boulerice. Les libéraux avaient gagné Laurier–Sainte-Marie par près de 35 points en 2025. En Montérégie, les libéraux ont remporté Saint-Hyacinthe–Bagot–Acton avec Chantal Soucy. Ils ont aussi gagné Brantford–Brant-Sud et conservé Scarborough-Nord en Ontario. Mark Carney parle d'« humilité », et Pierre Poilievre assure qu'il reste en poste."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305770/elections-carney-montreal-machouf-cere"
+        },
+        {
+         "nom": "Radio-Canada (réactions)",
+         "url": "https://ici.radio-canada.ca/article/info/2305858/elections-partielles-carney-poilievre-humilite"
+        }
+       ]
+      },
+      {
+       "titre": "Québec prolonge de deux ans les subventions pour les véhicules électriques",
+       "paras": [
+        "Le programme Roulez vert, qui devait prendre fin en 2026, sera prolongé de deux ans pour les véhicules électriques neufs. Le rabais passera à 3 000 $ pour les modèles dont le prix de détail suggéré ne dépasse pas 40 000 $, et restera à 2 000 $ pour les autres. Seuls les véhicules de moins de 50 000 $ seront admissibles, et les hybrides auront droit à la moitié de ces montants. Les subventions seront réduites de moitié dès le 1er janvier 2029. Le ministre des Finances Nicolas Marceau doit présenter la mesure jeudi dans sa mise à jour économique."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305822/subventions-vehicules-electriques-roulez-vert"
+        },
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/subvention-vehicules-electriques-quebec-2027-bonification"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Perquisitions chez Julien Duguay, alias Medusa",
+       "paras": [
+        "Le SPVM a mené mardi matin six perquisitions, cinq à Québec et une à Montréal, en lien avec Julien Duguay, connu sous le nom de Medusa, et sa bijouterie. Selon Noovo Info, l'enquête dure depuis près de trois ans et porte notamment sur des stratagèmes allégués de blanchiment d'argent. L'Agence des services frontaliers du Canada et Revenu Québec ont participé à l'opération et mènent leurs propres enquêtes. Des voitures de luxe ont été saisies. Aucune accusation n'a été déposée et aucune arrestation n'est prévue pour l'instant, le dossier devant être transmis au DPCP."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/patrouille/article/perquisition-policiere-chez-julien-medusa-duguay/"
+        }
+       ]
+      },
+      {
+       "titre": "Les contraventions de stationnement coûteront plus cher à Montréal en 2027",
+       "paras": [
+        "Dès le 1er février 2027, trois amendes de stationnement courantes augmenteront de 4 % à Montréal, selon le budget 2027 de la Ville. Le stationnement non réglementaire passera de 67 $ à 70 $, et le stationnement en double ou en zone d'arrêt interdit, de 79 $ à 82 $. Avec les frais de 33 $, un billet pour stationnement illégal reviendra à environ 103 $. La Ville prévoit que les revenus des contraventions passeront de 217 M$ à 253 M$. Le tarif horaire dans la rue augmentera aussi, le plus souvent de 25 cents."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/montreal/contraventions-stationnement-montreal-2027"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Google déploie sa mise à jour antispam de décembre",
+       "paras": [
+        "Google a lancé le 8 décembre sa cinquième mise à jour antispam de 2026 dans son moteur de recherche. Elle s'applique partout dans le monde et dans toutes les langues, donc au Canada aussi. Le tableau de bord de Google parle d'un déploiement d'au plus une semaine, mais une publication de Google Search Central sur LinkedIn parle de deux semaines. Google n'a pas précisé quel type de pourriel est visé."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/"
+        },
+        {
+         "nom": "Google Search Status Dashboard",
+         "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
+        }
+       ]
+      },
+      {
+       "titre": "YouTube Insights remplace Insights Finder pour les annonceurs",
+       "paras": [
+        "Google déploie depuis le 3 décembre YouTube Insights, un tableau de bord qui remplace son outil Insights Finder. Il repère les tendances et les créateurs émergents avec l'IA de Google, mesure la portée d'une marque en payant et en organique (en bêta) et décrit les audiences. L'outil s'adresse aux annonceurs et aux agences admissibles. Google ne précise pas les pays visés, et rien n'indique pour l'instant qu'il est offert au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Google",
+         "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+        },
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/"
+        }
+       ]
+      },
+      {
+       "titre": "TikTok teste l'affichage de commentaires dans ses résultats de recherche",
+       "paras": [
+        "TikTok teste un encadré de commentaires en vedette dans certains résultats de recherche, pour montrer ce que les utilisateurs disent d'un sujet. Un bouton ouvre la liste des commentaires les plus populaires, avec leur nombre de j'aime. Le test a été repéré par le chercheur d'applications Radu Oncescu, et TikTok ne l'a pas annoncé officiellement. Les marchés visés ne sont pas précisés, donc rien n'indique que le Canada en fait partie."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-07",
    "jour": "Lundi 7 décembre 2026",
    "court": "Lun. 7 déc.",
