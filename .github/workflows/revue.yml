@@ -2,7 +2,7 @@
 # Chaque matin vers 4 h 13 (heure de l'Est), Claude Code (Opus) suit CONSIGNES.md, écrit edition.json,
 # le robot la valide (outils/valider.py), l'ajoute en tête de revue.json (7 éditions) et publie la page sur GitHub Pages.
 # GitHub retarde souvent les déclencheurs planifiés (jusqu'à 13 h de retard du 6 au 8 déc. 2026). Depuis le 9 déc. 2026,
-# une tâche planifiée Claude lance le passage à 4 h 13 pile (workflow_dispatch); le déclencheur de GitHub reste en secours
+# une tâche planifiée Claude lance le passage à 4 h 13 pile (elle ajoute une ligne à declencheur.txt et pousse); le déclencheur de GitHub reste en secours
 # et ne refait rien si l'édition du jour existe déjà.
 # Plafond de dépense par passage : --max-budget-usd. Coût de chaque passage : couts.csv.
 # Pour l'arrêter : onglet Actions, « Revue de 6 h », « Disable workflow ».
@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["CONSIGNES.md", ".github/workflows/revue.yml", "outils/**"]
+    paths: ["CONSIGNES.md", ".github/workflows/revue.yml", "outils/**", "declencheur.txt"]
 
 permissions:
   contents: write
