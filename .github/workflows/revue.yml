@@ -1,7 +1,9 @@
 # La revue de 6 h de Seb (DS Média), sur les crédits API de son forfait Ultra plutôt que sur son forfait Claude.
 # Chaque matin vers 4 h 13 (heure de l'Est), Claude Code (Opus) suit CONSIGNES.md, écrit edition.json,
 # le robot la valide (outils/valider.py), l'ajoute en tête de revue.json (7 éditions) et publie la page sur GitHub Pages.
-# GitHub retarde souvent les déclencheurs planifiés (40 à 60 minutes observés sur betqc-data) : d'où le départ à 4 h 13.
+# GitHub retarde souvent les déclencheurs planifiés (jusqu'à 13 h de retard du 6 au 8 déc. 2026). Depuis le 9 déc. 2026,
+# une tâche planifiée Claude lance le passage à 4 h 13 pile (workflow_dispatch); le déclencheur de GitHub reste en secours
+# et ne refait rien si l'édition du jour existe déjà.
 # Plafond de dépense par passage : --max-budget-usd. Coût de chaque passage : couts.csv.
 # Pour l'arrêter : onglet Actions, « Revue de 6 h », « Disable workflow ».
 name: Revue de 6 h
@@ -31,11 +33,23 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/checkout@v4
+      - name: Édition du jour déjà faite? (déclencheur de secours seulement)
+        id: deja
+        if: github.event_name == 'schedule'
+        run: |
+          AUJ="$(TZ=America/Toronto date +%F)"
+          if python3 -c "import json,sys; sys.exit(0 if any(e.get('id')=='$AUJ' for e in json.load(open('revue.json')).get('editions',[])) else 1)"; then
+            echo "Édition du $AUJ déjà publiée : rien à refaire."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.deja.outputs.skip != 'true'
         with:
           node-version: "22"
       - run: npm install -g @anthropic-ai/claude-code
+        if: steps.deja.outputs.skip != 'true'
       - name: Rédaction (Claude Code, Opus)
+        if: steps.deja.outputs.skip != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
@@ -47,11 +61,12 @@ jobs:
             --output-format json > passage.json || true
           tail -c 600 passage.json || true
       - name: Validation et fusion
+        if: steps.deja.outputs.skip != 'true'
         run: |
           test -f edition.json || { echo "Aucune édition produite"; exit 1; }
           python3 outils/valider.py edition.json --fusionner revue.json
       - name: Coût et dépôt
-        if: always()
+        if: always() && steps.deja.outputs.skip != 'true'
         run: |
           python3 - <<'PY'
           import json, datetime, os
@@ -75,8 +90,11 @@ jobs:
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
           fi
       - uses: actions/configure-pages@v5
+        if: steps.deja.outputs.skip != 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.deja.outputs.skip != 'true'
         with:
           path: .
       - id: deploy
+        if: steps.deja.outputs.skip != 'true'
         uses: actions/deploy-pages@v4
