@@ -1,6 +1,198 @@
 {
  "editions": [
   {
+   "id": "2026-12-11",
+   "jour": "Vendredi 11 décembre 2026",
+   "court": "Ven. 11 déc.",
+   "heure": "4 h 17",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Le bilan de l'attaque de missiles balistiques de jeudi soir sur Kyiv et sa région s'établit à quatre morts, dont deux à Makariv, et au moins quatre blessés hospitalisés dans la capitale. Des installations de Kyivvodakanal ont été touchées, ce qui prive d'eau une partie du centre de Kyiv, surtout sur la rive gauche. Le métro a aussi subi des dommages, et la circulation sur le pont du Sud a repris vers 7 h 30. Chernihiv tient une journée de deuil aujourd'hui, après la frappe de drone de mercredi sur un centre commercial qui a fait une morte et 32 blessés."
+        },
+        {
+         "etiquette": "Russie",
+         "texte": "Des drones ont provoqué cette nuit un incendie au port d'Ust-Luga, sur la mer Baltique, un grand point d'exportation de pétrole russe. Un autre incendie est signalé près de l'usine chimique Acron, à Veliky Novgorod. Le gouverneur de la région de Leningrad affirme que 69 drones ont été abattus. L'ampleur des dommages reste inconnue."
+        },
+        {
+         "etiquette": "Zaporijjia",
+         "texte": "La centrale nucléaire de Zaporijjia, occupée par la Russie, a perdu son alimentation électrique externe pendant deux heures, quatre jours après la fin des réparations. C'est la 29e coupure du genre depuis le début de l'invasion, selon l'Agence internationale de l'énergie atomique, qui ne dit pas quel camp en est responsable."
+        },
+        {
+         "etiquette": "Défense aérienne",
+         "texte": "Emmanuel Macron et Volodymyr Zelensky ont convenu de réunir à Paris, le 16 décembre, la coalition européenne de défense contre les missiles balistiques, alors que l'Ukraine manque d'intercepteurs Patriot."
+        },
+        {
+         "etiquette": "Iran",
+         "texte": "La Chambre des représentants américaine a adopté jeudi, par 213 voix contre 208, une résolution qui demande le retrait des forces américaines des hostilités contre l'Iran sans autorisation du Congrès. Quatre républicains l'ont appuyée. Le texte ne fixe aucune échéance et ne coupe pas le financement de la guerre, et la Maison-Blanche s'y oppose. En Iran, des écoles et des universités restent fermées dans au moins cinq provinces pour économiser l'électricité."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Sept personnes, surtout des femmes et des enfants, ont été blessées par une attaque israélienne contre un camp de déplacés à Khan Younis, selon Al Jazeera."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Le Canada et l'Inde tout près d'un accord de libre-échange",
+       "paras": [
+        "Narendra Modi est en visite au Canada, et Ottawa dit que les négociations d'un accord de libre-échange avec l'Inde sont à l'étape finale. Selon l'Associated Press, Mark Carney et Modi doivent annoncer la conclusion des pourparlers samedi, à Ottawa. Les deux pays visent à faire passer leurs échanges de 30,3 G$ en 2025 à 70 G$ en 2030, et les exportations canadiennes de biens vers l'Inde ont bondi de 35 % depuis le début de l'année. Ottawa cherche de nouveaux marchés devant les droits de douane américains, et l'Inde vise surtout l'énergie et les minéraux critiques. Mark Carney ne participe pas au grand rassemblement de Modi prévu ce soir au Rogers Centre de Toronto."
+       ],
+       "sources": [
+        {
+         "nom": "AP (via News4Jax)",
+         "url": "https://www.news4jax.com/news/world/2026/12/11/indias-modi-visits-canada-with-a-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions/"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306516/mark-carney-narendra-modi-entente-inde-canada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Google a cherché un tarif d'électricité sur mesure au Québec",
+       "paras": [
+        "Devant la Régie de l'énergie, une représentante de Google a confirmé que l'entreprise a tenté de conclure une entente particulière avec Hydro-Québec et le gouvernement pour obtenir un tarif différent de celui proposé aux centres de données. Le tarif proposé par Hydro-Québec tourne autour de 13 cents le kWh, environ le double de ce que paient actuellement les grands centres de données. Google n'a pas dit combien d'énergie elle veut ni quel prix elle proposait. Son centre de Beauharnois, annoncé en 2021 au coût de 735 M$, n'est toujours pas construit faute d'accès à l'électricité. Google dit qu'un départ du Québec est possible, mais pas le scénario le plus probable."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada (La Presse canadienne)",
+         "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
+        }
+       ]
+      },
+      {
+       "titre": "Pas de deuxième phase pour le PEQ",
+       "paras": [
+        "La ministre de l'Immigration, Catherine Gentilcore, annonce qu'il n'y aura pas de deuxième période de demandes au Programme de l'expérience québécoise. Québec a reçu environ 31 000 demandes entre juillet et octobre, alors qu'il en attendait de 8 000 à 12 000. Le gouvernement veut donner la priorité aux travailleurs parmi ces dossiers et dirige les autres vers le Programme de sélection des travailleurs qualifiés. Le plan d'immigration 2027 sera déposé le 2 février plutôt qu'avant la fin de l'année. Les cibles restent à environ 35 000 résidents permanents par année."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Plus de boissons énergisantes pour les moins de 16 ans dès aujourd'hui",
+       "paras": [
+        "Le Québec devient aujourd'hui le premier endroit en Amérique du Nord à interdire la vente de boissons énergisantes aux jeunes de moins de 16 ans, en magasin, en ligne et dans les distributrices. Le commerçant peut exiger une pièce d'identité avec photo et doit refuser la vente s'il ne peut pas vérifier l'âge. Les amendes vont de 100 $ pour un jeune qui tente d'acheter jusqu'à 62 500 $ pour une entreprise. Le café et le thé ne sont pas visés. Des propriétaires de dépanneurs disent manquer d'information et demandent une période de grâce, ce que Santé Québec écarte."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306214/boissons-energisantes-jeunes-interdiction"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/on-ne-sait-rien-des-commercants-inquiets-a-lapproche-de-linterdiction-des-boissons-energisantes-aux-moins-de-16-ans/"
+        }
+       ]
+      },
+      {
+       "titre": "Le Canadien perd en prolongation contre les Ducks",
+       "paras": [
+        "Le Canadien a perdu 4 à 3 en prolongation contre les Ducks d'Anaheim jeudi au Centre Bell, après avoir mené 3 à 2 en troisième période. Beckett Sennecke a marqué le but gagnant, et Cutter Gauthier a créé l'égalité 24 secondes après le but de Juraj Slafkovsky. Des huées se sont fait entendre pendant un avantage numérique du Canadien. L'équipe a perdu neuf de ses dix derniers matchs et joue samedi à Columbus."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/sport/canadiens/article/le-ch-affronte-les-ducks-matheson-prend-la-place-de-reinbacher/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "YouTube lance les miniatures dynamiques",
+       "paras": [
+        "Les créateurs peuvent maintenant téléverser jusqu'à trois miniatures pour une même vidéo. Le système de YouTube choisit laquelle montrer à chaque spectateur selon son historique, par exemple différemment pour un abonné et pour un nouveau spectateur. YouTube teste aussi le remplacement automatique des miniatures de vidéos plus anciennes. L'article ne précise pas les pays où la fonction est offerte."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/"
+        }
+       ]
+      },
+      {
+       "titre": "Muse, l'agent IA de Meta pour les PME, se branche sur HubSpot et Hootsuite",
+       "paras": [
+        "Meta ajoute sept connecteurs à Muse for Small Business, son agent IA pour les entreprises, dont Adobe, Airtable, HubSpot, Hootsuite, Xero et Zendesk. Ils s'ajoutent à Canva, Figma, Stripe et Zoom, annoncés en septembre. Le propriétaire choisit les comptes partagés, et Meta assure que rien n'est publié, envoyé ou dépensé sans son approbation. Meta testera aussi Muse dans certains forfaits professionnels de Meta One au cours des prochaines semaines. L'article ne dit pas si Muse est offert au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/"
+        }
+       ]
+      },
+      {
+       "titre": "LinkedIn ajoute des outils pour les événements",
+       "paras": [
+        "Après un événement en direct, l'organisateur peut remplacer l'enregistrement par une autre version sans perdre les statistiques d'engagement. LinkedIn permet aussi de partager l'enregistrement d'un événement tenu ailleurs, d'ajouter des questions personnalisées au formulaire d'inscription et de suivre les inscriptions générées par les publicités dans Campaign Manager. L'article ne précise ni la date de déploiement ni les pays visés."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-10",
    "jour": "Jeudi 10 décembre 2026",
    "court": "Jeu. 10 déc.",
