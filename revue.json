@@ -1,6 +1,218 @@
 {
  "editions": [
   {
+   "id": "2026-12-10",
+   "jour": "Jeudi 10 décembre 2026",
+   "court": "Jeu. 10 déc.",
+   "heure": "21 h 36",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "La Russie a lancé jeudi soir une attaque de missiles balistiques sur Kyiv et Dnipro, 16 missiles en moins d'une heure selon Volodymyr Zelensky. Les autorités font état de quatre morts dans la région de Kyiv et de deux autres à Makariv. Une installation d'infrastructure a été touchée près du pont du Sud, et des pannes d'eau, d'électricité et de métro ont suivi. Dans les 24 heures précédentes, les attaques russes avaient fait 5 morts et au moins 60 blessés, dont des frappes jusqu'à Ternopil, dans l'ouest du pays."
+        },
+        {
+         "etiquette": "Russie",
+         "texte": "L'Ukraine dit avoir frappé une usine de drones à Taganrog. Le gouverneur de la région de Rostov rapporte 9 morts et 78 blessés, sans dire si l'usine a été endommagée. En conférence de presse de fin d'année, Vladimir Poutine n'a donné aucun échéancier pour la fin de la guerre et a laissé entendre que des négociations viendraient seulement après la prise de tout le Donbass."
+        },
+        {
+         "etiquette": "Iran",
+         "texte": "L'Iran a fermé des écoles et des universités dans au moins cinq provinces pour économiser l'électricité, en pleine pénurie d'énergie après neuf mois de guerre avec les États-Unis. Un porte-parole de l'armée iranienne affirme que Washington continue de renforcer sa présence militaire dans la région."
+        },
+        {
+         "etiquette": "Liban",
+         "texte": "Des partisans du Hezbollah ont bloqué des routes de Beyrouth pendant des heures mercredi, dont celle de l'aéroport international. Ils contestent la décision du gouvernement de renvoyer au Conseil de justice une affaire d'explosifs saisis. Le président Joseph Aoun juge ces gestes dangereux pour la paix civile, et de nouvelles manifestations étaient annoncées pour jeudi."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+        }
+       ]
+      },
+      {
+       "titre": "Gadi Eisenkot remplace Benyamin Nétanyahou à la tête d'Israël",
+       "paras": [
+        "La Knesset a accordé sa confiance au gouvernement de Gadi Eisenkot jeudi, par 58 voix contre 50. L'ancien chef d'état-major dirige un gouvernement d'urgence minoritaire qui réunit des partis de la gauche à la droite nationaliste. Il promet une commission d'enquête sur les attaques du 7 octobre 2023 et une nouvelle stratégie face au programme nucléaire iranien d'ici cinq mois. Benyamin Nétanyahou devient chef de l'opposition et promet de faire tomber le nouveau gouvernement."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306447/israel-eisenkot-premier-ministre-discours-netanyahou"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Banque du Canada hausse son taux directeur à 2,75 %",
+       "paras": [
+        "La Banque du Canada a relevé son taux directeur de 25 points de base, à 2,75 %, sa deuxième hausse en deux mois. Elle juge l'économie résiliente et l'inflation trop élevée, à 3,1 % en octobre, mais à 2,2 % sans l'essence. Elle prévoit un ralentissement au quatrième trimestre à cause des nouveaux droits de douane américains, puis une reprise au début de 2027. Selon Radio-Canada, les deux dernières hausses ajoutent environ 77 $ par mois à un prêt hypothécaire variable de 300 000 $ sur 20 ans. La Réserve fédérale américaine a elle aussi haussé son taux. Prochaine décision le 27 janvier."
+       ],
+       "sources": [
+        {
+         "nom": "Banque du Canada",
+         "url": "https://www.banqueducanada.ca/2026/12/fad-communique-2026-12-09/"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306078/augmentation-taux-directeur-banque-canada-decembre-2026"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306182/fed-taux-directeur-hausse-etats-unis"
+        }
+       ]
+      },
+      {
+       "titre": "Washington veut fermer ses marchés publics aux entreprises canadiennes",
+       "paras": [
+        "L'administration Trump a avisé l'Organisation mondiale du commerce de son intention d'empêcher les entreprises canadiennes de vendre des biens et des services au gouvernement fédéral américain. Washington reproche à Ottawa une mesure « Acheter canadien » adoptée en décembre 2025. Les achats américains de produits canadiens atteignent en moyenne environ 1,6 milliard de dollars américains par année depuis 2021. Marco Rubio ne s'attend pas à un accord commercial entre les deux pays avant la fin de l'année."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306281/rubio-accord-commerce-tarifs-canada-etats-unis"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Le gouvernement péquiste repousse le déficit zéro d'un an",
+       "paras": [
+        "Dans sa première mise à jour économique, le gouvernement St-Pierre Plamondon reporte le retour à l'équilibre budgétaire à 2029-2030. Il attribue ce report à l'harmonisation avec la « mégadéduction » fédérale pour les entreprises, qui coûte 1,1 G$ en 2028-2029. Le déficit prévu atteint 8 G$ en 2026-2027, et la croissance est révisée à 0,6 % pour 2026. La baisse de la taxe sur l'essence entre en vigueur le 21 décembre pour un an, au coût de 950 M$, et le congé de TVQ sur certains produits prendra fin le 15 février 2027. Le Fonds de développement économique est aboli et la baisse de l'impôt des entreprises est reportée."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau"
+        },
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/mise-a-jour-economique-quebec-2026-impacts-portefeuille"
+        }
+       ]
+      },
+      {
+       "titre": "Consignaction met sur pause son usine de Sorel-Tracy",
+       "paras": [
+        "Consignaction suspend la construction de son usine de recyclage du verre de 60 M$ à Sorel-Tracy, à la suite des ratés de l'élargissement de la consigne. La veille, le ministre de l'Environnement, Jean Pellerin, avait remercié la PDG de Recyc-Québec, Emmanuelle Géhin, en lui reprochant de ne pas avoir informé le gouvernement des retards. La consigne sur les bouteilles de vin et de spiritueux est reportée au 15 juillet, et celle sur les cartons de lait et de jus est annulée."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Le kangourou de Boucherville coule des jours tranquilles au Texas",
+       "paras": [
+        "Le kangourou roux qui s'était échappé à Boucherville en juin vit maintenant au Black Beauty Ranch, un refuge pour animaux secourus dans l'est du Texas. Gardé illégalement dans une écurie selon l'organisme Humane World for Animals, il avait d'abord été confié au Zoo de Granby, puis transféré au Texas il y a quelques semaines. Le refuge l'a rebaptisé Pierre et l'intègre peu à peu avec deux autres kangourous. Le Zoo de Granby lui a souhaité bonne route sur Facebook."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/kangourou-boucherville-pierre-texas-zoo-granby"
+        }
+       ]
+      },
+      {
+       "titre": "Davis Alexander prolonge avec les Alouettes jusqu'en 2029",
+       "paras": [
+        "Les Alouettes ont accordé une prolongation d'une saison à leur quart-arrière Davis Alexander, maintenant sous contrat jusqu'à la fin de 2029. Élu joueur par excellence de la LCF cette saison avec 5 257 verges de passes et 35 touchés, il a mené l'équipe à deux finales consécutives de la Coupe Grey. Le montant n'a pas été dévoilé."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/sports/2306541/davis-alexander-prolongation-contrat-alouettes-lcf"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Meta ajoute des alertes contre la sextorsion, offertes au Canada",
+       "paras": [
+        "Les parents qui supervisent le compte Instagram d'un ado reçoivent maintenant une alerte quand celui-ci interagit avec un compte soupçonné de sextorsion. La fonction est offerte aux États-Unis, au Royaume-Uni, au Canada et en Australie. Meta dit aussi avoir retiré plus de 1,8 million de comptes liés à ce type d'arnaque, et lance des guides contre la fraude pour les personnes âgées."
+       ],
+       "sources": [
+        {
+         "nom": "Meta",
+         "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
+        },
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/"
+        }
+       ]
+      },
+      {
+       "titre": "LinkedIn déploie de nouveaux outils de publication",
+       "paras": [
+        "LinkedIn ajoute le texte en gras et d'autres options de mise en forme dans les publications, un aperçu de la publication telle qu'elle paraîtra dans le fil, et des statistiques plus détaillées sur les contenus longs. Le chef des produits, Hari Srinivasan, annonce un déploiement dans les prochaines semaines. L'article ne précise pas les pays visés."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/"
+        }
+       ]
+      },
+      {
+       "titre": "Threads simplifie les séances de questions-réponses",
+       "paras": [
+        "Sur Threads, taper « ask me anything » dans une publication la transforme maintenant en séance de questions-réponses. Les questions s'affichent dans un fil défilant à l'horizontale, et les abonnés peuvent recevoir une alerte quand l'auteur commence à répondre. Selon Social Media Today, la fonction est offerte à tous les utilisateurs, sans précision sur les pays."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-09",
    "jour": "Mercredi 9 décembre 2026",
    "court": "Mer. 9 déc.",
