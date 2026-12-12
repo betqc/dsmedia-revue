@@ -1,6 +1,253 @@
 {
  "editions": [
   {
+   "id": "2026-12-12",
+   "jour": "Samedi 12 décembre 2026",
+   "court": "Sam. 12 déc.",
+   "heure": "4 h 19",
+   "rubriques": [
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine, trêve des Fêtes",
+         "texte": "Donald Trump affirme que Vladimir Poutine a accepté deux cessez-le-feu, du 31 décembre au 2 janvier et du 6 au 8 janvier, à compter de 0 h 01. Le Kremlin dit que la proposition vient de Poutine, au terme d'un appel de 45 minutes avec Trump. Volodymyr Zelensky appuie les trêves et souhaite qu'elles mènent à une paix durable. Trump dit avoir aussi demandé une pause du 24 au 26 décembre, que les deux camps étudient. Les trêves de Pâques et d'octobre ont été violées, rappelle le Kyiv Independent."
+        },
+        {
+         "etiquette": "Prisonniers",
+         "texte": "Kyiv et Washington annoncent le plus gros échange de prisonniers de la guerre, soit 1702 personnes de chaque côté, 3404 au total. Le Kremlin parle d'un échange prévu les 15 et 16 décembre, et le Bélarus dit qu'il aura lieu sur son territoire."
+        },
+        {
+         "etiquette": "Zaporijjia",
+         "texte": "Des frappes russes sur des autobus à Zaporijjia ont fait 27 morts, dont un enfant, et 71 blessés, selon le gouverneur Ivan Fedorov. À l'échelle du pays, les attaques ont tué 31 personnes en 24 heures. Cette nuit, la Russie a lancé 151 drones, dont 134 ont été abattus ou neutralisés, selon l'armée de l'air ukrainienne."
+        },
+        {
+         "etiquette": "Kyiv",
+         "texte": "Une voiture piégée a tué quatre personnes vendredi midi au centre de Kyiv. Selon une source policière anonyme, le général de brigade Serhii Sirchenko figure parmi les morts, ce que les autorités n'ont pas confirmé officiellement. Le SBU parle d'un attentat terroriste lié à la Russie, et Zelensky affirme que le suspect a fui vers la Pologne, puis par le Bélarus."
+        },
+        {
+         "etiquette": "Golfe et Yémen",
+         "texte": "La coalition menée par l'Arabie saoudite dit avoir intercepté deux missiles balistiques houthis tirés vers Riyad. Au Yémen, les forces gouvernementales disent avoir repoussé plusieurs assauts houthis contre la ville assiégée de Taïz. Les Gardiens de la révolution iraniens affirment que deux pétroliers « voyous » ont explosé dans le détroit d'Ormuz, une version qu'aucune autre source ne confirme pour l'instant."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Des attaques israéliennes ont tué au moins neuf Palestiniens à Gaza et un jeune homme de 22 ans près de Ramallah, en Cisjordanie, vendredi, au premier jour du gouvernement de Gadi Eisenkot, selon Al Jazeera. La Knesset lui avait accordé sa confiance la veille, par 58 voix contre 50."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent (trêve)",
+         "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+        },
+        {
+         "nom": "Al Jazeera (trêve)",
+         "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+         "nom": "Kyiv Independent (prisonniers)",
+         "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+        },
+        {
+         "nom": "Kyiv Independent (bilan)",
+         "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+        },
+        {
+         "nom": "Kyiv Independent (Kyiv)",
+         "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+        },
+        {
+         "nom": "Al Jazeera (Golfe, en direct)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+        }
+       ]
+      },
+      {
+       "titre": "Explosion meurtrière dans une usine d'explosifs près de Belgrade",
+       "paras": [
+        "Une forte explosion, suivie d'une série de détonations, a frappé vers 3 h 30, heure locale, l'usine de défense Prva Iskra à Baric, au sud de Belgrade, en Serbie. L'entreprise d'État fabrique des explosifs et des employés travaillaient sur le quart de nuit.",
+        "Le ministère serbe de la Santé, cité par la BBC, parle d'au moins 700 blessés et de plusieurs morts. Des maisons ont été endommagées et les autorités demandent aux résidents de ne pas boire l'eau du réseau. La cause reste inconnue, et ce bilan provisoire vient d'une seule source lue ce matin."
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Le pétrole chute d'environ 6 % et entraîne la Bourse de Toronto",
+       "paras": [
+        "Le baril de WTI a reculé d'environ 6 % vendredi, autour de 77 $ US, selon Trading Economics. Le vote de la Chambre des représentants contre la guerre en Iran et l'arrivée au pouvoir de Gadi Eisenkot en Israël ont réduit les craintes de perturbations de l'offre.",
+        "L'indice S&P/TSX a perdu environ 0,4 %, à 34 712 points, tiré vers le bas par l'énergie. Canadian Natural et Suncor ont glissé de plus de 5 %, alors que l'or a gagné plus de 1 %. Mark Carney a déclaré que les négociations commerciales avec les États-Unis n'ont pas avancé depuis sa dernière rencontre avec Donald Trump."
+       ],
+       "sources": [
+        {
+         "nom": "Trading Economics (TSX)",
+         "url": "https://tradingeconomics.com/canada/stock-market"
+        },
+        {
+         "nom": "Trading Economics (pétrole)",
+         "url": "https://tradingeconomics.com/commodity/crude-oil"
+        }
+       ]
+      },
+      {
+       "titre": "Stellantis garde son usine de Brampton",
+       "paras": [
+        "Stellantis renonce à vendre son usine d'assemblage de Brampton, en Ontario, à l'entreprise de défense Roshel. En vertu d'une entente-cadre de trois ans, le constructeur pourra recevoir jusqu'à 159 M$ par année en fonds publics, dont les deux tiers d'Ottawa, pour convertir le site en parc industriel.",
+        "D'ici le 1er juillet 2027, Stellantis doit s'engager à créer 350 emplois à temps plein liés à l'automobile d'ici la fin de 2029. L'usine est à l'arrêt depuis environ trois ans et quelque 2200 travailleurs ont été mis à pied. Roshel se dit déçue."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306603/stellantis-usine-brampton-roshel"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Le projet de loi sur les trois semaines de vacances est déposé",
+       "paras": [
+        "Le ministre du Travail, Mathieu Lebrun, a déposé vendredi le projet de loi 5. Les salariés comptant un an de service continu chez le même employeur auraient droit à trois semaines de vacances, dont deux consécutives, et l'indemnité passerait de 4 % à 6 % du salaire brut. La mesure entrerait en vigueur le 31 décembre 2027 et toucherait environ 275 000 travailleurs, selon le premier ministre.",
+        "Québec solidaire votera pour, et le Parti libéral appuie le principe tout en demandant des consultations. Éric Duhaime s'inquiète des coûts pour les PME. Selon un sondage de la FCEI, 74 % des dirigeants de PME s'y opposent. Le ministre Stéphane Paquet exclut toute mesure d'atténuation propre à ce projet et renvoie à une baisse prévue du taux d'impôt des entreprises de 11,5 % à 9,5 %."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306829/depot-projet-loi-trois-semaines-vacances"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/politique/article/trois-semaines-de-vacances-duhaime-exprime-sa-reticence/"
+        }
+       ]
+      },
+      {
+       "titre": "Québec suspend le nouveau Code du bâtiment",
+       "paras": [
+        "Le ministre Mathieu Lebrun suspend pour une durée indéterminée l'entrée en vigueur du nouveau Code du bâtiment, prévue à l'automne 2027. Il dit vouloir corriger des « aberrations », dont l'obligation imposée à Granby d'installer des gicleurs au-dessus de sa piscine intérieure.",
+        "L'APCHQ et la Corporation des entrepreneurs généraux du Québec saluent la décision. L'Association de la construction du Québec estimait que le code aurait fait grimper les coûts de 7 % à 18 % dans le secteur institutionnel, commercial et industriel. L'Office des personnes handicapées s'inquiète des effets sur l'accessibilité."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Un fromage québécois vendu chez Costco rappelé pour la listériose",
+       "paras": [
+        "Le Fromage au Village, de Lorrainville au Témiscamingue, rappelle son fromage à l'ail noir de 500 g en raison d'une possible contamination à la Listeria. Les dates « meilleur avant » touchées vont du 25 mai au 12 juillet 2027.",
+        "Costco offre un remboursement complet aux clients qui rapportent le produit en magasin. L'Agence canadienne d'inspection des aliments a élargi l'avis à d'autres fromages de la marque vendus au Québec et en Ontario, et ne signale aucune maladie liée à ces produits."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/un-fromage-quebecois-vise-par-un-rappel-costco-propose-a-ses-clients-un-remboursement-integral-pour-ces-produits/"
+        }
+       ]
+      },
+      {
+       "titre": "La croix du mont Royal s'illumine de nouveau",
+       "paras": [
+        "Éteinte depuis l'été pour une restauration majeure, la croix du mont Royal est de nouveau éclairée depuis vendredi soir, près d'un an plus tôt que prévu, grâce à un automne clément. Le nouvel éclairage DEL rappelle celui d'origine, en 1924.",
+        "Les travaux reprendront en 2027 pour terminer l'éclairage du bas de la croix et repeindre la structure. Le projet coûte environ 3,8 M$, dont 1,1 M$ de Québec, et doit se terminer à l'automne 2027."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/regions/grand-montreal/article/les-lumieres-de-la-croix-du-mont-royal-sont-de-retour/"
+        }
+       ]
+      },
+      {
+       "titre": "Le tramway de Québec traversera le parc Jean-Paul-L'Allier",
+       "paras": [
+        "CDPQ Infra a dévoilé jeudi un nouveau tracé du tramway dans Saint-Roch, qui passera en diagonale dans le parc Jean-Paul-L'Allier, où une station sera aménagée. La Ville et CDPQ Infra disent que le projet respecte l'enveloppe de 7,6 G$, et le budget final est attendu en juillet 2027.",
+        "Des commerçants du secteur s'attendent à plus d'achalandage, alors que des résidents regrettent la perte d'un parc fréquenté par les familles."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/transport/article/nouveau-trace-du-tramway-de-quebec-des-reactions-mitigees-dans-saint-roch/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Meta lance Edits Plus, un forfait payant pour son appli de montage",
+       "paras": [
+        "Meta ajoute à Edits un forfait Edits Plus à 4,99 $ US par mois, avec 200 Go de stockage infonuagique et des limites plus élevées pour les fonctions d'IA, comme les transitions automatiques, la restylisation vidéo et l'assistant Edits, qui s'appuie sur les statistiques Instagram pour suggérer des idées de contenu.",
+        "La version gratuite, Edits Cloud, offre 10 Go de stockage. La synchronisation fonctionne sur iOS et Android, et Meta prépare l'accès sur ordinateur. L'article ne précise pas les pays où le forfait est offert."
+       ],
+       "sources": [
+        {
+         "nom": "TechCrunch",
+         "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+        }
+       ]
+      },
+      {
+       "titre": "YouTube teste le montage par conversation avec l'IA, au Canada aussi",
+       "paras": [
+        "Dans l'appli YouTube Create, des créateurs peuvent demander en anglais à une IA d'organiser leurs plans, d'ajouter un titre ou de choisir une musique. L'outil s'appelle Edit Assist pour les vidéos ordinaires et « Help me edit » pour les Shorts, et il travaille seulement avec les images déjà tournées.",
+        "On peut passer en tout temps à l'éditeur classique pour ajuster la ligne de temps. Le test vise un groupe restreint de créateurs dans 14 pays, dont le Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
+        }
+       ]
+      },
+      {
+       "titre": "Instagram explique ses algorithmes dans un balado",
+       "paras": [
+        "Instagram lance en Australie ReelTalk, un balado vidéo animé par Jimmy Rees sur ce qui façonne les recommandations. Meta y rappelle que le fil, les stories, Explorer et les Reels fonctionnent chacun avec leur propre classement.",
+        "Les signaux cités sont ce qu'une personne regarde, aime, enregistre ou partage, en plus de ses réactions directes. Meta mentionne aussi les outils Your Algorithm, Pas intéressé et la réinitialisation des recommandations, sans préciser où ils sont offerts."
+       ],
+       "sources": [
+        {
+         "nom": "Meta",
+         "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
+        },
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/one-year-into-australias-under-16-ban-instagram-starts-an-algorithm-podcast/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-11",
    "jour": "Vendredi 11 décembre 2026",
    "court": "Ven. 11 déc.",
@@ -1193,198 +1440,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/youtube-brings-ai-chatbot-to-livestreams/875938/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-05",
-   "jour": "Samedi 5 décembre 2026",
-   "court": "Sam. 5 déc.",
-   "heure": "18 h 24",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "La Russie a lancé des frappes de missiles et de drones de vendredi soir à samedi, qui ont fait au moins 12 morts, notamment à Kyiv, à Kaniv, à Zaporijjia et à Rivne. Selon Volodymyr Zelensky, Moscou a tiré 25 missiles de croisière, tous abattus, et 123 drones à longue portée, en plus de missiles balistiques que l'Ukraine n'a pas les moyens d'intercepter. À Kaniv, un barrage qui porte la seule route de la ville au-dessus du Dniepr a été endommagé et fermé. Vendredi, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'Ukraine, l'UE et l'OTAN ont demandé à Moscou de fixer une date pour des négociations; le Kremlin juge la participation européenne « très problématique ». Samedi, la cheffe du MI6, Blaise Metreweli, a estimé à plus de 600 000 le nombre de soldats russes tués depuis le début de l'invasion."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "La guerre entre les États-Unis et l'Iran se poursuit sans fin en vue. Un F-16 américain s'est abîmé vendredi près du détroit d'Ormuz; le pilote a été secouru et la cause fait l'objet d'une enquête, selon le commandement américain, tandis que l'Iran affirme que l'appareil a été abattu par un autre F-16 américain. Samedi, les Gardiens de la révolution ont dit avoir saisi un navire américain sans équipage et affirment que cinq pétroliers brûlent dans le détroit, ce qui n'a pas été confirmé de façon indépendante. Au Forum de Doha, le ministre iranien des Affaires étrangères, Abbas Araghchi, a dit que la suite des négociations dépend de Washington et que la proposition iranienne tient toujours."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Le cessez-le-feu entre Israël et le Hamas tient depuis plus d'un an, mais les conditions de vie se détériorent avec les pluies d'hiver. Douze camps de déplacés ont été inondés pendant la nuit, touchant plus de 4000 personnes, et des dizaines de milliers de tentes ont été inondées cette semaine. L'OMS rapporte 570 cas de méningite depuis la mi-octobre, quatre fois plus que l'an dernier à pareille date, surtout chez des bébés de moins d'un an."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera (Ukraine)",
-         "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
-        },
-        {
-         "nom": "Radio-Canada (MI6)",
-         "url": "https://ici.radio-canada.ca/article/info/2305294/plus-600000-soldats-russes-tues-ukraine-cheffe-mi6"
-        },
-        {
-         "nom": "Radio-Canada (négociations)",
-         "url": "https://ici.radio-canada.ca/article/info/2305118/russie-ukraine-conflit-royaume-uni-france-europe"
-        },
-        {
-         "nom": "Al Jazeera (F-16)",
-         "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
-        },
-        {
-         "nom": "Noovo Info / AP (Iran)",
-         "url": "https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/la-situation-reste-instable-concernant-la-guerre-avec-les-etats-unis-selon-liran/"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease"
-        }
-       ]
-      },
-      {
-       "titre": "Attaque meurtrière à la mine Reko Diq de Barrick au Pakistan",
-       "paras": [
-        "Une attaque armée avec prise d'otages a frappé vendredi soir le site minier de Reko Diq, au Baloutchistan, exploité par la minière canadienne Barrick. Le bilan fait état de trois étrangers tués (un Australien et deux Sud-Africains), de cinq civils pakistanais et d'un soldat, en plus de 14 blessés. Le Front de libération du Baloutchistan a revendiqué l'attaque, et l'armée a évacué plus de 1000 employés. Barrick détient 50 % du projet et avait annoncé en avril un réexamen en raison des risques pour la sécurité."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305252/pakistan-mine-attaque-canada-barrick"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Le chômage recule à 6,4 % au Canada et à 5,3 % au Québec",
-       "paras": [
-        "Le Canada a créé 24 000 emplois en novembre, ce qui met fin à trois mois de pertes, selon Statistique Canada. Le taux de chômage a reculé de 0,3 point à 6,4 %, surtout parce que moins de gens cherchaient un emploi. Au Québec, l'emploi a augmenté de 16 000 et le taux de chômage a baissé à 5,3 %, mais la province compte 89 000 emplois de moins qu'il y a un an. Le salaire horaire moyen a progressé de 2,4 % sur un an au pays. La Banque du Canada annonce sa prochaine décision sur les taux le 9 décembre."
-       ],
-       "sources": [
-        {
-         "nom": "Statistique Canada",
-         "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-fra.htm"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305006/taux-chomage-enquete-population-active-novembre"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Québec crée une cellule de crise contre les féminicides",
-       "paras": [
-        "Le gouvernement péquiste met sur pied une cellule de crise pour lutter contre les féminicides, dirigée par la ministre de la Condition féminine, Elsie Lefebvre, avec les ministres de la Justice et de la Sécurité publique. Plus de 20 féminicides présumés ont été recensés au Québec depuis le début de l'année. La cellule se réunira tous les trois mois à partir de cet hiver et invitera des groupes de la société civile. Elle n'obtient pas de budget supplémentaire; le gouvernement rappelle ses promesses de 70 à 80 places d'hébergement de plus et de 800 policiers additionnels."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada / La Presse canadienne",
-         "url": "https://ici.radio-canada.ca/article/info/2305330/quebec-cellule-crise-feminicides"
-        }
-       ]
-      },
-      {
-       "titre": "Le PQ veut prolonger de deux ans le moratoire sur les évictions",
-       "paras": [
-        "La ministre de l'Habitation, Elsie Lefebvre, a déposé le projet de loi 2, qui prolongerait de deux ans le moratoire interdisant d'évincer un locataire pour subdiviser, agrandir ou changer l'affectation d'un logement. Le moratoire, en vigueur depuis juin 2024, devait prendre fin à l'été 2027. Comme les avis d'éviction pour les baux du 30 juin 2027 doivent être envoyés avant le 31 décembre, la ministre vise une adoption avant Noël; selon elle, le projet de loi annulerait les avis déjà reçus. Québec solidaire a déposé jeudi son propre projet de loi, qui ajoute une trêve hivernale."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada / La Presse canadienne",
-         "url": "https://ici.radio-canada.ca/article/info/2305057/moratoire-evictions-prolongation"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Boissons énergisantes interdites aux moins de 16 ans dès vendredi",
-       "paras": [
-        "À partir du 11 décembre, la vente de boissons énergisantes aux moins de 16 ans sera interdite partout au Québec, une première au Canada. La loi vise les boissons qui contiennent au moins 150 mg de caféine par litre avec d'autres ingrédients comme la taurine; le café et le thé sont exclus. Les amendes vont de 500 $ à 1500 $ pour un employé fautif et de 2500 $ à 15 000 $ pour un commerce, alors que le jeune qui achète risque 100 $. Les associations de détaillants réclament une liste officielle des produits visés et une campagne d'information du gouvernement."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305316/boisson-energisante-quebec-commerces"
-        },
-        {
-         "nom": "Gouvernement du Québec",
-         "url": "https://www.quebec.ca/sante/alimentation/saines-habitudes-alimentaires/boissons-energisantes/loi-boissons-energisantes"
-        }
-       ]
-      },
-      {
-       "titre": "Le Canadien met fin à sa série de six défaites",
-       "paras": [
-        "Le Canadien a battu les Panthers de la Floride 4 à 2 samedi après-midi au Centre Bell. Nick Suzuki a marqué le but gagnant en avantage numérique en troisième période, et Oliver Kapanen a compté deux fois. C'était la plus longue série de défaites de l'équipe depuis la saison 2022-2023; sa dernière victoire remontait au 19 novembre. Dylan Larkin, récemment acquis, avait perdu ses cinq premiers matchs avec le Tricolore."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada Sports",
-         "url": "https://ici.radio-canada.ca/article/sports/2305308/canadien-montreal-fin-defaite-panthers"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Instagram et Facebook limitent la portée du contenu IA non étiqueté",
-       "paras": [
-        "Depuis le 2 décembre, Instagram retire des recommandations les images, vidéos et sons réalistes générés par IA que le créateur n'a pas étiquetés; les images photoréalistes sont maintenant incluses. Le créateur est avisé, peut ajouter l'étiquette pour récupérer sa portée ou demander une révision, et des publications répétées sans étiquette peuvent pénaliser tout le profil. Instagram et Edits affichent aussi un avis avant la publication quand le fichier contient des signaux d'IA, et une nouvelle étiquette indique le contenu capté avec la caméra d'Instagram. Facebook applique des règles semblables et remplace l'étiquette « AI Creator » des Pages par « AI-generated Page ». Les annonces ne précisent pas les pays visés, Canada compris."
-       ],
-       "sources": [
-        {
-         "nom": "Instagram (blogue des créateurs)",
-         "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
-        },
-        {
-         "nom": "Social Media Today (Facebook)",
-         "url": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/"
-        },
-        {
-         "nom": "Social Media Today (Instagram)",
-         "url": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
-        }
-       ]
-      },
-      {
-       "titre": "Environ 42 % des publications LinkedIn montrent des signes d'IA",
-       "paras": [
-        "Selon un rapport de GPTZero, une entreprise de détection d'IA, environ 42 % des publications LinkedIn analysées de juin à octobre présentaient des signes de rédaction par IA, contre 25 % sur Facebook. Sur l'ensemble des plateformes étudiées, la part du contenu signalé est passée d'environ 10 % en février à un peu plus de 19 % en octobre. L'échantillon compte 43 millions de publications recueillies par l'extension de navigateur de GPTZero, une méthode qui peut fausser les comparaisons entre plateformes. LinkedIn a ajouté en août une option pour signaler le contenu IA de faible qualité."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/"
-        },
-        {
-         "nom": "GPTZero",
-         "url": "https://gptzero.me/news/scrolling-through-ghosts"
         }
        ]
       }
