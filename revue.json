@@ -4,8 +4,48 @@
    "id": "2026-12-13",
    "jour": "Dimanche 13 décembre 2026",
    "court": "Dim. 13 déc.",
-   "heure": "4 h 18",
+   "heure": "6 h 10",
    "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "L'achat local pendant les Fêtes",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Samedi, l'initiative « Le 12 du 12, j'achète une 12 », née en Estrie, soulignait ses 10 ans en invitant les gens à acheter une caisse de bière d'une microbrasserie locale, et Radio-Canada en a fait un reportage. Le même jour, Noovo Info publiait un sondage Léger pour TD où 51 % des Canadiens disent accorder plus d'importance cette année aux aliments et boissons d'ici."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Selon ce sondage, près de la moitié des gens vérifient toujours ou souvent la provenance de ce qu'ils achètent pour les Fêtes, et 28 % sont prêts à payer plus cher pour un produit local. Un commerce d'ici gagne donc à montrer clairement ce qui est fait ou fourni au Québec, dans ses publications comme en magasin. Le même sondage indique que les publications des Fêtes vues en ligne poussent 52 % des Canadiens à en faire plus, et 69 % chez la génération Z."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, présente les deux chiffres du sondage et montre un exemple de publication qui met la provenance en évidence."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "La moitié de tes clients vérifient d'où vient ce qu'ils achètent pour les Fêtes cette année, selon un sondage Léger pour TD."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le 12 du 12 est déjà passé, aucune source lue ne montre que le sujet fait de grosses vagues sur les réseaux, et le conseil de mettre le local de l'avant reste connu de la plupart des commerçants."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306999/microbrasserie-marche-noel"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/economie/article/un-sondage-td-met-en-lumiere-levolution-des-habitudes-de-depenses-pendant-le-temps-des-fetes/"
+        }
+       ]
+      }
+     ]
+    },
     {
      "nom": "Monde",
      "items": [
@@ -14,11 +54,11 @@
        "paras": [
         {
          "etiquette": "Ukraine, diplomatie",
-         "texte": "À Miami samedi, Donald Trump a affirmé que Vladimir Poutine veut un accord de paix plus que Volodymyr Zelensky. Selon le Kyiv Independent, Moscou continue de rejeter le cessez-le-feu immédiat proposé par Kyiv et exige des parties des régions de Donetsk et de Louhansk que ses troupes n'ont pas conquises. Invité par Zelensky à visiter l'Ukraine, Trump a répondu qu'il irait une fois la paix conclue."
+         "texte": "À Miami samedi, Donald Trump a affirmé que Vladimir Poutine veut un accord de paix plus que Volodymyr Zelensky. Selon le Kyiv Independent, Moscou rejette toujours le cessez-le-feu immédiat appuyé par Kyiv et exige des parties des régions de Donetsk et de Louhansk que ses troupes n'ont pas conquises. Invité par Zelensky à visiter l'Ukraine, Trump a répondu qu'il irait une fois la paix conclue."
         },
         {
          "etiquette": "G20 à Miami",
-         "texte": "Le sommet du G20 se tient lundi et mardi au Trump National Doral, près de Miami. Selon Trump, Poutine y participera par vidéo et Sergueï Lavrov sera sur place, ce que Moscou n'avait pas confirmé dans l'immédiat. L'Ukraine n'est pas invitée, et Zelensky a déploré cette exclusion en entrevue à Sky News."
+         "texte": "Le sommet du G20 se tient lundi et mardi au Trump National Doral, près de Miami. Selon Trump, Poutine y participera par vidéo et Sergueï Lavrov sera sur place, ce que Moscou n'avait pas confirmé dans l'immédiat. L'Ukraine n'est pas invitée, et Zelensky a déploré cette exclusion en entrevue à Sky News. Mark Carney compte demander une rencontre bilatérale avec Trump, mais Marco Rubio ne s'attend pas à un accord commercial final dans les prochains jours, selon Radio-Canada."
         },
         {
          "etiquette": "Ukraine, frappes",
@@ -30,7 +70,7 @@
         },
         {
          "etiquette": "Gaza et Israël",
-         "texte": "Des attaques israéliennes ont tué au moins neuf Palestiniens à Gaza samedi, dont une femme enceinte et son mari à Al-Mawasi, selon des sources médicales citées par Al Jazeera. Le ministère de la Santé de Gaza compte au moins 1763 morts depuis le cessez-le-feu d'octobre 2025. À Tel-Aviv, des rassemblements rivaux ont eu lieu pour et contre le nouveau gouvernement de Gadi Eisenkot, et la police a procédé à 30 arrestations."
+         "texte": "Des attaques israéliennes ont tué au moins neuf Palestiniens à Gaza samedi, dont une femme enceinte et son mari à Al-Mawasi, selon des sources médicales citées par Al Jazeera. Le ministère de la Santé de Gaza compte 1763 morts depuis le cessez-le-feu d'octobre 2025. À Tel-Aviv, des rassemblements rivaux ont eu lieu pour et contre le nouveau gouvernement de Gadi Eisenkot, et la police a arrêté 30 personnes, selon le Times of Israel."
         }
        ],
        "sources": [
@@ -41,6 +81,10 @@
         {
          "nom": "Al Jazeera (G20)",
          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+        },
+        {
+         "nom": "Radio-Canada (Carney au G20)",
+         "url": "https://ici.radio-canada.ca/article/info/2306817/trump-g20-carney-sommet-miami"
         },
         {
          "nom": "Kyiv Independent (bilan)",
@@ -63,7 +107,7 @@
       {
        "titre": "Le premier ministre belge démissionne",
        "paras": [
-        "Bart De Wever a remis samedi la démission de son gouvernement, faute d'appui de ses quatre partenaires de coalition pour ses propositions budgétaires. Le désaccord porte sur la façon de réduire le déficit de 10 milliards d'euros d'ici 2029. Le roi Philippe a accepté la démission et demandé au gouvernement de rester en poste par intérim. On ignore pour l'instant si des élections seront nécessaires, et le Kyiv Independent note que la crise ajoute au risque de paralysie du budget européen et du soutien à l'Ukraine en 2027."
+        "Bart De Wever a remis samedi la démission de son gouvernement, faute d'appui de ses quatre partenaires de coalition pour ses propositions budgétaires. Le désaccord porte sur la façon de réduire le déficit de 10 milliards d'euros d'ici 2029. Le roi Philippe a accepté la démission et demandé au gouvernement de rester en poste par intérim. On ignore si des élections seront nécessaires; le Kyiv Independent les juge possibles dès février 2027 et note que la crise ajoute au risque de retard du budget européen et du soutien à l'Ukraine."
        ],
        "sources": [
         {
@@ -84,7 +128,7 @@
       {
        "titre": "Le Canada et l'Inde concluent leur accord de libre-échange",
        "paras": [
-        "Mark Carney et Narendra Modi ont annoncé samedi à Ottawa la fin des négociations d'un accord de partenariat économique global, amorcées en 2010. L'entente réduit ou élimine les obstacles sur plus de 95 % des échanges, et les 5 % restants touchent des secteurs déjà protégés, dont le laitier. Le ministre Maninder Sidhu cite entre autres le sirop d'érable du Québec, les bleuets de la Colombie-Britannique et les fruits de mer de l'Atlantique. Ottawa vise des échanges de 70 milliards de dollars d'ici 2030, et l'accord devrait entrer en vigueur dans un an, selon Radio-Canada."
+        "Mark Carney et Narendra Modi ont annoncé samedi à Ottawa la conclusion d'un accord de partenariat économique global, après des négociations intermittentes amorcées en 2010. L'entente réduit ou élimine les droits de douane sur plus de 95 % des échanges, et le secteur laitier fait partie des secteurs où les deux pays gardent des limites. Le ministre Maninder Sidhu cite entre autres le sirop d'érable du Québec, les bleuets de la Colombie-Britannique et les fruits de mer de l'Atlantique. Selon Radio-Canada, les échanges devraient doubler pour atteindre 70 milliards de dollars d'ici 2030, et l'accord entrerait en vigueur dans un an."
        ],
        "sources": [
         {
@@ -100,7 +144,7 @@
       {
        "titre": "Plus d'un Canadien sur deux dépense trop pendant les Fêtes",
        "paras": [
-        "Selon un sondage Léger mené pour TD du 18 au 25 novembre auprès de 1537 adultes, 55 % des Canadiens disent dépenser au-delà de leurs moyens pendant les Fêtes. Pour y arriver, 22 % réduisent leur épargne et 18 % leurs remboursements de dettes. Cette année, 36 % prévoient dépenser moins qu'en 2025, surtout en cadeaux. Aussi, 51 % accordent plus d'importance qu'avant aux aliments canadiens ou locaux, et 28 % se disent prêts à les payer plus cher."
+        "Selon un sondage Léger mené pour TD du 18 au 25 novembre auprès de 1537 adultes, 55 % des Canadiens disent dépenser au-delà de leurs moyens pendant les Fêtes. Parmi eux, 22 % réduisent leur épargne et 18 % leurs remboursements de dettes. Cette année, 36 % prévoient dépenser moins qu'en 2025, surtout en cadeaux. Aussi, 51 % accordent plus d'importance qu'avant aux aliments et boissons d'ici, et 28 % se disent prêts à les payer plus cher."
        ],
        "sources": [
         {
@@ -117,7 +161,7 @@
       {
        "titre": "Des centaines de personnes rendent hommage à Jacky Liang à Montréal",
        "paras": [
-        "Des centaines de personnes se sont rassemblées samedi au centre-ville de Montréal, près de l'Université Concordia, en mémoire de Jacky Liang, un chef cuisinier de 42 ans tué dans le métro de New York. Trois adolescents sont accusés. Le Conseil national des Canadiens asiatiques et des leaders de la communauté réclament plus de sécurité dans le métro, les autobus et le quartier chinois, ainsi que de l'éducation auprès des jeunes. Des marches semblables ont eu lieu le même jour à New York, Los Angeles et Toronto."
+        "Des centaines de personnes se sont rassemblées samedi au centre-ville de Montréal, près de l'Université Concordia, en mémoire de Jacky Liang, un chef cuisinier de 42 ans battu à mort dans le métro de New York le 25 novembre. Trois adolescents de 13, 15 et 17 ans sont accusés. Le Conseil national des Canadiens asiatiques réclame une présence policière visible dans le métro et le quartier chinois, et d'autres intervenants insistent sur la prévention auprès des jeunes. Des marches semblables ont eu lieu le même jour à New York, Los Angeles et Toronto."
        ],
        "sources": [
         {
@@ -150,7 +194,7 @@
       {
        "titre": "Caufield met fin à sa disette et le Canadien bat Columbus",
        "paras": [
-        "Le Canadien a battu les Blue Jackets 5 à 2 samedi à Columbus. Cole Caufield a ouvert la marque en avantage numérique, mettant fin à sa plus longue disette depuis l'arrivée de Martin St-Louis, et Juraj Slafkovsky, Zachary Bolduc, Dylan Larkin et Phillip Danault ont aussi marqué. Jakub Dobes a repoussé 24 tirs. Le Canadien avait une fiche de 2-7-2 à ses 11 matchs précédents et reçoit les Oilers lundi au Centre Bell."
+        "Le Canadien a battu les Blue Jackets 5 à 2 samedi à Columbus. Cole Caufield a marqué son premier but en 15 matchs, et Juraj Slafkovsky, Zachary Bolduc, Dylan Larkin et Phillip Danault ont aussi touché la cible. Lane Hutson a récolté trois aides et Jakub Dobes a repoussé 24 tirs. Le Canadien, qui n'avait gagné que deux de ses 11 derniers matchs, reçoit les Oilers lundi au Centre Bell."
        ],
        "sources": [
         {
@@ -162,7 +206,7 @@
       {
        "titre": "Le 12 du 12, on achète une 12 de microbrasserie",
        "paras": [
-        "Pour une dixième année, l'initiative « Le 12 du 12, j'achète une 12 », née en Estrie, invitait samedi les gens à acheter une caisse de 12 bières d'une microbrasserie locale. La Confrérie Artisans Brasseurs, de Windsor, y participe. Les brasseurs rappellent qu'aux marchés de Noël, la réglementation leur permet de faire goûter leurs produits, mais pas de vendre des bouteilles à emporter."
+        "Pour ses 10 ans, l'initiative « Le 12 du 12, j'achète une 12 », née en Estrie, invitait samedi les gens à acheter une caisse de 12 bières d'une microbrasserie locale. La Confrérie Artisans Brasseurs, de Windsor, y participe. Les brasseurs rappellent qu'aux marchés de Noël, la réglementation leur permet de faire goûter leurs produits, sans vendre de bouteilles à emporter, et souhaitent un cadre plus souple."
        ],
        "sources": [
         {
@@ -179,7 +223,7 @@
       {
        "titre": "Quatre sites créés par IA sur cinq échouent aux tests de vitesse de Google",
        "paras": [
-        "Annie Sullivan, ingénieure chez Google, a analysé 91 796 sites bâtis avec des outils d'IA comme Lovable, Base44, Bolt, Replit et v0. Seulement 18,8 % passent les trois critères Core Web Vitals, contre 52,1 % pour des sites comparables du Web. Le contenu principal y apparaît en 3,7 secondes en moyenne, contre 2,4 secondes ailleurs. Plus de la moitié de ces sites sont des vitrines ou des pages de produit, mais 52,3 % utilisent un rendu côté client, une architecture plus lourde. La présentation, donnée en novembre à Amsterdam, a été mise en ligne le 11 décembre."
+        "Annie Sullivan, ingénieure chez Google, a analysé 91 796 sites bâtis avec des outils d'IA comme Lovable, Base44, Bolt, Replit et v0. Seulement 18,8 % passent les trois critères Core Web Vitals, contre 52,1 % pour des sites comparables du Web. Le contenu principal y apparaît en 3,7 secondes en moyenne, contre 2,4 secondes ailleurs. Plus de la moitié de ces sites sont des vitrines ou des pages de produit, et 52,3 % utilisent un rendu côté client, une architecture plus lourde. La présentation, donnée en novembre à Amsterdam, a été mise en ligne le 11 décembre."
        ],
        "sources": [
         {
