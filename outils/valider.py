@@ -8,8 +8,8 @@ import json
 import re
 import sys
 
-ORDRE = ["À publier aujourd'hui?", "Monde", "Économie", "Québec", "Ça fait jaser au Québec", "Médias sociaux"]
-OBLIGATOIRES = ["Monde", "Économie", "Québec", "Ça fait jaser au Québec", "Médias sociaux"]
+ORDRE = ["L'angle du jour", "Monde", "Économie", "Québec", "Ça fait jaser au Québec", "Médias sociaux"]
+OBLIGATOIRES = ["L'angle du jour", "Monde", "Économie", "Québec", "Ça fait jaser au Québec", "Médias sociaux"]
 MAX_EDITIONS = 7
 
 
