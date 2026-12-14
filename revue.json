@@ -1,6 +1,222 @@
 {
  "editions": [
   {
+   "id": "2026-12-14",
+   "jour": "Lundi 14 décembre 2026",
+   "court": "Lun. 14 déc.",
+   "heure": "4 h 17",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le service client de Booking.com sur la sellette",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Un reportage de La Presse canadienne repris par Radio-Canada samedi rapporte une hausse des plaintes de clients qui disent courir des mois après un remboursement promis par Booking.com. Un groupe Facebook de clients mécontents compte plus de 23 000 membres."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Les clients décrivent surtout des transferts d'un service à l'autre, des réponses vagues et des promesses de remboursement sans suite. Un gîte, un hôtel ou un commerce local qui répond vite, par un vrai humain, et qui rembourse dans les délais se distingue des grandes plateformes. L'article rappelle qu'au Québec, un commerçant doit rembourser dans les 15 jours suivant une annulation."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb, face à la caméra, résume le reportage et rappelle la règle des 15 jours, puis invite les commerçants à afficher clairement leur façon de traiter les remboursements."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Au Québec, quand une réservation est annulée, tu as 15 jours pour rembourser ton client."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le reportage date de samedi, une seule source le rapporte et rien ne montre qu'il fait de grosses vagues au Québec, et le lien vise surtout l'hébergement plutôt que l'ensemble des PME."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada (La Presse canadienne)",
+         "url": "https://ici.radio-canada.ca/article/info/2306972/booking-service-client-remboursement"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine et G20",
+         "texte": "Le sommet du G20 s'ouvre aujourd'hui au complexe Doral de Donald Trump, en Floride. Sergueï Lavrov est arrivé à Miami dimanche soir pour diriger la délégation russe, et Vladimir Poutine doit participer par vidéo. Volodymyr Zelensky a reproché à Trump d'accueillir la Russie alors que l'Ukraine est exclue, et affirme que Moscou a lancé environ 1740 drones, près de 1500 bombes aériennes et plus de 80 missiles en une semaine."
+        },
+        {
+         "etiquette": "Ukraine, électricité",
+         "texte": "Des coupures planifiées touchent la plupart des régions ukrainiennes en continu, selon l'opérateur Ukrenergo, alors que les températures passent sous zéro. Dans la région de Tchernihiv, environ 67 000 abonnés ont perdu le courant après une frappe russe sur une installation électrique, selon le Kyiv Independent."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les Gardiens de la révolution iraniens disent avoir visé un centre de communications de la base aérienne Ali Al Salem, au Koweït, qui servirait à guider des drones américains. Le Koweït condamne des attaques « répétées et criminelles » et dit que sa défense aérienne a intercepté des drones; aucun dégât ni blessé n'est rapporté. Trump affirme qu'il opposera son veto à toute loi de défense qui limiterait les opérations contre l'Iran, selon Al Jazeera."
+        },
+        {
+         "etiquette": "Gaza et Israël",
+         "texte": "Une fillette palestinienne a été tuée par balle dimanche à l'est de Deir el-Balah, et une frappe sur une tente a tué trois personnes dans le même secteur, selon Al Jazeera. Le bilan depuis le cessez-le-feu d'octobre 2025 atteint 1773 morts, selon les autorités de santé de Gaza. Trump doit recevoir le premier ministre israélien Gadi Eisenkot à Mar-a-Lago la semaine du 20 décembre, pour son premier voyage aux États-Unis à ce titre."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent (Zelensky et G20)",
+         "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+        },
+        {
+         "nom": "Kyiv Independent (électricité)",
+         "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/"
+        },
+        {
+         "nom": "Al Jazeera (Koweït)",
+         "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+        },
+        {
+         "nom": "Al Jazeera (Golfe, en direct)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+        },
+        {
+         "nom": "Al Jazeera (Eisenkot)",
+         "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+        }
+       ]
+      },
+      {
+       "titre": "Un séisme fait au moins 61 morts dans le nord-ouest de la Chine",
+       "paras": [
+        "Un tremblement de terre de magnitude 5,8 selon le centre chinois des séismes (5,4 selon l'institut géologique américain) a frappé le comté de Huining, dans la province du Gansu, lundi à 5 h 13, heure locale. Les médias d'État font état d'au moins 61 morts, dont 2 dans la région voisine du Ningxia, et de 116 blessés. Plus de 6300 maisons ont été endommagées ou détruites, et des gens restent coincés sous les décombres. La neige et le froid compliquent les secours, selon Al Jazeera, qui s'appuie sur AP et Reuters."
+       ],
+       "sources": [
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Pas d'accord commercial en vue avec Washington au G20",
+       "paras": [
+        "Le représentant américain au Commerce, Jamieson Greer, a dit dimanche sur ABC que des questions restent en suspens avec le Canada dans l'automobile, l'acier et l'aluminium, tout en jugant qu'une entente pourrait venir rapidement. Marco Rubio et l'ambassadeur Pete Hoekstra jugent peu probable un accord pendant le sommet. Ottawa réclame la levée complète des droits de 50 % imposés cet été sur environ 5 % des exportations canadiennes, surtout des textiles, dont une partie vient du Québec. Trump menace de porter à 50 % les droits sur les véhicules canadiens en janvier faute d'entente."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse canadienne)",
+         "url": "https://www.noovo.info/nouvelles/economie/guerre-commerciale/article/accord-entre-le-canada-et-les-etats-unis-il-y-a-des-questions-en-suspens-selon-jamieson-greer/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Mort de Paul Martin, ancien premier ministre et député montréalais",
+       "paras": [
+        "Paul Martin est mort à 88 ans, ont annoncé ses trois fils dimanche soir, à la veille du sommet du G20 qu'il avait contribué à fonder en 1999. Élu dans LaSalle-Émard, à Montréal, en 1988, il a été ministre des Finances à partir de 1993, puis premier ministre de 2003 à 2006; son gouvernement a fait adopter la loi sur le mariage entre personnes de même sexe. Depuis Miami, Mark Carney a dit que le Canada a perdu « un grand Canadien ». Jean Chrétien, Stephen Harper, Justin Trudeau et Jean Charest lui ont aussi rendu hommage."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307179/deces-paul-martin-ministre-finance"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+        }
+       ]
+      },
+      {
+       "titre": "Douze projets informatiques inquiètent Québec",
+       "paras": [
+        "Radio-Canada a obtenu une analyse confidentielle datée d'octobre, préparée par le ministère de la Cybersécurité et du Numérique, qui recense 12 projets informatiques jugés préoccupants. Ensemble, ils valent environ 2 milliards de dollars, mais la facture pourrait atteindre 5 milliards. La moitié relève de Santé Québec, dont le système de finances et d'approvisionnement SIFA, passé d'une estimation de 96 M$ à 329 M$ en juillet. La liste comprend aussi Lexius, à la Justice, et le système de gestion policière de la Sûreté du Québec."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Antoine Cyr gagne sa première course de Coupe du monde",
+       "paras": [
+        "Le fondeur gatinois Antoine Cyr, 28 ans, a remporté le 5 km style libre de la Coupe du monde de ski de fond à Davos, en Suisse, devant le Norvégien Andreas Fjorden Ree, à 0,4 seconde. C'est la première victoire d'un Canadien en Coupe du monde depuis Alex Harvey, à Québec, en 2017. Ému, il a dédié sa victoire à son ami d'enfance, l'alpiniste Vincent Landry, mort dans une avalanche en Alberta une semaine plus tôt."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/sports/2307033/antoine-cyr-premiere-victoire-davos"
+        }
+       ]
+      },
+      {
+       "titre": "Des clients de Booking.com disent courir après leurs remboursements",
+       "paras": [
+        "Des clients rapportent des vols et des hébergements annulés sans remboursement, des transferts répétés d'un service à l'autre et des réponses vagues du service client de Booking.com. L'un d'eux réclamait 1333 $ depuis neuf mois; il en avait reçu 452 $ au 11 décembre, après les questions des journalistes. Booking.com n'a pas de permis de l'Office de la protection du consommateur, donc ses clients n'ont pas accès au fonds d'indemnisation des agences de voyages. Desjardins observe une hausse des demandes de rétrofacturation liées aux plateformes de voyage."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada (La Presse canadienne)",
+         "url": "https://ici.radio-canada.ca/article/info/2306972/booking-service-client-remboursement"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "TikTok publie ses prévisions de tendances pour 2027",
+       "paras": [
+        "TikTok a publié son rapport annuel de tendances destiné aux annonceurs, un document de 23 pages qui décrit neuf changements de comportement observés en 2026. Le rapport porte surtout sur la façon dont les sujets sont racontés, avec une étude de cas et des pistes pour les marques pour chaque tendance. TikTok estime que 54 millions de personnes ont acheté un produit en 2026 après avoir vu une vidéo sur l'appli, sans préciser sa méthode, selon Social Media Today."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/"
+        }
+       ]
+      },
+      {
+       "titre": "YouTube ajoute une caméra et un téléprompteur à son appli Create",
+       "paras": [
+        "L'appli de montage YouTube Create intègre maintenant une caméra et un téléprompteur, ce qui permet d'écrire, de filmer et de monter au même endroit, selon le PDG Neal Mohan. Les GIF sont aussi offerts dans les commentaires sur l'appli mobile, et arrivent graduellement sur le web. L'article ne précise pas les pays où ces fonctions sont offertes."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-13",
    "jour": "Dimanche 13 décembre 2026",
    "court": "Dim. 13 déc.",
@@ -1316,206 +1532,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-07",
-   "jour": "Lundi 7 décembre 2026",
-   "court": "Lun. 7 déc.",
-   "heure": "17 h 52",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Les attaques russes ont fait 7 morts et 47 blessés en une journée, selon les autorités ukrainiennes. Lundi matin, une bombe planante a frappé un quartier résidentiel d'Izioum, dans la région de Kharkiv, tuant deux personnes et en blessant au moins 11, dont cinq enfants. Dans la nuit, la Russie a lancé 114 drones, dont 88 ont été abattus ou brouillés. En visite à Londres, Volodymyr Zelensky a rencontré le premier ministre Andy Burnham, qui a annoncé l'envoi d'un lot important de missiles de croisière à longue portée Storm Shadow dès janvier. Le chef du renseignement ukrainien, Kyrylo Budanov, espère un échange de plus de 1000 prisonniers d'ici la fin de la semaine."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Un pétrolier a été frappé lundi par un projectile inconnu dans le détroit d'Ormuz, selon l'agence maritime britannique UKMTO, après que la marine iranienne eut affirmé qu'un pétrolier avait heurté une mine dans la partie est du détroit. Le bilan et l'état de l'équipage restent inconnus. Le ministre iranien des Affaires étrangères, Abbas Araghchi, a appelé à une « vraie paix » avec les États-Unis tout en disant Téhéran prêt à riposter durement."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Une frappe israélienne sur un appartement du quartier Cheikh Radwan, à Gaza, a fait au moins deux morts et plusieurs blessés graves tôt lundi, au lendemain de la mort du chef de la branche armée du Hamas. Selon le diffuseur public israélien Kan, l'armée visait le commandant adjoint du bataillon de Jabalia du Hamas. Le ministère de la Santé de Gaza compte au moins 1739 morts depuis l'entrée en vigueur du cessez-le-feu d'octobre 2025. Les pluies et les inondations aggravent la situation des déplacés qui vivent sous la tente."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent (frappes)",
-         "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
-        },
-        {
-         "nom": "Radio-Canada (missiles britanniques)",
-         "url": "https://ici.radio-canada.ca/article/info/2305566/royaume-uni-missile-longue-portee-ukraine"
-        },
-        {
-         "nom": "Kyiv Independent (Storm Shadow)",
-         "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
-        },
-        {
-         "nom": "Al Jazeera (Golfe, en direct)",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
-        }
-       ]
-      },
-      {
-       "titre": "Gadi Eisenkot dit pouvoir former un gouvernement en Israël",
-       "paras": [
-        "Dimanche soir, à environ trois heures de l'échéance, le centriste Gadi Eisenkot a annoncé au président Isaac Herzog qu'il peut former un gouvernement d'urgence minoritaire pour succéder à Benyamin Nétanyahou, et il a refusé la prolongation de deux semaines. Son bloc compte 47 des 120 sièges de la Knesset, contre 46 pour le camp de Nétanyahou. Le parti arabe Raam (8 sièges) entend voter la confiance et la Liste unifiée (11 sièges) devrait s'abstenir, selon des médias. Le vote de confiance doit avoir lieu d'ici sept jours, possiblement mercredi, et une majorité relative suffit. Les négociations se poursuivent avec le parti ultraorthodoxe Judaïsme unifié de la Torah (7 sièges)."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada / AFP",
-         "url": "https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "L'ARC promet de simplifier l'impôt des petites entreprises",
-       "paras": [
-        "L'Agence du revenu du Canada a dévoilé lundi une feuille de route de trois ans, avec un plan en 14 points pour simplifier les déclarations des petites entreprises et des travailleurs autonomes. Parmi les mesures, l'ARC prévoit préremplir les déclarations pour les situations fiscales récurrentes, élargir le rappel téléphonique pour les entreprises, créer un portail en ligne et doter ses agents d'un assistant basé sur l'IA. L'annonce a été faite par Wayne Long, secrétaire d'État responsable de l'ARC. Les conservateurs jugent ces mesures superficielles et réclament une commission royale sur la Loi de l'impôt sur le revenu."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305570/arc-mesures-fiscales-petites-entreprises"
-        }
-       ]
-      },
-      {
-       "titre": "Wall Street passe aux transactions 23 heures sur 24",
-       "paras": [
-        "La Bourse de New York a lancé lundi sa première séance de 23 heures, suivie notamment par le Nasdaq, NYSE Arca et des marchés de Cboe. Les échanges ont lieu du dimanche 21 h au vendredi 20 h, heure de New York, avec une pause d'une heure chaque soir, et la séance principale garde ses heures habituelles. Les transactions hors séance représentent pour l'instant 0,9 % des volumes quotidiens moyens, et plusieurs intervenants doutent du succès de l'initiative."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305463/wall-street-bourse-23-heures-seance-new-york"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "St-Pierre Plamondon maintient la baisse de la taxe sur l'essence",
-       "paras": [
-        "Le premier ministre Paul St-Pierre Plamondon répète qu'il réduira la taxe sur l'essence d'ici la mi-janvier, à la fin de ses 100 premiers jours. Le PQ avait promis de couper de moitié la TVQ sur l'essence pendant au moins un an, soit environ 7 cents le litre, une mesure évaluée à 700 M$ sur deux ans. Le prix moyen de l'essence ordinaire est déjà d'environ 1,53 $ le litre au Québec, contre près de 1,96 $ au moment de la promesse. La baisse pourrait être annoncée jeudi, lors de la mise à jour économique du ministre des Finances, Nicolas Marceau; le Parti conservateur du Québec, qui détient la balance du pouvoir avec Québec solidaire, appuie la mesure."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305575/taxe-essence-quebec-promesse-pq"
-        }
-       ]
-      },
-      {
-       "titre": "La TVQ revient sur certains aliments, 22,5 M$ pour l'aide alimentaire",
-       "paras": [
-        "Le gouvernement péquiste annule l'exemption de TVQ en vigueur depuis le 15 juillet sur certains aliments, comme les fruits coupés, les noix salées, les barres tendres et les pâtisseries en portions individuelles; la date du retour de la taxe reste à confirmer par Revenu Québec. L'exemption coûtait environ 100 M$ par année. Lundi, à Moisson Montréal, le premier ministre a annoncé 22,5 M$ pour les organismes d'aide alimentaire, dont 11 M$ pour les popotes roulantes et 7,5 M$ pour les banques alimentaires. Selon Banques alimentaires du Québec, le réseau répond à 3,2 millions de demandes d'aide par mois, une hausse de 43 % en cinq ans."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305503/quebec-22-millions-aide-alimentaire-supplementaire"
-        },
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/retour-tvq-produits-epicerie-quebec"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Le Canadien échappe une avance contre les Sénateurs",
-       "paras": [
-        "Au lendemain de la victoire qui avait mis fin à sa série de six revers, le Canadien s'est incliné 2 à 1 dimanche au Centre Bell contre les Sénateurs d'Ottawa. Nick Suzuki a marqué en première période, son 500e point dans la LNH, mais Dylan Cozens et Stephen Halliday ont renversé la situation en moins d'une minute en troisième. Samuel Ersson a repoussé 32 tirs. C'est une septième défaite en huit matchs pour le Tricolore, qui reçoit les Golden Knights de Vegas mardi."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada Sports",
-         "url": "https://ici.radio-canada.ca/article/sports/2305442/canadien-senateurs-erssen-suzuki-lnh"
-        }
-       ]
-      },
-      {
-       "titre": "Une tempête en plusieurs vagues balaie le Québec",
-       "paras": [
-        "Plus de 90 secteurs étaient sous avertissement d'Environnement Canada lundi, et Sept-Îles et Port-Cartier sont en alerte orange avec 30 à 40 cm de neige attendus d'ici mardi matin. Le Bas-Saint-Laurent et l'intérieur de la Gaspésie ont reçu de la pluie verglaçante, et des vents de 70 à 90 km/h touchent le sud de la province, de Montréal à Québec. Lundi matin, plus de 23 500 clients d'Hydro-Québec étaient privés d'électricité, surtout en Estrie et en Montérégie."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/tempete-hivernale-quebec-7-decembre-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Meta explique comment Threads recommande les publications",
-       "paras": [
-        "Meta a publié lundi un guide sur le fonctionnement des recommandations de Threads. Le fil de chaque utilisateur part des comptes suivis, des sujets qui l'intéressent et de ses communautés, puis Threads prédit s'il aimera, répondra, sauvegardera, partagera ou passera son chemin. Les premières réactions à une publication influencent sa diffusion à plus grande échelle, et les réponses peuvent elles-mêmes être recommandées à des gens qui ne suivent aucun des deux auteurs. Meta conseille d'être précis, de partager son expérience, de publier dans les communautés pertinentes et d'utiliser des étiquettes de sujet. Le guide ne précise pas les pays visés, Canada compris."
-       ],
-       "sources": [
-        {
-         "nom": "Meta",
-         "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube ouvre sa détection d'hypertrucages de visage à plus d'utilisateurs",
-       "paras": [
-        "Selon une vidéo de la chaîne Creator Insider publiée le 7 décembre, la détection de ressemblance de YouTube, qui repère les vidéos générées ou modifiées par IA montrant le visage d'une personne, arrive dans l'application mobile et s'ouvre à tous les utilisateurs connectés, avec ou sans chaîne. On peut s'y inscrire, recevoir des alertes et demander le retrait d'une vidéo. La page d'aide de YouTube réserve encore l'outil aux propriétaires et gestionnaires de chaînes de 18 ans et plus, une contradiction relevée par PPC Land. Les pays visés, Canada compris, ne sont pas précisés."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/"
-        },
-        {
-         "nom": "Aide YouTube",
-         "url": "https://support.google.com/youtube/answer/16440338"
-        }
-       ]
-      },
-      {
-       "titre": "TikTok publie son palmarès des tendances de 2026",
-       "paras": [
-        "TikTok a dévoilé son bilan annuel des moments, chansons et jeux qui ont marqué l'application en 2026. La chanson « hate that i made you love me » d'Ariana Grande arrive au premier rang aux États-Unis et dans le monde, et trois des dix artistes les plus populaires sont des groupes de K-pop. Les listes complètes sont accessibles en cherchant « 2026 trends » dans l'application. L'article ne présente aucun classement propre au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/"
         }
        ]
       }
