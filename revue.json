@@ -4,33 +4,33 @@
    "id": "2026-12-15",
    "jour": "Mardi 15 décembre 2026",
    "court": "Mar. 15 déc.",
-   "heure": "1 h 44",
+   "heure": "4 h 20",
    "rubriques": [
     {
      "nom": "L'angle du jour",
      "items": [
       {
-       "titre": "Le menu de Dunkin' dévoilé avant son retour au Québec",
+       "titre": "Dunkin' montre son menu des mois avant d'ouvrir",
        "paras": [
         {
          "etiquette": "Pourquoi ça attire",
-         "texte": "Dunkin' a mis en ligne son menu canadien de plus de 100 produits, et Narcity souligne que plusieurs articles réclamés par les Québécois y figurent. La chaîne a quitté le Québec en 2018 et prévoit y ouvrir sept restaurants en 2027, selon Foodtastic, qui détient les droits au Canada."
+         "texte": "Dunkin' a mis en ligne son menu canadien de plus d'une centaine de produits, et Narcity rapporte que chaque nouvelle sur son retour est accueillie avec curiosité et nostalgie. La première succursale au pays doit ouvrir en février ou en mars 2027, en Ontario ou au Québec, et aucune adresse n'est encore confirmée."
         },
         {
          "etiquette": "L'angle",
-         "texte": "Pour un café, une boulangerie ou un casse-croûte local, l'arrivée annoncée d'une grande chaîne est un bon moment pour montrer ce qu'on fait que la chaîne ne fera jamais, comme un produit maison ou une recette d'ici. Les gens qui parlent de beignes cette semaine sont aussi ceux qui peuvent découvrir le commerce du coin."
+         "texte": "La chaîne fait parler d'elle des mois avant d'ouvrir en montrant d'avance ce qui s'en vient. Un commerce local qui prépare une ouverture, un déménagement ou un nouveau produit peut faire pareil à son échelle, en montrant le menu, les rénos ou les premiers essais quelques semaines avant le jour J."
         },
         {
          "etiquette": "Le format",
-         "texte": "Une story ou un Reel de 30 secondes où Seb, face à la caméra, rappelle le retour de Dunkin' et invite les commerçants à montrer leur produit vedette à la place de critiquer la chaîne."
+         "texte": "Une story ou un Reel de 30 secondes où Seb, face à la caméra, rappelle que Dunkin' dévoile son menu avant d'avoir une adresse, puis invite les commerçants à montrer ce qui s'en vient chez eux avant que ce soit prêt."
         },
         {
          "etiquette": "Première phrase",
-         "texte": "Dunkin' revient au Québec en 2027, et c'est le bon moment pour montrer ton beigne maison."
+         "texte": "Dunkin' ouvre seulement en 2027, et son menu fait déjà jaser au Québec."
         },
         {
          "etiquette": "Verdict",
-         "texte": "À passer : l'ouverture n'arrive pas avant février ou mars 2027, aucun emplacement n'est confirmé, et le conseil de se démarquer d'une chaîne reste général. Le sujet sera plus chaud le jour où la première succursale ouvrira."
+         "texte": "À passer : la jasette reste modeste pour un menu sans prix ni adresse, et le conseil de bâtir l'attente avant une ouverture se trouve facilement. Le sujet sera plus chaud le jour où la première succursale québécoise ouvrira."
         }
        ],
        "sources": [
@@ -54,50 +54,46 @@
        "paras": [
         {
          "etiquette": "Ukraine",
-         "texte": "Les attaques russes ont fait 3 morts et 29 blessés en une journée, selon les autorités locales, dont une enseignante tuée pendant un cours en ligne dans l'oblast de Dnipropetrovsk. Lundi soir, des bombes planantes ont blessé neuf personnes, dont un enfant, à Zaporijjia. L'Ukraine dit avoir frappé l'usine de drones Atlant-Aero à Taganrog, en Russie. Moscou a confirmé une trêve pour Noël et le Nouvel An, alors que ses trêves précédentes ont été violées à répétition."
-        },
-        {
-         "etiquette": "G20 et Ukraine",
-         "texte": "Au sommet du G20 près de Miami, Vladimir Poutine, en visioconférence, a nié avoir envahi l'Ukraine et a contesté la légitimité des autorités ukrainiennes. Il pose comme nouvelle condition à la paix la reconnaissance de la Cour constitutionnelle ukrainienne. Volodymyr Zelensky n'était pas invité. Mark Carney, Emmanuel Macron et Friedrich Merz ont dénoncé la guerre."
+         "texte": "Le ministère russe de la Défense a confirmé lundi trois trêves pour les Fêtes, du 23 au 25 décembre, du 30 décembre au 1er janvier et du 5 au 7 janvier, pendant lesquelles il dit suspendre les frappes d'artillerie, de missiles et de drones. Les dates diffèrent de celles évoquées par Donald Trump après son appel avec Vladimir Poutine le 11 décembre. Selon l'état-major ukrainien, la Russie avait violé plus de 10 700 fois sa trêve de Pâques orthodoxe. Neuf personnes, dont un enfant, ont été blessées par des bombes planantes à Zaporijjia, et l'Ukraine dit avoir frappé une usine de drones à Taganrog et une usine chimique dans l'oblast de Voronej."
         },
         {
          "etiquette": "Golfe persique",
-         "texte": "Les forces armées iraniennes affirment que huit pétroliers ont heurté des mines dans le détroit d'Ormuz en une journée, et un transporteur qatari dit que son navire a été touché par un objet non identifié. Le chef de la sécurité iranien, Mohsen Rezaei, menace de frapper tout endroit utilisé par les États-Unis et Israël pour attaquer l'Iran. Un missile houthi a été abattu près de Riyad, selon Al Jazeera."
+         "texte": "Les forces armées iraniennes affirment que huit pétroliers ont heurté des mines dans le détroit d'Ormuz en une journée. La Qatar Gas Transport Company dit qu'un de ses navires a été touché par un objet non identifié, sans préciser les dégâts. Le chef de la sécurité iranien, Mohsen Rezaei, menace de frapper tout endroit utilisé par les États-Unis et Israël pour attaquer l'Iran. Un missile houthi a été abattu près de Riyad, selon Al Jazeera, qui ne donne pas de détails."
         },
         {
-         "etiquette": "Israël",
-         "texte": "Le premier ministre Gadi Eisenkot a annoncé une commission d'enquête d'État de deux ans sur les attaques du 7 octobre 2023. Ses cinq membres seront nommés par le président de la Cour suprême, et ses recommandations ne seront pas contraignantes. Benyamin Nétanyahou, longtemps opposé à une telle enquête, rejette les accusations selon lesquelles il aurait été averti des plans du Hamas."
+         "etiquette": "Liban",
+         "texte": "Israël a frappé des installations souterraines du Hezbollah dans la vallée de la Bekaa, dont un site déjà utilisé pour produire des missiles, sans faire de victimes connues pour l'instant. C'est la première frappe au Liban approuvée par le nouveau premier ministre Gadi Eisenkot et son ministre de la Défense, Avigdor Lieberman, selon le quotidien Maariv. Le Hezbollah n'avait pas encore réagi."
         }
        ],
        "sources": [
         {
          "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/"
+         "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
         },
         {
          "nom": "Al Jazeera",
          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
         }
        ]
       },
       {
-       "titre": "Un G20 divisé, et Carney plaide pour la discipline budgétaire",
+       "titre": "Un G20 divisé autour de Poutine, et Carney prône la discipline budgétaire",
        "paras": [
-        "Le sommet du G20 s'est ouvert lundi au club de golf de Donald Trump à Doral, près de Miami, sans réponse commune sur la guerre en Ukraine. Trump a estimé que la responsabilité de la guerre était partagée, alors que Xi Jinping a critiqué le protectionnisme. L'Afrique du Sud, membre à part entière, a été exclue.",
-        "Mark Carney a affirmé que le ratio de la dette mondiale au PIB est presque à son plus haut depuis la Seconde Guerre mondiale et a appelé à limiter les dépenses de fonctionnement. Aucune rencontre formelle avec Trump n'était prévue, et Ottawa comme Washington jugent peu probable un accord commercial provisoire pendant le sommet."
+        "Le sommet du G20 s'est ouvert lundi à Doral, près de Miami. Vladimir Poutine y participe par visioconférence, et plusieurs dirigeants ont contesté la décision de Donald Trump de l'inviter. Volodymyr Zelensky n'a pas été invité, et l'Afrique du Sud, membre à part entière, a été exclue.",
+        "Mark Carney a demandé aux grandes économies de réduire leurs dépenses et d'alléger la réglementation, en rappelant que le ratio de la dette mondiale au PIB est presque aussi élevé qu'à la fin de la Seconde Guerre mondiale. Aucun tête-à-tête avec Trump n'était prévu, et les deux pays jugent peu probable l'annonce d'un accord commercial provisoire pendant le sommet."
        ],
        "sources": [
         {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307415/mark-carney-discipline-budgetaire-g20-miami"
         },
         {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/politique/article/une-rencontre-carney-trump-nest-pas-prevue-au-sommet-du-g20/"
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
         }
        ]
       }
@@ -107,10 +103,10 @@
      "nom": "Économie",
      "items": [
       {
-       "titre": "L'inflation ralentit à 2,4 % en novembre au Canada",
+       "titre": "L'inflation ralentit à 2,4 % au Canada",
        "paras": [
-        "L'inflation annuelle est passée de 3,1 % en octobre à 2,4 % en novembre, sous les 2,6 % attendus par les économistes sondés par Reuters. Le prix de l'essence a baissé de 13,6 % en un mois, la plus forte baisse depuis avril 2020, et l'inflation alimentaire a reculé à 1,5 %.",
-        "Au Québec, l'inflation est descendue de 3,4 % à 2,8 %. Le transport aérien a grimpé de 26 % sur un an. La Banque du Canada avait haussé son taux directeur à 2,75 % la semaine dernière."
+        "L'inflation annuelle est passée de 3,1 % en octobre à 2,4 % en novembre, sous les 2,6 % attendus par la plupart des économistes sondés par Reuters. Le prix de l'essence a chuté de 13,6 % en un mois, le recul le plus marqué depuis avril 2020, et l'inflation alimentaire a reculé à 1,5 %.",
+        "Au Québec, l'inflation est descendue de 3,4 % à 2,8 %. Les services cellulaires ont baissé de 4,3 % sur un an, alors que le transport aérien a bondi de 26 %. La Banque du Canada avait haussé son taux directeur à 2,75 % la semaine dernière."
        ],
        "sources": [
         {
@@ -122,7 +118,7 @@
       {
        "titre": "Les pilotes de Porter donnent un préavis de grève",
        "paras": [
-        "L'Air Line Pilots Association, qui représente environ 920 pilotes de Porter Airlines, a déposé lundi soir un préavis de grève de 72 heures. Une grève pourrait commencer jeudi soir faute d'entente, et des annulations de vols pourraient survenir plus tôt. Les horaires et les salaires sont au cœur du désaccord. Porter affirme que les négociations se poursuivent et ne prévoit aucune perturbation."
+        "L'Air Line Pilots Association, qui représente environ 920 pilotes de Porter Airlines, a déposé lundi soir un préavis de grève de 72 heures. Une grève pourrait commencer dès jeudi soir faute d'entente, avec des annulations de vols. Les horaires et les salaires sont au cœur du désaccord, et 93 % des pilotes avaient voté pour un mandat de grève plus tôt ce mois-ci. Porter dit poursuivre activement les négociations et ne prévoit aucune perturbation."
        ],
        "sources": [
         {
@@ -141,26 +137,26 @@
      "nom": "Québec",
      "items": [
       {
-       "titre": "Les urgences pédiatriques de Montréal débordent",
+       "titre": "Ottawa accorderait 300 M$ au Port de Québec",
        "paras": [
-        "Le CHU Sainte-Justine et l'Hôpital de Montréal pour enfants demandent aux parents de garder l'urgence pour les cas qui exigent des soins immédiats, devant la hausse des virus respiratoires. Sainte-Justine a affiché un taux d'occupation moyen de 186,9 % du 2 au 9 décembre, et environ 35 % des patients y venaient pour un problème mineur. Les hôpitaux assurent qu'aucun enfant qui a besoin de soins ne sera refusé et rappellent le 811 d'Info-Santé."
+        "Selon Radio-Canada, Ottawa verserait 300 millions de dollars au Port de Québec pour la première phase de réfection de ses quais, alors que le Port demandait près de 380 millions. Les travaux visent trois quais à l'Anse-au-Foulon et deux à Beauport, ainsi que des routes d'accès, et devraient se terminer vers 2030. Le projet doit hausser la capacité du port d'environ 15 % et permettre d'exporter plus d'un million de tonnes de céréales par année. Le ministre des Transports, Steven MacKinnon, doit faire l'annonce aujourd'hui à Québec."
        ],
        "sources": [
         {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/sante/article/urgences-pediatriques-debordees-appel-aux-parents/"
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
         }
        ]
       },
       {
-       "titre": "Montréal doit adopter son budget 2027 mercredi",
+       "titre": "Un avocat met en demeure la ministre de l'Immigration",
        "paras": [
-        "Le conseil municipal de Montréal doit adopter le 16 décembre le budget 2027 de l'administration de Soraya Martinez Ferrada, avec une hausse de taxes ramenée de 9,8 % à 6,5 %. Le budget du SPVM atteindrait 917,4 millions de dollars, soit 45 millions de plus qu'en 2026. La cheffe de l'opposition, Ericka Alneus, dit avoir reçu 500 courriels de citoyens opposés à la hausse de taxes et espère encore un changement de cap."
+        "Le gouvernement a reporté au 2 février 2027 le dépôt de son plan annuel d'immigration, en invoquant le besoin de plus de consultations. L'avocat Maxime Lapointe soutient que la loi exigeait un dépôt plus tôt et a envoyé une mise en demeure à la ministre Catherine Gentilcore et à la ministre fédérale Lena Metlege Diab. Québec a reçu 18 742 demandes au PEQ entre le 2 juillet et le 31 octobre, soit environ 31 000 personnes avec les familles, et a renoncé à une deuxième phase du programme. Le cabinet de la ministre n'a pas voulu commenter."
        ],
        "sources": [
         {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/regions/grand-montreal/article/adoption-du-budget-a-montreal-lopposition-espere-toujours-un-changement-de-cap/"
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
         }
        ]
       }
@@ -172,7 +168,7 @@
       {
        "titre": "Dunkin' dévoile son menu canadien",
        "paras": [
-        "Dunkin' a publié sur dunkin.ca un menu canadien bilingue de plus de 100 produits, sans prix pour l'instant, dont six saveurs de Munchkins et des Coolatta. Le croissant aux fruits de mer et la roue de tracteur n'y sont pas encore. Foodtastic, l'entreprise montréalaise qui détient les droits, vise une première ouverture en Ontario ou au Québec vers février ou mars 2027, et son président parle de sept restaurants au Québec l'an prochain."
+        "Dunkin' a publié en français et en anglais un menu canadien de plus d'une centaine de produits, sans prix pour l'instant, dont six saveurs de Munchkins, le Coolatta et le café frappé. Le croissant aux fruits de mer et la roue de tracteur n'y figurent pas encore. Foodtastic, l'entreprise montréalaise qui détient les droits au Canada, prévoit sept restaurants au Québec en 2027 et négocie un local sur le boulevard De Maisonneuve Ouest, à Montréal, sans entente finale."
        ],
        "sources": [
         {
@@ -186,14 +182,26 @@
        ]
       },
       {
-       "titre": "Le Canadien freine les Oilers de McDavid",
+       "titre": "Le Canadien freine les Oilers",
        "paras": [
-        "Le Canadien a battu les Oilers d'Edmonton 4 à 1 lundi, mettant fin à leur série de sept victoires. Dylan Larkin a marqué pour un quatrième match de suite et a récolté trois points, et Jakub Dobes a fait 19 arrêts. C'était le 400e match de saison régulière de Martin St-Louis derrière le banc, et la première fois depuis le 19 novembre que le Canadien gagne deux matchs d'affilée."
+        "Le Canadien a battu les Oilers d'Edmonton 4 à 1 lundi au Centre Bell, mettant fin à leur série de sept victoires. Dylan Larkin a marqué pour un quatrième match de suite, et Jakub Dobes a fait 19 arrêts. C'était le 400e match de saison régulière de Martin St-Louis derrière le banc, et la première fois depuis le 19 novembre que le Canadien gagne deux matchs d'affilée."
        ],
        "sources": [
         {
          "nom": "Radio-Canada",
          "url": "https://ici.radio-canada.ca/article/sports/2307445/canadien-emporte-contre-connor-mcdavid-oilers"
+        }
+       ]
+      },
+      {
+       "titre": "Pluie, vent et grande douceur avant les Fêtes",
+       "paras": [
+        "Environnement Canada a émis plusieurs avertissements de pluie, de neige et de blizzard de lundi soir à mardi. On attend de 30 à 40 mm de pluie à Québec et de 20 à 30 mm à Montréal, avec des rafales de 70 à 80 km/h dans la vallée du Richelieu, selon MétéoMédia. Les températures pourraient dépasser les normales de 20 degrés par endroits mardi, avec environ 13 °C à Montréal et à Québec, avant un retour près du point de congélation mercredi."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/alertes-meteo-neige-pluie-douceur-quebec-14-decembre-2026"
         }
        ]
       }
@@ -203,38 +211,38 @@
      "nom": "Médias sociaux",
      "items": [
       {
-       "titre": "LinkedIn publie son rapport sur le leadership d'opinion B2B",
+       "titre": "L'IA de Google nomme des marques absentes du pays",
        "paras": [
-        "LinkedIn et Edelman ont publié un rapport de 35 pages basé sur un sondage auprès de plus de 1 100 gestionnaires. Près de la moitié des décideurs consacrent environ quatre heures par semaine à lire, regarder ou écouter du contenu de leadership d'opinion. Selon les répondants, le contenu original prend de la valeur à l'ère de l'IA, et une grande part de son effet vient du partage privé plutôt que des partages publics."
+        "Une étude d'un consultant SEO, rapportée par PPC Land, a testé AI Mode et les AI Overviews de Google dans dix marchés anglophones, dont le Canada. Hors des États-Unis, environ une réponse sur 17 nommait une marque qu'on ne peut pas utiliser localement. Au Canada, le taux était de 1,6 %, et Google a notamment nommé Dunkin', absent du pays depuis 2018. Les marques locales formaient 61,5 % des marques nommées au Canada. L'étude couvre une seule journée en anglais, et Google n'a pas réagi."
        ],
        "sources": [
         {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/"
+         "nom": "PPC Land",
+         "url": "https://ppc.land/googles-ai-names-chick-fil-a-in-six-countries-that-have-none/"
         }
        ]
       },
       {
-       "titre": "Les publications personnelles gagnent du terrain sur LinkedIn",
+       "titre": "Threads lance des publications réservées aux amis",
        "paras": [
-        "Une étude de Bright Data sur 28 769 publications LinkedIn de 2026 note une hausse des annonces personnelles, dont 16,7 % de plus pour les mariages et 11,3 % de plus pour les naissances par rapport à 2025. Un rapport de GPTZero estime que 42 % des publications analysées de juin à octobre montraient des signes d'IA. Le PDG de LinkedIn, Daniel Shapero, a rapporté en octobre une hausse de 15 % du temps passé sur la plateforme sur un an."
+        "Threads ajoute Threads Friends, sa version des Amis proches d'Instagram. On peut y bâtir une liste de 50 personnes au plus et publier des messages visibles seulement par elles, marqués d'une étoile verte. Les membres de la liste voient les mentions J'aime et les réponses. L'article ne précise pas dans quels pays la fonction est offerte."
        ],
        "sources": [
         {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/"
+         "nom": "TechCrunch",
+         "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
         }
        ]
       },
       {
-       "titre": "Threads ajoute des dossiers pour les publications enregistrées",
+       "titre": "Des vidéos TikTok auront leur place dans Disney+",
        "paras": [
-        "Threads permet maintenant de classer les publications enregistrées dans des dossiers qu'on crée et nomme soi-même. Sur mobile, on garde le doigt appuyé sur le bouton d'enregistrement, et sur le Web, on choisit « ajouter au dossier » après avoir enregistré. La fonction est offerte sur mobile et sur le Web, et l'article ne précise pas les pays visés."
+        "TikTok élargit son partenariat avec Disney. Des vidéos courtes de TikTok auront un espace réservé dans l'appli Disney+. En échange, des créateurs pourront utiliser des personnages et des scènes de Disney dans leur contenu, que Disney pourra reprendre dans son appli. Des créateurs choisis seront invités dans les prochaines semaines à un programme d'ambassadeurs. L'article ne précise pas les pays visés."
        ],
        "sources": [
         {
          "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/"
+         "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
         }
        ]
       }
