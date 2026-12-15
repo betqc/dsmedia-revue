@@ -1,6 +1,248 @@
 {
  "editions": [
   {
+   "id": "2026-12-15",
+   "jour": "Mardi 15 décembre 2026",
+   "court": "Mar. 15 déc.",
+   "heure": "1 h 44",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le menu de Dunkin' dévoilé avant son retour au Québec",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Dunkin' a mis en ligne son menu canadien de plus de 100 produits, et Narcity souligne que plusieurs articles réclamés par les Québécois y figurent. La chaîne a quitté le Québec en 2018 et prévoit y ouvrir sept restaurants en 2027, selon Foodtastic, qui détient les droits au Canada."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Pour un café, une boulangerie ou un casse-croûte local, l'arrivée annoncée d'une grande chaîne est un bon moment pour montrer ce qu'on fait que la chaîne ne fera jamais, comme un produit maison ou une recette d'ici. Les gens qui parlent de beignes cette semaine sont aussi ceux qui peuvent découvrir le commerce du coin."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story ou un Reel de 30 secondes où Seb, face à la caméra, rappelle le retour de Dunkin' et invite les commerçants à montrer leur produit vedette à la place de critiquer la chaîne."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Dunkin' revient au Québec en 2027, et c'est le bon moment pour montrer ton beigne maison."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : l'ouverture n'arrive pas avant février ou mars 2027, aucun emplacement n'est confirmé, et le conseil de se démarquer d'une chaîne reste général. Le sujet sera plus chaud le jour où la première succursale ouvrira."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/dunkin-menu-canada-items"
+        },
+        {
+         "nom": "BNN Bloomberg",
+         "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/dunkin-returns-to-canada-next-year-but-winning-over-customers-may-be-a-tall-order/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Les attaques russes ont fait 3 morts et 29 blessés en une journée, selon les autorités locales, dont une enseignante tuée pendant un cours en ligne dans l'oblast de Dnipropetrovsk. Lundi soir, des bombes planantes ont blessé neuf personnes, dont un enfant, à Zaporijjia. L'Ukraine dit avoir frappé l'usine de drones Atlant-Aero à Taganrog, en Russie. Moscou a confirmé une trêve pour Noël et le Nouvel An, alors que ses trêves précédentes ont été violées à répétition."
+        },
+        {
+         "etiquette": "G20 et Ukraine",
+         "texte": "Au sommet du G20 près de Miami, Vladimir Poutine, en visioconférence, a nié avoir envahi l'Ukraine et a contesté la légitimité des autorités ukrainiennes. Il pose comme nouvelle condition à la paix la reconnaissance de la Cour constitutionnelle ukrainienne. Volodymyr Zelensky n'était pas invité. Mark Carney, Emmanuel Macron et Friedrich Merz ont dénoncé la guerre."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les forces armées iraniennes affirment que huit pétroliers ont heurté des mines dans le détroit d'Ormuz en une journée, et un transporteur qatari dit que son navire a été touché par un objet non identifié. Le chef de la sécurité iranien, Mohsen Rezaei, menace de frapper tout endroit utilisé par les États-Unis et Israël pour attaquer l'Iran. Un missile houthi a été abattu près de Riyad, selon Al Jazeera."
+        },
+        {
+         "etiquette": "Israël",
+         "texte": "Le premier ministre Gadi Eisenkot a annoncé une commission d'enquête d'État de deux ans sur les attaques du 7 octobre 2023. Ses cinq membres seront nommés par le président de la Cour suprême, et ses recommandations ne seront pas contraignantes. Benyamin Nétanyahou, longtemps opposé à une telle enquête, rejette les accusations selon lesquelles il aurait été averti des plans du Hamas."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+        }
+       ]
+      },
+      {
+       "titre": "Un G20 divisé, et Carney plaide pour la discipline budgétaire",
+       "paras": [
+        "Le sommet du G20 s'est ouvert lundi au club de golf de Donald Trump à Doral, près de Miami, sans réponse commune sur la guerre en Ukraine. Trump a estimé que la responsabilité de la guerre était partagée, alors que Xi Jinping a critiqué le protectionnisme. L'Afrique du Sud, membre à part entière, a été exclue.",
+        "Mark Carney a affirmé que le ratio de la dette mondiale au PIB est presque à son plus haut depuis la Seconde Guerre mondiale et a appelé à limiter les dépenses de fonctionnement. Aucune rencontre formelle avec Trump n'était prévue, et Ottawa comme Washington jugent peu probable un accord commercial provisoire pendant le sommet."
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/politique/article/une-rencontre-carney-trump-nest-pas-prevue-au-sommet-du-g20/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "L'inflation ralentit à 2,4 % en novembre au Canada",
+       "paras": [
+        "L'inflation annuelle est passée de 3,1 % en octobre à 2,4 % en novembre, sous les 2,6 % attendus par les économistes sondés par Reuters. Le prix de l'essence a baissé de 13,6 % en un mois, la plus forte baisse depuis avril 2020, et l'inflation alimentaire a reculé à 1,5 %.",
+        "Au Québec, l'inflation est descendue de 3,4 % à 2,8 %. Le transport aérien a grimpé de 26 % sur un an. La Banque du Canada avait haussé son taux directeur à 2,75 % la semaine dernière."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307209/indice-prix-consommation-ipc-hausse-annee-novembre-baisse-octobre"
+        }
+       ]
+      },
+      {
+       "titre": "Les pilotes de Porter donnent un préavis de grève",
+       "paras": [
+        "L'Air Line Pilots Association, qui représente environ 920 pilotes de Porter Airlines, a déposé lundi soir un préavis de grève de 72 heures. Une grève pourrait commencer jeudi soir faute d'entente, et des annulations de vols pourraient survenir plus tôt. Les horaires et les salaires sont au cœur du désaccord. Porter affirme que les négociations se poursuivent et ne prévoit aucune perturbation."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307440/pilotes-porter-preavis-greve-72-heures"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/travail/article/les-pilotes-de-porter-lancent-un-preavis-de-greve-de-72-heures/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Les urgences pédiatriques de Montréal débordent",
+       "paras": [
+        "Le CHU Sainte-Justine et l'Hôpital de Montréal pour enfants demandent aux parents de garder l'urgence pour les cas qui exigent des soins immédiats, devant la hausse des virus respiratoires. Sainte-Justine a affiché un taux d'occupation moyen de 186,9 % du 2 au 9 décembre, et environ 35 % des patients y venaient pour un problème mineur. Les hôpitaux assurent qu'aucun enfant qui a besoin de soins ne sera refusé et rappellent le 811 d'Info-Santé."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/sante/article/urgences-pediatriques-debordees-appel-aux-parents/"
+        }
+       ]
+      },
+      {
+       "titre": "Montréal doit adopter son budget 2027 mercredi",
+       "paras": [
+        "Le conseil municipal de Montréal doit adopter le 16 décembre le budget 2027 de l'administration de Soraya Martinez Ferrada, avec une hausse de taxes ramenée de 9,8 % à 6,5 %. Le budget du SPVM atteindrait 917,4 millions de dollars, soit 45 millions de plus qu'en 2026. La cheffe de l'opposition, Ericka Alneus, dit avoir reçu 500 courriels de citoyens opposés à la hausse de taxes et espère encore un changement de cap."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/regions/grand-montreal/article/adoption-du-budget-a-montreal-lopposition-espere-toujours-un-changement-de-cap/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Dunkin' dévoile son menu canadien",
+       "paras": [
+        "Dunkin' a publié sur dunkin.ca un menu canadien bilingue de plus de 100 produits, sans prix pour l'instant, dont six saveurs de Munchkins et des Coolatta. Le croissant aux fruits de mer et la roue de tracteur n'y sont pas encore. Foodtastic, l'entreprise montréalaise qui détient les droits, vise une première ouverture en Ontario ou au Québec vers février ou mars 2027, et son président parle de sept restaurants au Québec l'an prochain."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/dunkin-menu-canada-items"
+        },
+        {
+         "nom": "BNN Bloomberg",
+         "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/dunkin-returns-to-canada-next-year-but-winning-over-customers-may-be-a-tall-order/"
+        }
+       ]
+      },
+      {
+       "titre": "Le Canadien freine les Oilers de McDavid",
+       "paras": [
+        "Le Canadien a battu les Oilers d'Edmonton 4 à 1 lundi, mettant fin à leur série de sept victoires. Dylan Larkin a marqué pour un quatrième match de suite et a récolté trois points, et Jakub Dobes a fait 19 arrêts. C'était le 400e match de saison régulière de Martin St-Louis derrière le banc, et la première fois depuis le 19 novembre que le Canadien gagne deux matchs d'affilée."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/sports/2307445/canadien-emporte-contre-connor-mcdavid-oilers"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "LinkedIn publie son rapport sur le leadership d'opinion B2B",
+       "paras": [
+        "LinkedIn et Edelman ont publié un rapport de 35 pages basé sur un sondage auprès de plus de 1 100 gestionnaires. Près de la moitié des décideurs consacrent environ quatre heures par semaine à lire, regarder ou écouter du contenu de leadership d'opinion. Selon les répondants, le contenu original prend de la valeur à l'ère de l'IA, et une grande part de son effet vient du partage privé plutôt que des partages publics."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/"
+        }
+       ]
+      },
+      {
+       "titre": "Les publications personnelles gagnent du terrain sur LinkedIn",
+       "paras": [
+        "Une étude de Bright Data sur 28 769 publications LinkedIn de 2026 note une hausse des annonces personnelles, dont 16,7 % de plus pour les mariages et 11,3 % de plus pour les naissances par rapport à 2025. Un rapport de GPTZero estime que 42 % des publications analysées de juin à octobre montraient des signes d'IA. Le PDG de LinkedIn, Daniel Shapero, a rapporté en octobre une hausse de 15 % du temps passé sur la plateforme sur un an."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/"
+        }
+       ]
+      },
+      {
+       "titre": "Threads ajoute des dossiers pour les publications enregistrées",
+       "paras": [
+        "Threads permet maintenant de classer les publications enregistrées dans des dossiers qu'on crée et nomme soi-même. Sur mobile, on garde le doigt appuyé sur le bouton d'enregistrement, et sur le Web, on choisit « ajouter au dossier » après avoir enregistré. La fonction est offerte sur mobile et sur le Web, et l'article ne précise pas les pays visés."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-14",
    "jour": "Lundi 14 décembre 2026",
    "court": "Lun. 14 déc.",
@@ -1328,210 +1570,6 @@
         {
          "nom": "PPC Land",
          "url": "https://ppc.land/youtubes-hype-help-pages-list-99-countries-for-fans-39-for-creators/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-08",
-   "jour": "Mardi 8 décembre 2026",
-   "court": "Mar. 8 déc.",
-   "heure": "16 h 22",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Les attaques russes ont fait 7 morts et 49 blessés en Ukraine en 24 heures, selon le Kyiv Independent. À Poltava, une frappe sur un immeuble a endommagé plus de 200 appartements et blessé 8 personnes. Dans la nuit, la Russie a lancé 129 drones, dont 96 ont été abattus ou neutralisés. Donald Trump menace par ailleurs de réduire l'aide américaine à l'Ukraine si les démocrates bloquent le budget fédéral cette semaine. En visite en Finlande, Volodymyr Zelensky a dit espérer que Washington ne suspendra pas son soutien."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Washington a annoncé de nouvelles sanctions liées à l'Iran, qui visent des dizaines de personnes, de navires et d'entités au Royaume-Uni, en Moldavie et à Hong Kong. Les Gardiens de la révolution affirment que deux pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz, sur une route sud qu'ils jugent non autorisée. Cette affirmation n'a pas été confirmée de façon indépendante. Téhéran dit qu'il ne cédera pas aux sanctions et ne parle aux envoyés américains que par des intermédiaires."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/"
-        },
-        {
-         "nom": "Al Jazeera (Ukraine)",
-         "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine"
-        },
-        {
-         "nom": "Al Jazeera (Iran)",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305688/iran-guide-supreme-pas-autorise-negociations-nucleaire"
-        }
-       ]
-      },
-      {
-       "titre": "Nétanyahou appelle à manifester contre le gouvernement Eisenkot",
-       "paras": [
-        "Benyamin Nétanyahou, premier ministre par intérim d'Israël, appelle ses partisans à manifester mercredi devant la Knesset contre le gouvernement que forme Gadi Eisenkot. Eisenkot doit obtenir la confiance des députés au plus tard le 14 décembre. Il se rapproche d'une entente avec le parti ultra-orthodoxe JUT, qui réclame une exemption du service militaire pour les étudiants religieux à temps plein. Ces concessions causent de la grogne chez certains de ses propres députés, et le vote pourrait se jouer à quelques voix."
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Le taux d'inoccupation atteint 5 % à Montréal, un sommet en près de 30 ans",
-       "paras": [
-        "Selon les plus récentes données de la SCHL, le taux d'inoccupation des logements locatifs atteint 5 % à Montréal, son plus haut niveau en près de 30 ans. La hausse touche aussi la Rive-Nord et la Rive-Sud. À l'échelle du pays, le taux grimpe à 4,2 %, du jamais vu depuis 1997. Le loyer moyen d'un deux-chambres s'établit à 1 391 $ à Montréal, en hausse de 3,4 %. Quelque 20 000 nouveaux logements locatifs ont été ajoutés dans le Grand Montréal l'an dernier, un record, mais ils sont souvent plus chers."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305881/taux-inoccupation-logement-montreal-sommet-30-ans"
-        }
-       ]
-      },
-      {
-       "titre": "Une panne de plusieurs heures frappe le réseau de Bell",
-       "paras": [
-        "Les services de Bell ont été perturbés pendant plusieurs heures mardi, surtout en Ontario et au Manitoba. Bell attribue la panne à un problème d'alimentation électrique dans un centre de données de Toronto. Des clients de Telus, Koodo et Public Mobile ont aussi signalé des problèmes de couverture mobile. Bell assure que ses clients pouvaient toujours joindre le 911, et prévoyait un rétablissement complet plus tard dans la journée."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305888/panne-bell-reseau-cellulaire-service"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Partielles fédérales, le NPD gagne deux sièges à Montréal",
-       "paras": [
-        "Le NPD a remporté Laurier–Sainte-Marie, où Nimâ Machouf a battu le libéral Guy Cormier, et conservé Rosemont–La Petite-Patrie avec Pierre Céré, qui succède à Alexandre Boulerice. Les libéraux avaient gagné Laurier–Sainte-Marie par près de 35 points en 2025. En Montérégie, les libéraux ont remporté Saint-Hyacinthe–Bagot–Acton avec Chantal Soucy. Ils ont aussi gagné Brantford–Brant-Sud et conservé Scarborough-Nord en Ontario. Mark Carney parle d'« humilité », et Pierre Poilievre assure qu'il reste en poste."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305770/elections-carney-montreal-machouf-cere"
-        },
-        {
-         "nom": "Radio-Canada (réactions)",
-         "url": "https://ici.radio-canada.ca/article/info/2305858/elections-partielles-carney-poilievre-humilite"
-        }
-       ]
-      },
-      {
-       "titre": "Québec prolonge de deux ans les subventions pour les véhicules électriques",
-       "paras": [
-        "Le programme Roulez vert, qui devait prendre fin en 2026, sera prolongé de deux ans pour les véhicules électriques neufs. Le rabais passera à 3 000 $ pour les modèles dont le prix de détail suggéré ne dépasse pas 40 000 $, et restera à 2 000 $ pour les autres. Seuls les véhicules de moins de 50 000 $ seront admissibles, et les hybrides auront droit à la moitié de ces montants. Les subventions seront réduites de moitié dès le 1er janvier 2029. Le ministre des Finances Nicolas Marceau doit présenter la mesure jeudi dans sa mise à jour économique."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2305822/subventions-vehicules-electriques-roulez-vert"
-        },
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/subvention-vehicules-electriques-quebec-2027-bonification"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Perquisitions chez Julien Duguay, alias Medusa",
-       "paras": [
-        "Le SPVM a mené mardi matin six perquisitions, cinq à Québec et une à Montréal, en lien avec Julien Duguay, connu sous le nom de Medusa, et sa bijouterie. Selon Noovo Info, l'enquête dure depuis près de trois ans et porte notamment sur des stratagèmes allégués de blanchiment d'argent. L'Agence des services frontaliers du Canada et Revenu Québec ont participé à l'opération et mènent leurs propres enquêtes. Des voitures de luxe ont été saisies. Aucune accusation n'a été déposée et aucune arrestation n'est prévue pour l'instant, le dossier devant être transmis au DPCP."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/patrouille/article/perquisition-policiere-chez-julien-medusa-duguay/"
-        }
-       ]
-      },
-      {
-       "titre": "Les contraventions de stationnement coûteront plus cher à Montréal en 2027",
-       "paras": [
-        "Dès le 1er février 2027, trois amendes de stationnement courantes augmenteront de 4 % à Montréal, selon le budget 2027 de la Ville. Le stationnement non réglementaire passera de 67 $ à 70 $, et le stationnement en double ou en zone d'arrêt interdit, de 79 $ à 82 $. Avec les frais de 33 $, un billet pour stationnement illégal reviendra à environ 103 $. La Ville prévoit que les revenus des contraventions passeront de 217 M$ à 253 M$. Le tarif horaire dans la rue augmentera aussi, le plus souvent de 25 cents."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/montreal/contraventions-stationnement-montreal-2027"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Google déploie sa mise à jour antispam de décembre",
-       "paras": [
-        "Google a lancé le 8 décembre sa cinquième mise à jour antispam de 2026 dans son moteur de recherche. Elle s'applique partout dans le monde et dans toutes les langues, donc au Canada aussi. Le tableau de bord de Google parle d'un déploiement d'au plus une semaine, mais une publication de Google Search Central sur LinkedIn parle de deux semaines. Google n'a pas précisé quel type de pourriel est visé."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/"
-        },
-        {
-         "nom": "Google Search Status Dashboard",
-         "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube Insights remplace Insights Finder pour les annonceurs",
-       "paras": [
-        "Google déploie depuis le 3 décembre YouTube Insights, un tableau de bord qui remplace son outil Insights Finder. Il repère les tendances et les créateurs émergents avec l'IA de Google, mesure la portée d'une marque en payant et en organique (en bêta) et décrit les audiences. L'outil s'adresse aux annonceurs et aux agences admissibles. Google ne précise pas les pays visés, et rien n'indique pour l'instant qu'il est offert au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Google",
-         "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
-        },
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/youtube-launches-platform-insights-dashboard/876629/"
-        }
-       ]
-      },
-      {
-       "titre": "TikTok teste l'affichage de commentaires dans ses résultats de recherche",
-       "paras": [
-        "TikTok teste un encadré de commentaires en vedette dans certains résultats de recherche, pour montrer ce que les utilisateurs disent d'un sujet. Un bouton ouvre la liste des commentaires les plus populaires, avec leur nombre de j'aime. Le test a été repéré par le chercheur d'applications Radu Oncescu, et TikTok ne l'a pas annoncé officiellement. Les marchés visés ne sont pas précisés, donc rien n'indique que le Canada en fait partie."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
         }
        ]
       }
