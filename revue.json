@@ -1,6 +1,222 @@
 {
  "editions": [
   {
+   "id": "2026-12-16",
+   "jour": "Mercredi 16 décembre 2026",
+   "court": "Mer. 16 déc.",
+   "heure": "4 h 18",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Des files d'attente pour une pâtisserie connue grâce aux réseaux sociaux",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Mon Secret Gourmand, la pâtisserie de Brossard devenue populaire sur les réseaux sociaux en 2024 avec ses desserts en trompe-l'œil, a ouvert à Blainville le 12 décembre. Selon Narcity, des centaines de personnes faisaient la file avant l'ouverture, et 250 desserts ont été donnés gratuitement aux premiers arrivés."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Un produit qui se filme bien fait une bonne partie du travail de promotion à lui seul. La cofondatrice dit ne payer personne pour en parler, même si plusieurs créateurs ont reçu des produits. Pour un commerce local, une ouverture ou un lancement se prépare en pensant à ce que les clients vont filmer en file et au comptoir."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, montre l'exemple de la file à Blainville et demande aux propriétaires quel produit de leur commerce donnerait envie de sortir son téléphone."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Des centaines de personnes ont fait la file à Blainville samedi pour des desserts qu'elles avaient d'abord vus sur leur téléphone."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : une seule source, aucun chiffre de vues ou de partages, et l'intérêt reste surtout régional à la Rive-Nord. Le sujet a aussi trois jours et il commence à refroidir."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/laval/mon-secret-gourmand-blainville-trompe-oeil-patisserie-meilleurs-desserts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Des missiles balistiques russes ont frappé Kyiv mardi soir vers 21 h 20, heure locale, pendant qu'un échange de prisonniers se déroulait à la frontière entre l'Ukraine et le Bélarus. Le bilan est d'au moins 7 morts et 20 blessés, dont 4 enfants, et une conduite de chauffage a été endommagée. Les émissaires américains Steve Witkoff et Jared Kushner se rendaient à la frontière pour l'échange, dont le nombre de prisonniers reste à confirmer. Mardi aussi, une commission d'enquête de l'ONU a conclu que la politique scolaire russe dans les territoires occupés constitue un crime contre l'humanité de persécution."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Le responsable iranien de la sécurité, Mohsen Rezaei, affirme que des mesures pour briser le blocus naval américain des ports iraniens sont en cours et que les forces armées ont reçu des ordres à exécuter selon un calendrier déjà fixé. Les Gardiens de la révolution accusent Washington de pousser les propriétaires de pétroliers à prendre des risques dans le détroit d'Ormuz. Ces déclarations n'ont pas été confirmées de façon indépendante."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/international/article/moscou-utilise-lecole-pour-effacer-lidentite-ukrainienne-denonce-lonu/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+        }
+       ]
+      },
+      {
+       "titre": "Écrasement à LaGuardia, deux contrôleurs aériens congédiés",
+       "paras": [
+        "Deux contrôleurs aériens de LaGuardia ont été congédiés pour avoir quitté la tour environ une heure avant la fin de leur quart, le soir où un appareil d'Air Canada Express parti de Montréal a percuté un camion de pompiers sur la piste, en mars. Les deux pilotes, Antoine Forest et Mackenzie Gunther, ont perdu la vie, et 39 personnes ont été hospitalisées. L'annonce vient du bureau de l'inspecteur général du département américain des Transports, qui a aussi congédié quatre autres employés dans une enquête sur des feuilles de temps falsifiées. La cause de l'écrasement n'a pas encore été établie officiellement."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (AP)",
+         "url": "https://www.noovo.info/nouvelles/international/article/accident-mortel-a-laguardia-deux-controleurs-renvoyes-pour-avoir-quitte-leur-poste/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Bourse de Toronto recule avec le pétrole",
+       "paras": [
+        "L'indice S&P/TSX a clôturé mardi en baisse de 173 points, à 34 220,90, dans le sillage du secteur de l'énergie. Le baril de pétrole pour livraison en janvier a perdu 1,44 $ US, à 76,08 $ US. À New York, le Dow Jones a reculé de 786 points et le Nasdaq de 202 points. Le dollar canadien s'est établi à 69,35 cents US, et l'or a gagné 48,50 $ US l'once."
+       ],
+       "sources": [
+        {
+         "nom": "BNN Bloomberg",
+         "url": "https://www.bnnbloomberg.ca/markets/2026/12/15/sptsx-composite-down-nearly-100-points-as-oil-moves-lower-us-stocks-mixed/"
+        }
+       ]
+      },
+      {
+       "titre": "Les mises en chantier bondissent de 6 % en novembre",
+       "paras": [
+        "Le rythme annuel des mises en chantier au Canada a atteint 258 438 logements en novembre, en hausse d'environ 6 % par rapport à octobre, selon la SCHL. La tendance sur six mois reste stable, à 246 550 logements. Dans la région de Montréal, la tendance est inchangée à environ 29 450 logements, alors qu'elle recule d'environ 6 % dans la région de Québec, à 10 834."
+       ],
+       "sources": [
+        {
+         "nom": "SCHL",
+         "url": "https://www.cmhc-schl.gc.ca/salle-de-presse/news-releases/2026/mises-chantier-habitations-novembre-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Les primes en région font grogner des médecins spécialistes",
+       "paras": [
+        "Des médecins spécialistes contestent la façon dont la FMSQ compte répartir une enveloppe de 12 millions de dollars en primes pour la pratique hors des grands centres, selon Radio-Canada. La radiologie recevrait environ 2,85 millions, alors que la gériatrie toucherait environ 15 600 $ et la physiatrie environ 12 300 $. La FMSQ refuse de commenter pendant les négociations et dit que les associations de spécialités trancheront en assemblée. L'entente d'avril prévoit 55 millions pour la pratique en région, mais le lien entre ces deux montants n'est pas précisé."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique"
+        }
+       ]
+      },
+      {
+       "titre": "Québec abolira graduellement le fonds discrétionnaire d'Investissement Québec",
+       "paras": [
+        "Le ministre de l'Économie et des Finances, Nicolas Marceau, a confirmé que le Fonds de développement économique, utilisé pour les interventions discrétionnaires du gouvernement, sera aboli de manière ordonnée et graduelle, sans échéancier précis. La mission d'Investissement Québec sera recentrée pour que l'aide de l'État profite à l'ensemble des entreprises. La Chambre de commerce du Montréal métropolitain demande une transition prudente, et sa présidente prévient qu'un retrait trop brusque ferait des perdants en emploi."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://www.noovo.info/nouvelles/economie/article/la-ccmm-demande-a-quebec-de-ne-pas-brusquer-sa-sortie-de-lapproche-interventionniste/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "L'étoile du sapin de la SAAQ retrouvera sa place",
+       "paras": [
+        "Une étoile au sommet du sapin de Noël d'un bureau de la SAAQ à Laval a été retirée après des plaintes d'employés qui y voyaient un symbole religieux, selon une nouvelle d'abord rapportée par le Journal de Montréal. Le gouvernement a ordonné à la SAAQ de la remettre, et la société d'État dit qu'elle va s'y conformer. Pour le cabinet du premier ministre, l'étoile relève d'une pratique courante et non d'un geste religieux. L'affaire a fait réagir sur X, notamment Éric Duhaime et le chef intérimaire de la CAQ, Mathieu Lévesque."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (CTV)",
+         "url": "https://www.noovo.info/nouvelles/societe/article/une-etoile-au-sommet-dun-sapin-de-noel-seme-la-controverse-dans-les-locaux-de-la-saaq/"
+        }
+       ]
+      },
+      {
+       "titre": "Mon Secret Gourmand attire les foules à Blainville",
+       "paras": [
+        "La pâtisserie connue pour ses desserts en trompe-l'œil a ouvert sa première succursale de la Rive-Nord le 12 décembre, boulevard du Curé-Labelle à Blainville. Des centaines de personnes faisaient la file avant l'ouverture, et les 250 premiers clients ont reçu un dessert gratuit. Les pièces coûtent environ 19 $ en moyenne, et une succursale à la Place Bell de Laval est prévue au début de 2027."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/laval/mon-secret-gourmand-blainville-trompe-oeil-patisserie-meilleurs-desserts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "TikTok lance Promi, un assistant IA pour ses publicités",
+       "paras": [
+        "TikTok déploie Promi, un agent IA accessible dans la section Promouvoir de l'appli. Il répond aux questions sur les objectifs, les budgets et la performance des publicités, avec des conseils propres au compte. Il donne aussi des liens rapides vers les bons de réduction, les motifs de refus d'annonces et l'état des commandes. L'article ne précise pas les pays visés, donc la disponibilité au Canada reste à confirmer."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
+        }
+       ]
+      },
+      {
+       "titre": "LinkedIn ajoute deux forfaits payants pour les pages d'entreprise",
+       "paras": [
+        "LinkedIn ajoute les forfaits Plus et Pro à ses pages d'entreprise Premium, qui démarrent à 99,99 $ par mois avec le forfait Essentials. Les deux nouveaux forfaits ajoutent une section qui met en vedette les dirigeants et leurs publications, et le forfait Pro permet des boutons d'appel à l'action personnalisés sur la page, dans les publications et dans les résultats de recherche. Tous les forfaits peuvent inviter automatiquement les gens qui interagissent avec le contenu, et le nombre d'invitations mensuelles va de 300 à 2 000. Les prix de Plus et Pro et la disponibilité au Canada ne sont pas précisés."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/"
+        }
+       ]
+      },
+      {
+       "titre": "Threads permet de classer les publications sauvegardées dans des dossiers",
+       "paras": [
+        "Threads permet maintenant de créer et de nommer des dossiers pour classer les publications sauvegardées. Sur le Web, l'option apparaît après un clic sur le bouton de sauvegarde, et sur mobile, il faut appuyer longuement sur ce bouton. L'article ne précise pas les pays où la fonction est offerte."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-15",
    "jour": "Mardi 15 décembre 2026",
    "court": "Mar. 15 déc.",
@@ -1370,214 +1586,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09",
-   "jour": "Mercredi 9 décembre 2026",
-   "court": "Mer. 9 déc.",
-   "heure": "9 h 47",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Les attaques russes ont fait 4 morts et 41 blessés en Ukraine en 24 heures, selon le Kyiv Independent, dont 3 morts dans l'oblast de Vinnytsia. Dans la nuit, la Russie a lancé des missiles balistiques et 76 drones, dont 50 ont été abattus ou neutralisés. L'oblast de Tchernivtsi, à la frontière de la Roumanie et de la Moldavie, a été visé, avec des incendies à six endroits. À Washington, le sénateur républicain Thom Tillis dénonce la menace de Donald Trump de couper l'aide à l'Ukraine si les démocrates provoquent une fermeture du gouvernement. Le Congrès a jusqu'au 11 décembre pour s'entendre sur le budget."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Le Trésor américain impose de nouvelles sanctions à deux pétroliers et à des personnes et entreprises en Europe, au Moyen-Orient et en Asie, accusés d'aider l'Iran à exporter son pétrole. Le secrétaire au Trésor Scott Bessent prévoit une contraction de 25 % du PIB iranien sur l'année qui se termine en mars 2027. Le détroit d'Ormuz reste bloqué par Téhéran, et les ports iraniens, par la marine américaine. Le guide suprême Mojtaba Khamenei accuse Israël et les États-Unis de chercher à semer la discorde entre Iraniens sur les réseaux sociaux."
-        },
-        {
-         "etiquette": "Arabie saoudite",
-         "texte": "Un projectile tiré par les Houthis du Yémen a frappé mercredi la Kingdom Tower, à Riyad, faisant 13 blessés selon la Défense civile saoudienne. La coalition dirigée par l'Arabie saoudite dit avoir détruit deux missiles balistiques visant la capitale. Les Houthis avaient désigné la tour comme cible la veille."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent (attaques)",
-         "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
-        },
-        {
-         "nom": "Kyiv Independent (aide américaine)",
-         "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
-        },
-        {
-         "nom": "Al Jazeera (sanctions)",
-         "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
-        },
-        {
-         "nom": "Al Jazeera (Riyad)",
-         "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/international/conflit-moyen-orient/article/une-nouvelle-tour-emblematique-de-riyad-frappee-par-les-houthis/"
-        }
-       ]
-      },
-      {
-       "titre": "Vote de confiance jeudi sur le gouvernement Eisenkot en Israël",
-       "paras": [
-        "La Knesset votera jeudi à 14 h, heure locale, sur la confiance envers le gouvernement d'urgence de Gadi Eisenkot, quatre jours avant l'échéance de lundi. Son bloc compte 47 des 120 sièges, loin des 61 nécessaires, et il compte sur l'appui des partis arabes et peut-être du parti ultra-orthodoxe Judaïsme unifié de la Torah. Le résultat pourrait se jouer à un seul député. Benyamin Nétanyahou appelle ses partisans à manifester mercredi devant la Knesset."
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Banque du Canada annonce sa dernière décision de l'année ce matin",
-       "paras": [
-        "La Banque du Canada devait annoncer sa décision sur le taux directeur ce mercredi à 9 h 45, suivie d'une conférence de presse de Tiff Macklem vers 10 h 30. Le taux est à 2,5 % depuis la hausse de la fin octobre, la première en plus de trois ans. Les économistes et les marchés s'attendent largement à une deuxième hausse d'un quart de point, qui porterait le taux à 2,75 %. L'inflation annuelle atteignait 3,1 % en octobre, poussée notamment par le prix de l'essence. Au moment de boucler cette édition, le communiqué n'était pas encore accessible, la décision reste donc à confirmer."
-       ],
-       "sources": [
-        {
-         "nom": "Investment Executive",
-         "url": "https://investmentexecutive.com/news/economy/boc-set-for-final-interest-rate-decision-of-the-year"
-        },
-        {
-         "nom": "Banque du Canada",
-         "url": "https://www.banqueducanada.ca/2026/12/fad-communique-2026-12-09/"
-        }
-       ]
-      },
-      {
-       "titre": "L'Union européenne prépare un mécanisme d'interdiction rapide des importations",
-       "paras": [
-        "L'Union européenne doit dévoiler mercredi des mesures pour protéger son industrie en cas d'escalade commerciale avec la Chine, dont un mécanisme permettant d'interdire plus vite des importations. Le déficit commercial de l'Union avec Pékin a atteint environ un milliard d'euros par jour l'an dernier. La France et l'Allemagne poussent pour des défenses commerciales plus musclées. Une entente conclue en octobre plafonne déjà les importations de véhicules hybrides chinois à 350 000 par année."
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Le président de l'Assemblée nationale lié à 6,9 M$ de factures impayées",
-       "paras": [
-        "Deux projets de logements abordables en Estrie, totalisant 81 logements, sont à l'arrêt en raison de factures impayées, rapportent les Coops de l'information. Ils ont été menés par Habitations Holocie, une coopérative dirigée jusqu'au 14 octobre par Jean-François Arsenault, nouveau député de Granby et président de l'Assemblée nationale. Dakar Construction a inscrit deux hypothèques légales, soit 5,1 M$ pour 51 logements à Granby et 1,8 M$ pour 30 logements à Roxton Pond. Le chef libéral Charles Milliard dit vouloir entendre M. Arsenault avant de juger."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/nouvelles/politique/article/le-president-de-lassemblee-nationale-laisse-69-m-de-factures-impayes-derriere-lui/"
-        }
-       ]
-      },
-      {
-       "titre": "Les pharmaciens peuvent en faire plus dès aujourd'hui",
-       "paras": [
-        "Le champ de pratique élargi des pharmaciens du Québec entre en vigueur le 9 décembre, avec un déploiement progressif selon les milieux et le personnel disponible. Ils peuvent maintenant renouveler une ordonnance sans limite de durée, alors qu'ils étaient limités à six mois. Ils peuvent aussi traiter des problèmes courants comme les infections urinaires et la conjonctivite, et assurer le suivi du diabète et de l'hypertension. Ils gagnent plus de latitude pour substituer un médicament et offrir des consultations de prévention."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/sante/article/le-champ-de-pratique-elargi-des-pharmaciens-quebecois-entre-en-vigueur/"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/videos/1-10830863/nouveaux-services-en-pharmacie-que-pourront-faire-pharmaciens"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Ce que les Québécois ont cherché sur Google en 2026",
-       "paras": [
-        "Google a publié son palmarès annuel des recherches au Québec. Le sport domine les actualités, avec les séries du Canadien, la Coupe du monde et les Jeux olympiques d'hiver, suivi du conflit entre l'Iran et les États-Unis et des élections provinciales. En culture pop, la tendance « 6-7 » arrive en tête, devant le spectacle de Bad Bunny au Super Bowl et le mariage de Taylor Swift. Le directeur général du Canadien, Kent Hughes, est la personnalité la plus recherchée. Parmi les questions, « Pourquoi le ciel est jaune aujourd'hui? » arrive au premier rang."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/art-et-culture/article/voici-les-tendances-de-recherche-google-au-quebec-en-2026/"
-        }
-       ]
-      },
-      {
-       "titre": "Le Canadien encaisse une huitième défaite en neuf matchs",
-       "paras": [
-        "Le Canadien a perdu 5-3 contre les Golden Knights de Vegas mardi soir au Centre Bell, sa huitième défaite en neuf matchs. Les Golden Knights ont marqué deux buts en avantage numérique, et le Canadien a écopé de deux punitions pour trop de joueurs sur la glace. L'équipe a quand même obtenu 40 tirs, son sommet de la saison, et Dylan Larkin a marqué son premier but avec le club."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/sports/2306051/canadien-defaite-golden-knights-vegas"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "WhatsApp lance Scam Alert contre les messages frauduleux",
-       "paras": [
-        "Meta déploie Scam Alert sur WhatsApp, une fonction optionnelle qui met en pause une conversation venant d'un inconnu quand elle ressemble à une arnaque. L'application affiche alors du contexte, comme le pays d'où écrit l'expéditeur et les groupes en commun, puis propose de bloquer et signaler ou de poursuivre la conversation. L'analyse se fait sur le téléphone et les messages restent chiffrés de bout en bout. Le lancement commence dans les pays où l'anglais est très parlé, d'autres langues suivront l'an prochain. Meta ne précise pas si le Canada fait partie du premier groupe. La fonction s'active dans Paramètres, Compte, Scam Alert."
-       ],
-       "sources": [
-        {
-         "nom": "Meta",
-         "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
-        },
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/"
-        }
-       ]
-      },
-      {
-       "titre": "Google Analytics ajoute l'assistant IA Ask Advisor",
-       "paras": [
-        "Google Analytics intègre Ask Advisor, un assistant conversationnel propulsé par Gemini. Il répond aux questions sur une propriété avec des analyses, des visualisations et des liens vers les rapports, et peut expliquer pourquoi une statistique a changé. Il suggère aussi des questions de suivi. L'outil est en version bêta et offert seulement pour les propriétés en anglais."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/google-analytics-adds-ai-data-tool/876758/"
-        },
-        {
-         "nom": "Aide Google Analytics",
-         "url": "https://support.google.com/analytics/answer/16675569"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube étend la fonction Hype à 60 nouveaux pays et à l'ordinateur",
-       "paras": [
-        "Depuis le 4 décembre, les spectateurs peuvent donner des « hypes » gratuits à des vidéos de petites chaînes dans 99 pays, et maintenant aussi sur ordinateur. Chaque spectateur dispose de trois hypes gratuits par semaine, et chaque pays a son palmarès. Les chaînes admissibles font partie du Programme Partenaire YouTube et comptent entre 500 et 500 000 abonnés, pour des vidéos longues publiées dans les 7 derniers jours. Le Canada figure parmi les marchés d'origine de la fonction. Selon PPC Land, la page d'aide sur la résidence des créateurs ne nomme encore que 39 pays."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/youtubes-hype-help-pages-list-99-countries-for-fans-39-for-creators/"
         }
        ]
       }
