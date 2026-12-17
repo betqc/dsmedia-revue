@@ -1,6 +1,271 @@
 {
  "editions": [
   {
+   "id": "2026-12-17",
+   "jour": "Jeudi 17 décembre 2026",
+   "court": "Jeu. 17 déc.",
+   "heure": "4 h 18",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Ottawa conseille de garder de l'argent comptant",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Ottawa a dévoilé mardi un plan de cyberrésilience et un guide qui recommande de garder de l'argent comptant en petites coupures et plusieurs moyens de paiement en cas de panne majeure. Radio-Canada, Noovo et Narcity en ont fait des articles mercredi, en plein magasinage des Fêtes."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Un commerce local peut dire clairement à ses clients ce qui se passe chez lui quand le terminal Interac tombe en panne. Un analyste cité par Radio-Canada note qu'un commerçant risque de manquer de monnaie si les clients arrivent avec de gros billets. Prévoir un fond de caisse en petites coupures et l'annoncer d'avance, c'est du service client concret."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb, face à la caméra, résume la recommandation d'Ottawa et montre ce qu'un commerce peut afficher à sa caisse."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Ottawa demande aux Canadiens de garder du comptant en cas de cyberattaque, et ton commerce, il accepte encore le cash?"
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le sujet circule surtout comme une liste de préparation aux urgences, sans vague virale au Québec, et le conseil reste assez général pour se trouver facilement ailleurs."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307963/argent-liquide-comptant-cyberattaque"
+        },
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/ottawa-recommendations-cyberattaque-guide-survie-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Des frappes russes de missiles et de drones ont touché cinq quartiers de Kharkiv en plein jour mercredi, faisant au moins 4 morts et 28 blessés, selon le gouverneur de la région. Des personnes étaient encore coincées sous les décombres en soirée."
+        },
+        {
+         "etiquette": "Prisonniers",
+         "texte": "L'Ukraine a récupéré 502 prisonniers de guerre au deuxième jour du plus important échange du conflit, pour un total de 1002 en deux jours. Moscou confirme avoir récupéré 502 des siens."
+        },
+        {
+         "etiquette": "Ukraine et Union européenne",
+         "texte": "Les dirigeants européens réunis à Bruxelles ont convenu d'appuyer l'ouverture des derniers chapitres de négociation d'adhésion de l'Ukraine et de la Moldavie d'ici la fin de l'année, selon le Conseil européen."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Le secrétaire du Conseil suprême de sécurité nationale iranien affirme que les forces armées ont reçu l'ordre de briser le blocus naval américain, selon un calendrier qu'il n'a pas précisé. Les États-Unis disent avoir détourné 170 navires commerciaux liés aux ports iraniens depuis juillet. Selon Al Jazeera, une attaque houthie contre une centrale électrique saoudienne a causé une panne limitée."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "De fortes tempêtes hivernales continuent de frapper Gaza, où plus de 1,4 million de Palestiniens vivent sous des tentes ou dans des abris de fortune, selon Al Jazeera. Le maire de Gaza parle d'une catastrophe humanitaire causée par l'humain."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade"
+        }
+       ]
+      },
+      {
+       "titre": "Trump bloque la loi sur la transparence dans l'affaire Epstein",
+       "paras": [
+        "Donald Trump a opposé son veto mercredi soir, quelques minutes avant l'échéance de minuit, à une loi qui obligeait son administration à rendre publics davantage de documents liés à Jeffrey Epstein. Le texte avait été adopté plus tôt ce mois-ci à une très forte majorité à la Chambre des représentants et à l'unanimité au Sénat.",
+        "Le président juge la loi inconstitutionnelle et dit vouloir protéger les victimes. Le Congrès peut renverser le veto avec une majorité des deux tiers dans les deux chambres."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Bourse de Toronto termine en légère hausse",
+       "paras": [
+        "L'indice S&P/TSX a clôturé mercredi à 34 241,10 points, en hausse de 20,20 points, porté par les titres financiers après avoir reculé de plus de 150 points en cours de séance à cause de l'énergie et des métaux de base. Le baril de pétrole a remonté à 78,34 $ US.",
+        "Le dollar canadien a glissé à 69,06 cents US, contre 69,39 la veille. À New York, le S&P 500 a gagné 1,17 % et le Nasdaq, 342 points."
+       ],
+       "sources": [
+        {
+         "nom": "La Presse",
+         "url": "https://www.lapresse.ca/affaires/marches/2026-12-16/la-bourse-de-toronto-et-les-marches-americains-cloturent-en-hausse.php"
+        },
+        {
+         "nom": "BNN Bloomberg",
+         "url": "https://www.bnnbloomberg.ca/markets/2026/12/16/sptsx-composite-down-more-than-150-points-us-stock-markets-mixed/"
+        }
+       ]
+      },
+      {
+       "titre": "Google conteste le tarif d'Hydro-Québec pour les centres de données",
+       "paras": [
+        "Devant la Régie de l'énergie, Google demande de rejeter la proposition d'Hydro-Québec de créer un tarif pour les centres de données de plus de 5 mégawatts, qu'elle juge discriminatoire. Le tarif proposé serait en moyenne de 13 cents le kilowattheure, environ le double de ce que paient les gros consommateurs, et de 19,5 cents pour les cryptomonnaies.",
+        "Google attend toujours l'accès à l'électricité pour construire son centre de données de 735 M$ à Beauharnois, annoncé en 2021. L'audience doit se terminer cette semaine."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://noovo.info/nouvelles/economie/article/google-demande-a-la-regie-de-rejeter-la-hausse-des-tarifs-pour-les-centres-de-donnees/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Des diplômes inventés dans les CV de la ministre Anne Nguyen",
+       "paras": [
+        "Selon des CV obtenus par Radio-Canada, la ministre déléguée à l'Intelligence artificielle et au Numérique a inscrit un DESS qu'elle n'a jamais obtenu et un parcours universitaire en France qu'elle n'a pas complété, en postulant dans des établissements de santé en 2016 et en 2020. Son contrat de cadre au CHU Sainte-Justine a pris fin après 24 heures, faute de preuves de diplômes.",
+        "La ministre affirme n'avoir jamais présenté de qualifications qu'elle n'avait pas et parle de nuances absentes de ses CV. Le premier ministre Paul St-Pierre Plamondon lui a réitéré sa confiance, et les partis d'opposition demandent une enquête au DGEQ."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/fils-de-presse/article/lopposition-officielle-reclame-des-precisions-quant-au-cv-de-la-ministre-nguyen/"
+        }
+       ]
+      },
+      {
+       "titre": "Montréal adopte son budget avec une hausse de taxes de 6,5 %",
+       "paras": [
+        "Le conseil municipal de Montréal a adopté mercredi soir le budget 2027 de la mairesse Soraya Martinez Ferrada, par 38 voix contre 24. La hausse des taxes résidentielles, annoncée à 9,8 % à la fin novembre, a été ramenée à 6,5 % après le mécontentement.",
+        "Ensemble Montréal a obtenu l'appui d'élus indépendants, dont ceux d'Anjou et de LaSalle. Le parti a perdu trois élus pendant le processus et se retrouve à une voix de la majorité."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/regions/grand-montreal/article/hausse-de-taxes-municipales-de-65-le-budget-2027-de-la-ville-de-montreal-adopte/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Combien de comptant garder en cas de cyberattaque",
+       "paras": [
+        "Le guide fédéral publié mardi recommande de garder de l'argent comptant en petites coupures, d'avoir plus d'un moyen de paiement et de conserver des copies papier de ses renseignements bancaires. Ottawa ne donne aucun montant précis.",
+        "Un professeur de l'Université de Waterloo suggère jusqu'à 100 $, et un analyste parle de couvrir au moins trois jours de dépenses. Le plan suit une cyberattaque contre des réseaux fédéraux qui a touché environ 4600 personnes et organisations."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307963/argent-liquide-comptant-cyberattaque"
+        },
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/ottawa-recommendations-cyberattaque-guide-survie-2026"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/nouvelles/economie/article/risque-de-cyberattaques-au-canada-ce-quil-faut-faire-pour-etre-bien-prepare/"
+        }
+       ]
+      },
+      {
+       "titre": "La première vraie bordée de neige dans le sud du Québec",
+       "paras": [
+        "Environnement Canada annonçait les premières accumulations importantes de neige pour 52 secteurs du sud du Québec, de Montréal à Lévis. MétéoMédia prévoyait de 5 à 10 cm mercredi à Montréal et à Québec, et de 20 à 30 cm en Estrie et dans le Bas-Saint-Laurent d'ici jeudi matin, avec de la pluie verglaçante dans l'est."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/bordee-de-neige-sud-quebec-16-decembre"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Meta lance Muse Video 2 et Muse Image 2",
+       "paras": [
+        "Meta présente de nouveaux modèles d'IA qui génèrent des vidéos jusqu'à 30 secondes avec son synchronisé, en plusieurs scènes, et des images plus réalistes. Sur Instagram, une photo peut devenir une courte vidéo pour les stories, et Edits reçoit de nouveaux effets.",
+        "Côté publicité, la génération d'images arrive dans les créations Advantage+ et la génération vidéo dans Ads Creative Studio. Les contenus portent un filigrane invisible qui les identifie comme générés par IA. Meta ne précise pas les pays où c'est offert, ni si le Canada en fait partie."
+       ],
+       "sources": [
+        {
+         "nom": "Meta",
+         "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        }
+       ]
+      },
+      {
+       "titre": "Meta publie ses données du magasinage des Fêtes",
+       "paras": [
+        "Selon des données d'Adobe Analytics partagées par Meta, les achats en ligne aux États-Unis ont augmenté de 9,9 % entre l'Action de grâce américaine et le Cyber Monday. Le mobile a compté pour 59 % des ventes en ligne du Cyber Monday, et le trafic provenant d'outils d'IA vers les sites de détaillants a bondi de 91 %.",
+        "Meta indique que les impressions publicitaires ont coûté plus cher pendant cette période, avec de meilleurs taux de conversion. Les données portent seulement sur les États-Unis."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/"
+        }
+       ]
+      },
+      {
+       "titre": "Meta condamnée à une amende de 275 millions d'euros en France",
+       "paras": [
+        "L'autorité française de la concurrence a imposé à Meta une amende de 275 millions d'euros pour abus de position dominante sur le marché de la publicité sur les réseaux sociaux. Elle reproche à Meta d'avoir refusé de collaborer avec une plateforme locale de vérification publicitaire, poussée à fermer ses portes.",
+        "Social Media Today rapporte aussi une poursuite du Michigan contre Meta au sujet des publicités frauduleuses et une nouvelle enquête au Royaume-Uni sur WhatsApp. Aucune mesure canadienne n'est mentionnée."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-16",
    "jour": "Mercredi 16 décembre 2026",
    "court": "Mer. 16 déc.",
@@ -1374,218 +1639,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10",
-   "jour": "Jeudi 10 décembre 2026",
-   "court": "Jeu. 10 déc.",
-   "heure": "21 h 36",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "La Russie a lancé jeudi soir une attaque de missiles balistiques sur Kyiv et Dnipro, 16 missiles en moins d'une heure selon Volodymyr Zelensky. Les autorités font état de quatre morts dans la région de Kyiv et de deux autres à Makariv. Une installation d'infrastructure a été touchée près du pont du Sud, et des pannes d'eau, d'électricité et de métro ont suivi. Dans les 24 heures précédentes, les attaques russes avaient fait 5 morts et au moins 60 blessés, dont des frappes jusqu'à Ternopil, dans l'ouest du pays."
-        },
-        {
-         "etiquette": "Russie",
-         "texte": "L'Ukraine dit avoir frappé une usine de drones à Taganrog. Le gouverneur de la région de Rostov rapporte 9 morts et 78 blessés, sans dire si l'usine a été endommagée. En conférence de presse de fin d'année, Vladimir Poutine n'a donné aucun échéancier pour la fin de la guerre et a laissé entendre que des négociations viendraient seulement après la prise de tout le Donbass."
-        },
-        {
-         "etiquette": "Iran",
-         "texte": "L'Iran a fermé des écoles et des universités dans au moins cinq provinces pour économiser l'électricité, en pleine pénurie d'énergie après neuf mois de guerre avec les États-Unis. Un porte-parole de l'armée iranienne affirme que Washington continue de renforcer sa présence militaire dans la région."
-        },
-        {
-         "etiquette": "Liban",
-         "texte": "Des partisans du Hezbollah ont bloqué des routes de Beyrouth pendant des heures mercredi, dont celle de l'aéroport international. Ils contestent la décision du gouvernement de renvoyer au Conseil de justice une affaire d'explosifs saisis. Le président Joseph Aoun juge ces gestes dangereux pour la paix civile, et de nouvelles manifestations étaient annoncées pour jeudi."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
-        }
-       ]
-      },
-      {
-       "titre": "Gadi Eisenkot remplace Benyamin Nétanyahou à la tête d'Israël",
-       "paras": [
-        "La Knesset a accordé sa confiance au gouvernement de Gadi Eisenkot jeudi, par 58 voix contre 50. L'ancien chef d'état-major dirige un gouvernement d'urgence minoritaire qui réunit des partis de la gauche à la droite nationaliste. Il promet une commission d'enquête sur les attaques du 7 octobre 2023 et une nouvelle stratégie face au programme nucléaire iranien d'ici cinq mois. Benyamin Nétanyahou devient chef de l'opposition et promet de faire tomber le nouveau gouvernement."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306447/israel-eisenkot-premier-ministre-discours-netanyahou"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Banque du Canada hausse son taux directeur à 2,75 %",
-       "paras": [
-        "La Banque du Canada a relevé son taux directeur de 25 points de base, à 2,75 %, sa deuxième hausse en deux mois. Elle juge l'économie résiliente et l'inflation trop élevée, à 3,1 % en octobre, mais à 2,2 % sans l'essence. Elle prévoit un ralentissement au quatrième trimestre à cause des nouveaux droits de douane américains, puis une reprise au début de 2027. Selon Radio-Canada, les deux dernières hausses ajoutent environ 77 $ par mois à un prêt hypothécaire variable de 300 000 $ sur 20 ans. La Réserve fédérale américaine a elle aussi haussé son taux. Prochaine décision le 27 janvier."
-       ],
-       "sources": [
-        {
-         "nom": "Banque du Canada",
-         "url": "https://www.banqueducanada.ca/2026/12/fad-communique-2026-12-09/"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306078/augmentation-taux-directeur-banque-canada-decembre-2026"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306182/fed-taux-directeur-hausse-etats-unis"
-        }
-       ]
-      },
-      {
-       "titre": "Washington veut fermer ses marchés publics aux entreprises canadiennes",
-       "paras": [
-        "L'administration Trump a avisé l'Organisation mondiale du commerce de son intention d'empêcher les entreprises canadiennes de vendre des biens et des services au gouvernement fédéral américain. Washington reproche à Ottawa une mesure « Acheter canadien » adoptée en décembre 2025. Les achats américains de produits canadiens atteignent en moyenne environ 1,6 milliard de dollars américains par année depuis 2021. Marco Rubio ne s'attend pas à un accord commercial entre les deux pays avant la fin de l'année."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306281/rubio-accord-commerce-tarifs-canada-etats-unis"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Le gouvernement péquiste repousse le déficit zéro d'un an",
-       "paras": [
-        "Dans sa première mise à jour économique, le gouvernement St-Pierre Plamondon reporte le retour à l'équilibre budgétaire à 2029-2030. Il attribue ce report à l'harmonisation avec la « mégadéduction » fédérale pour les entreprises, qui coûte 1,1 G$ en 2028-2029. Le déficit prévu atteint 8 G$ en 2026-2027, et la croissance est révisée à 0,6 % pour 2026. La baisse de la taxe sur l'essence entre en vigueur le 21 décembre pour un an, au coût de 950 M$, et le congé de TVQ sur certains produits prendra fin le 15 février 2027. Le Fonds de développement économique est aboli et la baisse de l'impôt des entreprises est reportée."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306351/mise-jour-economique-pq-marceau"
-        },
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/mise-a-jour-economique-quebec-2026-impacts-portefeuille"
-        }
-       ]
-      },
-      {
-       "titre": "Consignaction met sur pause son usine de Sorel-Tracy",
-       "paras": [
-        "Consignaction suspend la construction de son usine de recyclage du verre de 60 M$ à Sorel-Tracy, à la suite des ratés de l'élargissement de la consigne. La veille, le ministre de l'Environnement, Jean Pellerin, avait remercié la PDG de Recyc-Québec, Emmanuelle Géhin, en lui reprochant de ne pas avoir informé le gouvernement des retards. La consigne sur les bouteilles de vin et de spiritueux est reportée au 15 juillet, et celle sur les cartons de lait et de jus est annulée."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Le kangourou de Boucherville coule des jours tranquilles au Texas",
-       "paras": [
-        "Le kangourou roux qui s'était échappé à Boucherville en juin vit maintenant au Black Beauty Ranch, un refuge pour animaux secourus dans l'est du Texas. Gardé illégalement dans une écurie selon l'organisme Humane World for Animals, il avait d'abord été confié au Zoo de Granby, puis transféré au Texas il y a quelques semaines. Le refuge l'a rebaptisé Pierre et l'intègre peu à peu avec deux autres kangourous. Le Zoo de Granby lui a souhaité bonne route sur Facebook."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/kangourou-boucherville-pierre-texas-zoo-granby"
-        }
-       ]
-      },
-      {
-       "titre": "Davis Alexander prolonge avec les Alouettes jusqu'en 2029",
-       "paras": [
-        "Les Alouettes ont accordé une prolongation d'une saison à leur quart-arrière Davis Alexander, maintenant sous contrat jusqu'à la fin de 2029. Élu joueur par excellence de la LCF cette saison avec 5 257 verges de passes et 35 touchés, il a mené l'équipe à deux finales consécutives de la Coupe Grey. Le montant n'a pas été dévoilé."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/sports/2306541/davis-alexander-prolongation-contrat-alouettes-lcf"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Meta ajoute des alertes contre la sextorsion, offertes au Canada",
-       "paras": [
-        "Les parents qui supervisent le compte Instagram d'un ado reçoivent maintenant une alerte quand celui-ci interagit avec un compte soupçonné de sextorsion. La fonction est offerte aux États-Unis, au Royaume-Uni, au Canada et en Australie. Meta dit aussi avoir retiré plus de 1,8 million de comptes liés à ce type d'arnaque, et lance des guides contre la fraude pour les personnes âgées."
-       ],
-       "sources": [
-        {
-         "nom": "Meta",
-         "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
-        },
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/meta-launches-new-initiatives-to-combat-scam-activity/876890/"
-        }
-       ]
-      },
-      {
-       "titre": "LinkedIn déploie de nouveaux outils de publication",
-       "paras": [
-        "LinkedIn ajoute le texte en gras et d'autres options de mise en forme dans les publications, un aperçu de la publication telle qu'elle paraîtra dans le fil, et des statistiques plus détaillées sur les contenus longs. Le chef des produits, Hari Srinivasan, annonce un déploiement dans les prochaines semaines. L'article ne précise pas les pays visés."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/"
-        }
-       ]
-      },
-      {
-       "titre": "Threads simplifie les séances de questions-réponses",
-       "paras": [
-        "Sur Threads, taper « ask me anything » dans une publication la transforme maintenant en séance de questions-réponses. Les questions s'affichent dans un fil défilant à l'horizontale, et les abonnés peuvent recevoir une alerte quand l'auteur commence à répondre. Selon Social Media Today, la fonction est offerte à tous les utilisateurs, sans précision sur les pays."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/threads-simplifies-qa-sessions/876913/"
         }
        ]
       }
