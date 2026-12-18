@@ -1,6 +1,246 @@
 {
  "editions": [
   {
+   "id": "2026-12-18",
+   "jour": "Vendredi 18 décembre 2026",
+   "court": "Ven. 18 déc.",
+   "heure": "4 h 17",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "La cyberattaque chez Énergir et les faux courriels qui vont suivre",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Énergir a annoncé jeudi qu'environ 100 000 comptes résidentiels et commerciaux ont été touchés par une cyberattaque, et la nouvelle fait la manchette de La Presse, du Devoir et de Noovo. Elle arrive deux jours après le conseil d'Ottawa de garder de l'argent comptant en cas de cyberattaque."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Des commerces font partie des comptes touchés, et Énergir avertit que les noms, adresses, courriels et montants facturés pourraient servir à de l'hameçonnage ou à des détournements de paiement. Un propriétaire peut retenir deux gestes simples : confirmer par téléphone, au numéro officiel, tout changement de coordonnées bancaires d'un fournisseur, et prévenir ses propres clients de la façon dont son entreprise communique avec eux."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story où Seb, face à la caméra pendant 30 secondes, explique comment un courriel qui connaît ton nom, ton adresse et ta facture peut avoir l'air vrai, et le réflexe de rappeler au numéro officiel."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Si ton commerce est client d'Énergir, un courriel qui connaît ton adresse et ton dernier montant de facture peut arriver dans les prochaines semaines."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le sujet est chaud et le lien avec les commerces est réel, mais le conseil contre l'hameçonnage se trouve en deux secondes et il touche peu le marketing ou les réseaux sociaux, le cœur de DS Média."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/cyberattaque-environ-100-000-clients-denergir-touches/"
+        },
+        {
+         "nom": "La Presse",
+         "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/donnees-compromises/une-cyberattaque-affecte-100-000-clients-d-energir.php"
+        },
+        {
+         "nom": "Le Devoir",
+         "url": "https://www.ledevoir.com/economie/techno/1033430/quelque-100-000-clients-energir-affectes-cyberattaque"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Les attaques russes ont tué 12 personnes, dont un enfant, et blessé au moins 73 autres en 24 heures, avec le réseau énergétique encore visé; à Kharkiv, un homme a été sorti vivant des décombres environ 21 heures après une frappe. L'état-major ukrainien affirme que des drones ont frappé la raffinerie de Riazan dans la nuit du 17 décembre et qu'une frappe du 1er décembre sur une usine de la région de Léningrad a perturbé une commande de 250 missiles Iskander. Le Kremlin a d'abord exclu la mer Noire de la trêve des Fêtes, puis l'a incluse à condition que l'Ukraine n'y mène aucune frappe. Zelensky demande des négociations sérieuses avant avril."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Au moins huit pétroliers ont été frappés en 24 heures, un record d'une seule journée depuis le début de la guerre contre l'Iran, selon Al Jazeera et Reuters. Les navires ont été touchés près de Bassorah, de Fujaïrah, dans le détroit d'Ormuz, au large de l'Arabie saoudite et près de Djibouti, où le pétrolier Lilac a coulé avec sept personnes portées disparues. Selon Reuters, l'Iran vise de plus en plus les navires qui transportent le pétrole du Golfe en réponse au blocus américain de ses ports."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Des tempêtes frappent Gaza, où plus de 1,4 million de Palestiniens vivent sous des tentes ou dans des abris de fortune, selon Al Jazeera. L'eau a atteint un hôpital de campagne, et des jumeaux siamois sont morts le 16 décembre en attendant une évacuation médicale à l'étranger."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Transat lance un avertissement sur sa survie",
+       "paras": [
+        "Transat a déclaré une perte nette de 142,8 millions $ au quatrième trimestre, contre 12,5 millions $ un an plus tôt, pour des revenus de 789,3 millions $. L'entreprise reconnaît une incertitude importante sur sa capacité à poursuivre ses activités au cours des 12 prochains mois. Elle évalue à environ 280 millions $ l'effet de la flambée du carburant liée à la guerre en Iran sur son exercice 2026, et les 400 millions $ prêtés par Ottawa dans la dernière année sont entièrement utilisés. La Banque Nationale l'aide à chercher un partenaire financier ou un acquéreur, et Transat assure que ses vols et ses réservations se poursuivent normalement."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308012/air-transat-survie-carburant"
+        },
+        {
+         "nom": "La Presse",
+         "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/redressement-financier/transat-lance-un-avertissement-sur-sa-survie.php"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/fils-de-presse/article/crise-du-carburant-transat-admet-une-incertitude-significative-pour-la-suite/"
+        }
+       ]
+      },
+      {
+       "titre": "La Bourse de Toronto gagne près de 300 points",
+       "paras": [
+        "L'indice S&P/TSX a clôturé jeudi en hausse de 288,99 points, à 34 530,09, porté par le secteur des matériaux de base. À New York, le Dow Jones a bondi de 1057 points et le S&P 500 de 3,2 %, avec des gains dans les titres liés à l'IA. Le baril de pétrole a gagné 2,97 $ US, à 80,91 $ US, et le dollar canadien a terminé à 69,26 cents US."
+       ],
+       "sources": [
+        {
+         "nom": "BNN Bloomberg (La Presse canadienne)",
+         "url": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/17/sptsx-composite-up-nearly-300-points-us-stock-markets-also-rally/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Une cyberattaque touche 100 000 clients d'Énergir",
+       "paras": [
+        "Énergir a annoncé jeudi qu'environ 100 000 comptes résidentiels et commerciaux ont été touchés par une cyberattaque. L'entreprise a détecté des activités suspectes sur certains de ses portails en ligne le 3 décembre, les a fermés et a fait appel à des experts externes. Les noms, adresses, courriels, numéros de téléphone, la consommation de gaz et les montants facturés ont pu être consultés; selon Énergir, les données bancaires et les mots de passe sont intacts. Les clients touchés sont joints depuis jeudi et sont invités à se méfier des tentatives d'hameçonnage, et certaines fonctions de l'espace client restent indisponibles."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/cyberattaque-environ-100-000-clients-denergir-touches/"
+        },
+        {
+         "nom": "Le Devoir",
+         "url": "https://www.ledevoir.com/economie/techno/1033430/quelque-100-000-clients-energir-affectes-cyberattaque"
+        }
+       ]
+      },
+      {
+       "titre": "Les oppositions demandent le départ de la ministre Anne Nguyen",
+       "paras": [
+        "Les trois partis d'opposition demandent au Directeur général des élections d'enquêter sur le CV de la ministre déléguée à l'Intelligence artificielle, en s'appuyant sur une disposition de la Loi électorale en vigueur depuis juillet; ils réclament aussi qu'elle soit démise de ses fonctions pendant l'enquête. Le DGEQ n'a pas confirmé l'ouverture d'une enquête. En entrevue à Radio-Canada jeudi soir, Anne Nguyen a affirmé n'avoir jamais prétendu avoir des qualifications qu'elle n'avait pas. Selon La Presse, le PQ avait été averti dès le 23 octobre du risque de la présenter comme diplômée de Harvard, et le premier ministre Paul St-Pierre Plamondon la garde en poste."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308197/doutes-cv-ministre-nguyen"
+        },
+        {
+         "nom": "Le Devoir",
+         "url": "https://www.ledevoir.com/politique/quebec/1033202/plq-demande-anne-nguyen-soit-demise-fonctions-temps-enquete"
+        },
+        {
+         "nom": "La Presse",
+         "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/diplome-d-harvard-d-anne-nguyen/le-parti-quebecois-a-ete-alerte-le-23-octobre.php"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Chalamet et le « drôle d'accent » québécois",
+       "paras": [
+        "En promotion pour Dune, Part Three, qui prend l'affiche ce vendredi au Québec, Timothée Chalamet a raconté à eTalk qu'il parlait souvent français avec Denis Villeneuve sur le plateau. Il a ajouté que le français du Québec est assez différent et que les Québécois ont « un drôle d'accent ». Zendaya a dit avoir renoncé à suivre leurs conversations. Narcity note que le commentaire risque de faire réagir, sans rapporter encore de réactions précises."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/dune-timothee-chalamet-denis-villeneuve-francais-quebecois"
+        }
+       ]
+      },
+      {
+       "titre": "Le party de Noël du Canadien et le chandail de Youppi! de Lane Hutson",
+       "paras": [
+        "Les photos et vidéos du party de Noël des joueurs du Canadien, publiées sur Instagram par Alexa Dobson, circulent cette semaine. Noah Dobson y était en père Noël, les cinq recrues en lutins, et plusieurs joueurs ont chanté en chorale. Dans les commentaires, beaucoup de partisans demandent où acheter le chandail de Noël à l'effigie de Youppi! que portait Lane Hutson. Le Canadien affronte les Sabres à Buffalo ce vendredi."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/montreal/party-noel-canadiens-montreal-photos-2026"
+        },
+        {
+         "nom": "La Presse",
+         "url": "https://www.lapresse.ca/sports/hockey/2026-12-17/le-canadien/un-duel-important-face-aux-sabres-en-debut-de-voyage.php"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "TikTok ajoute les amis proches et les stories à la une",
+       "paras": [
+        "TikTok lance une série de fonctions pour les Fêtes, dont Autocut, qui monte automatiquement une vidéo de faits saillants à partir de la pellicule, et un récapitulatif 2026 offert du 22 décembre au 6 janvier. Les stories peuvent maintenant être limitées à une liste d'amis proches, signalée par un anneau violet, et une section permet de garder ses stories sur le profil, comme sur Instagram et Snapchat. L'article ne précise pas les pays où les fonctions sont offertes."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
+        }
+       ]
+      },
+      {
+       "titre": "L'Union européenne inflige une amende d'environ 2 milliards $ US à TikTok",
+       "paras": [
+        "La Commission européenne impose à TikTok une amende de 1,91 milliard d'euros en vertu du Digital Services Act. Elle lui reproche de ne pas avoir évalué les risques de ses fonctions jugées addictives, dont l'effet d'entonnoir de ses recommandations, et estime les limites de temps d'écran inefficaces. TikTok doit présenter un plan de correction d'ici mai 2027; l'entreprise conteste la décision et fera appel. La décision vise l'Europe."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/"
+        }
+       ]
+      },
+      {
+       "titre": "LinkedIn ajoute une section Influences aux profils",
+       "paras": [
+        "LinkedIn permet maintenant de nommer sur son profil les personnes, livres et balados qui ont marqué sa vie professionnelle. Les personnes se classent en trois catégories, jusqu'à 15 par catégorie, avec un maximum de quatre livres et de quatre balados, ces derniers liés à Spotify. Une personne nommée qui est membre de LinkedIn reçoit une notification. L'article ne précise pas les pays où la fonction est offerte."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-17",
    "jour": "Jeudi 17 décembre 2026",
    "court": "Jeu. 17 déc.",
@@ -1447,198 +1687,6 @@
         {
          "nom": "PPC Land",
          "url": "https://ppc.land/one-year-into-australias-under-16-ban-instagram-starts-an-algorithm-podcast/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-11",
-   "jour": "Vendredi 11 décembre 2026",
-   "court": "Ven. 11 déc.",
-   "heure": "4 h 17",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Le bilan de l'attaque de missiles balistiques de jeudi soir sur Kyiv et sa région s'établit à quatre morts, dont deux à Makariv, et au moins quatre blessés hospitalisés dans la capitale. Des installations de Kyivvodakanal ont été touchées, ce qui prive d'eau une partie du centre de Kyiv, surtout sur la rive gauche. Le métro a aussi subi des dommages, et la circulation sur le pont du Sud a repris vers 7 h 30. Chernihiv tient une journée de deuil aujourd'hui, après la frappe de drone de mercredi sur un centre commercial qui a fait une morte et 32 blessés."
-        },
-        {
-         "etiquette": "Russie",
-         "texte": "Des drones ont provoqué cette nuit un incendie au port d'Ust-Luga, sur la mer Baltique, un grand point d'exportation de pétrole russe. Un autre incendie est signalé près de l'usine chimique Acron, à Veliky Novgorod. Le gouverneur de la région de Leningrad affirme que 69 drones ont été abattus. L'ampleur des dommages reste inconnue."
-        },
-        {
-         "etiquette": "Zaporijjia",
-         "texte": "La centrale nucléaire de Zaporijjia, occupée par la Russie, a perdu son alimentation électrique externe pendant deux heures, quatre jours après la fin des réparations. C'est la 29e coupure du genre depuis le début de l'invasion, selon l'Agence internationale de l'énergie atomique, qui ne dit pas quel camp en est responsable."
-        },
-        {
-         "etiquette": "Défense aérienne",
-         "texte": "Emmanuel Macron et Volodymyr Zelensky ont convenu de réunir à Paris, le 16 décembre, la coalition européenne de défense contre les missiles balistiques, alors que l'Ukraine manque d'intercepteurs Patriot."
-        },
-        {
-         "etiquette": "Iran",
-         "texte": "La Chambre des représentants américaine a adopté jeudi, par 213 voix contre 208, une résolution qui demande le retrait des forces américaines des hostilités contre l'Iran sans autorisation du Congrès. Quatre républicains l'ont appuyée. Le texte ne fixe aucune échéance et ne coupe pas le financement de la guerre, et la Maison-Blanche s'y oppose. En Iran, des écoles et des universités restent fermées dans au moins cinq provinces pour économiser l'électricité."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Sept personnes, surtout des femmes et des enfants, ont été blessées par une attaque israélienne contre un camp de déplacés à Khan Younis, selon Al Jazeera."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Le Canada et l'Inde tout près d'un accord de libre-échange",
-       "paras": [
-        "Narendra Modi est en visite au Canada, et Ottawa dit que les négociations d'un accord de libre-échange avec l'Inde sont à l'étape finale. Selon l'Associated Press, Mark Carney et Modi doivent annoncer la conclusion des pourparlers samedi, à Ottawa. Les deux pays visent à faire passer leurs échanges de 30,3 G$ en 2025 à 70 G$ en 2030, et les exportations canadiennes de biens vers l'Inde ont bondi de 35 % depuis le début de l'année. Ottawa cherche de nouveaux marchés devant les droits de douane américains, et l'Inde vise surtout l'énergie et les minéraux critiques. Mark Carney ne participe pas au grand rassemblement de Modi prévu ce soir au Rogers Centre de Toronto."
-       ],
-       "sources": [
-        {
-         "nom": "AP (via News4Jax)",
-         "url": "https://www.news4jax.com/news/world/2026/12/11/indias-modi-visits-canada-with-a-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions/"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306516/mark-carney-narendra-modi-entente-inde-canada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Google a cherché un tarif d'électricité sur mesure au Québec",
-       "paras": [
-        "Devant la Régie de l'énergie, une représentante de Google a confirmé que l'entreprise a tenté de conclure une entente particulière avec Hydro-Québec et le gouvernement pour obtenir un tarif différent de celui proposé aux centres de données. Le tarif proposé par Hydro-Québec tourne autour de 13 cents le kWh, environ le double de ce que paient actuellement les grands centres de données. Google n'a pas dit combien d'énergie elle veut ni quel prix elle proposait. Son centre de Beauharnois, annoncé en 2021 au coût de 735 M$, n'est toujours pas construit faute d'accès à l'électricité. Google dit qu'un départ du Québec est possible, mais pas le scénario le plus probable."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada (La Presse canadienne)",
-         "url": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees"
-        }
-       ]
-      },
-      {
-       "titre": "Pas de deuxième phase pour le PEQ",
-       "paras": [
-        "La ministre de l'Immigration, Catherine Gentilcore, annonce qu'il n'y aura pas de deuxième période de demandes au Programme de l'expérience québécoise. Québec a reçu environ 31 000 demandes entre juillet et octobre, alors qu'il en attendait de 8 000 à 12 000. Le gouvernement veut donner la priorité aux travailleurs parmi ces dossiers et dirige les autres vers le Programme de sélection des travailleurs qualifiés. Le plan d'immigration 2027 sera déposé le 2 février plutôt qu'avant la fin de l'année. Les cibles restent à environ 35 000 résidents permanents par année."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306461/immigration-peq-non-phase-2-gentilcore"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Plus de boissons énergisantes pour les moins de 16 ans dès aujourd'hui",
-       "paras": [
-        "Le Québec devient aujourd'hui le premier endroit en Amérique du Nord à interdire la vente de boissons énergisantes aux jeunes de moins de 16 ans, en magasin, en ligne et dans les distributrices. Le commerçant peut exiger une pièce d'identité avec photo et doit refuser la vente s'il ne peut pas vérifier l'âge. Les amendes vont de 100 $ pour un jeune qui tente d'acheter jusqu'à 62 500 $ pour une entreprise. Le café et le thé ne sont pas visés. Des propriétaires de dépanneurs disent manquer d'information et demandent une période de grâce, ce que Santé Québec écarte."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306214/boissons-energisantes-jeunes-interdiction"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/on-ne-sait-rien-des-commercants-inquiets-a-lapproche-de-linterdiction-des-boissons-energisantes-aux-moins-de-16-ans/"
-        }
-       ]
-      },
-      {
-       "titre": "Le Canadien perd en prolongation contre les Ducks",
-       "paras": [
-        "Le Canadien a perdu 4 à 3 en prolongation contre les Ducks d'Anaheim jeudi au Centre Bell, après avoir mené 3 à 2 en troisième période. Beckett Sennecke a marqué le but gagnant, et Cutter Gauthier a créé l'égalité 24 secondes après le but de Juraj Slafkovsky. Des huées se sont fait entendre pendant un avantage numérique du Canadien. L'équipe a perdu neuf de ses dix derniers matchs et joue samedi à Columbus."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/sport/canadiens/article/le-ch-affronte-les-ducks-matheson-prend-la-place-de-reinbacher/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "YouTube lance les miniatures dynamiques",
-       "paras": [
-        "Les créateurs peuvent maintenant téléverser jusqu'à trois miniatures pour une même vidéo. Le système de YouTube choisit laquelle montrer à chaque spectateur selon son historique, par exemple différemment pour un abonné et pour un nouveau spectateur. YouTube teste aussi le remplacement automatique des miniatures de vidéos plus anciennes. L'article ne précise pas les pays où la fonction est offerte."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/"
-        }
-       ]
-      },
-      {
-       "titre": "Muse, l'agent IA de Meta pour les PME, se branche sur HubSpot et Hootsuite",
-       "paras": [
-        "Meta ajoute sept connecteurs à Muse for Small Business, son agent IA pour les entreprises, dont Adobe, Airtable, HubSpot, Hootsuite, Xero et Zendesk. Ils s'ajoutent à Canva, Figma, Stripe et Zoom, annoncés en septembre. Le propriétaire choisit les comptes partagés, et Meta assure que rien n'est publié, envoyé ou dépensé sans son approbation. Meta testera aussi Muse dans certains forfaits professionnels de Meta One au cours des prochaines semaines. L'article ne dit pas si Muse est offert au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/"
-        }
-       ]
-      },
-      {
-       "titre": "LinkedIn ajoute des outils pour les événements",
-       "paras": [
-        "Après un événement en direct, l'organisateur peut remplacer l'enregistrement par une autre version sans perdre les statistiques d'engagement. LinkedIn permet aussi de partager l'enregistrement d'un événement tenu ailleurs, d'ajouter des questions personnalisées au formulaire d'inscription et de suivre les inscriptions générées par les publicités dans Campaign Manager. L'article ne précise ni la date de déploiement ni les pays visés."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/"
         }
        ]
       }
