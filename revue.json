@@ -1,6 +1,246 @@
 {
  "editions": [
   {
+   "id": "2026-12-19",
+   "jour": "Samedi 19 décembre 2026",
+   "court": "Sam. 19 déc.",
+   "heure": "4 h 19",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Une hausse de taxes de 18 % qui fait réagir à Saint-Pie",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Saint-Pie, en Montérégie, augmente ses taxes foncières de 18 % pour 2027, soit 467,17 $ de plus pour une maison moyenne. CTV et Noovo en ont fait des reportages, et une résidente a lancé une pétition pour réclamer une assemblée extraordinaire."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Dans le reportage, la résidente dit ne pas s'opposer au nouveau service d'incendie et demande surtout à être mieux informée avant de payer. Pour un propriétaire d'entreprise qui monte ses prix en janvier, la leçon porte sur la façon d'annoncer une hausse, en expliquant d'avance ce qu'elle paie concrètement avant que le client la découvre sur sa facture."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story où Seb, face à la caméra pendant 30 secondes, explique comment annoncer une hausse de prix à ses clients avant qu'ils la voient sur la facture, en disant ce qu'elle finance."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Si tu montes tes prix en janvier, dis à tes clients ce que la hausse paie avant qu'ils la voient sur leur facture."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : l'histoire reste locale à une petite ville et elle touche une décision municipale, donc le lien avec les commerces demande un détour, et le conseil sur l'annonce d'une hausse de prix se trouve facilement ailleurs."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/les-taxes-municipales-explosent-de-18-en-2027-une-residente-de-saint-pie-se-demande-comment-les-gens-vont-pouvoir-payer/"
+        },
+        {
+         "nom": "CTV News",
+         "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Le commandant de la Garde nationale ukrainienne affirme que la ville de Dobropillia, dans l'oblast de Donetsk, a été libérée des troupes russes malgré un rapport de forces de quatre contre un; selon DeepState, la Russie contrôle tout de même 73,5 % de l'oblast. Zelensky dit avoir proposé de prolonger au-delà du 8 janvier les trêves des Fêtes acceptées par Moscou (24 et 25 décembre, 31 décembre et 1er janvier, 5 au 7 janvier), et la réponse russe reste inconnue. Une attaque russe sur Zaporijia a fait un mort et trois blessés, dont un enfant de 5 ans, et l'Ukraine aurait frappé la raffinerie russe d'Ilsky ainsi que le pont de Crimée, où le trafic ferroviaire a été interrompu quelques heures. Au large de la Roumanie, près de Sulina, des drones ont frappé trois navires, et le capitaine d'un pétrolier est porté disparu; Bucarest n'a pas dit d'où venaient les drones."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les Gardiens de la révolution iraniens affirment que deux pétroliers ont pris feu dans le détroit d'Ormuz après avoir heurté des mines, tôt le 19 décembre. Ces affirmations n'ont pas été confirmées de façon indépendante, et Washington avait déjà contesté des annonces semblables en novembre. Selon Al Jazeera, les Houthis ont aussi frappé la région de Jazan, en Arabie saoudite, et Téhéran accuse les États-Unis d'armer des dissidents, disant avoir saisi près de 500 armes de contrebande en un mois."
+        },
+        {
+         "etiquette": "Gaza et Cisjordanie",
+         "texte": "Le nouveau premier ministre israélien, Gadi Eisenkot, en poste depuis le 10 décembre, affirme que l'armée restera à Gaza très longtemps et vise à détruire les capacités du Hamas d'ici 18 mois. Une frappe israélienne près du carrefour de Shujayea, à Gaza, a tué deux enfants vendredi. En Cisjordanie, l'armée a fermé samedi matin les accès de Ramallah, Naplouse, Qalqilya, Salfit et Tubas, et au moins 19 Palestiniens ont été arrêtés pendant la nuit, selon Al Jazeera."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/"
+        },
+        {
+         "nom": "Al Jazeera (Golfe, en direct)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Bourse de Toronto gagne 249 points, portée par l'énergie",
+       "paras": [
+        "L'indice S&P/TSX a clôturé vendredi en hausse de 249,22 points, à 34 779,31, avec le secteur de l'énergie en tête. À New York, le Dow Jones a gagné 600,84 points et le Nasdaq 468 points. Le baril de pétrole a reculé de 22 cents, à 80,69 $ US, l'once d'or a perdu 56,70 $ US, et le dollar canadien a terminé à 69,34 cents US."
+       ],
+       "sources": [
+        {
+         "nom": "BNN Bloomberg (La Presse canadienne)",
+         "url": "https://www.bnnbloomberg.ca/markets/2026/12/18/sptsx-composite-up-more-than-300-points-us-stock-markets-also-rally/"
+        }
+       ]
+      },
+      {
+       "titre": "« Achetez canadien » couvre moins de 1 % des contrats fédéraux",
+       "paras": [
+        "Ideal Roofing, un fabricant de parements en acier d'Ottawa qui emploie 350 personnes, a perdu en septembre un contrat de la Défense nationale de 1 935 500 $, remporté par une entreprise de Trois-Rivières qui a livré de l'acier chinois. La Défense affirme avoir respecté la politique, qui s'applique seulement aux contrats de 5 M$ et plus; selon CTV, 290 des 54 041 appels d'offres de 10 000 $ et plus lancés en 2026 atteignent ce seuil. Le ministre de l'Approvisionnement, Joël Lightbound, dit que le gouvernement révisera ses politiques d'approvisionnement et encourage leur application aux plus petits contrats."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (CTV News)",
+         "url": "https://www.noovo.info/nouvelles/politique/article/achetez-canadien-une-entreprise-siderurgique-se-sent-trahie-par-le-gouvernement-federal/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "La Cour suprême met fin aux interceptions routières sans motif",
+       "paras": [
+        "La Cour suprême du Canada a invalidé vendredi l'article 636 du Code de la sécurité routière du Québec, qui permettait aux policiers d'intercepter un conducteur sans motif. Selon Radio-Canada, sept juges sur huit concluent qu'il viole la protection contre la détention arbitraire et le droit à l'égalité, et qu'il favorise le profilage racial; la juge Suzanne Côté est dissidente. La cause a été lancée par Joseph-Christopher Luamba, un Montréalais noir intercepté à répétition sans recevoir de contravention, et le jugement renverse l'arrêt Ladouceur de 1990. Le ministre de la Sécurité intérieure, Guy Jr Lapointe, dit prendre acte de la décision et rappelle que les barrages routiers restent permis."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/justice/article/la-cour-supreme-du-canada-se-prononce-sur-les-controles-aleatoires/"
+        }
+       ]
+      },
+      {
+       "titre": "Anne Nguyen suspendue, le DGEQ ouvre une enquête",
+       "paras": [
+        "Le premier ministre Paul St-Pierre Plamondon a suspendu sans salaire Anne Nguyen de ses fonctions de ministre déléguée à l'Intelligence artificielle et au Numérique, le temps d'une enquête. Le Directeur général des élections a confirmé vendredi qu'il enquête sur les allégations visant ses études et ses qualifications professionnelles, à la demande des partis d'opposition. Mme Nguyen nie avoir prétendu à des qualifications qu'elle n'avait pas, et Alain Therrien reprend ses responsabilités. La FPJQ critique la demande du premier ministre aux journalistes de fournir les CV et les témoignages appuyant leurs reportages."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Les taxes foncières bondissent de 18 % à Saint-Pie",
+       "paras": [
+        "Saint-Pie, en Montérégie, a adopté un budget 2027 qui hausse les taxes foncières de 18 %, soit 467,17 $ de plus pour une maison unifamiliale moyenne évaluée à 383 577 $. La mairesse par intérim, Laurence Bousquet, explique que la hausse finance un nouveau service de sécurité incendie et d'autres services. Une résidente a lancé une pétition pour obtenir une assemblée extraordinaire sur le budget."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/les-taxes-municipales-explosent-de-18-en-2027-une-residente-de-saint-pie-se-demande-comment-les-gens-vont-pouvoir-payer/"
+        },
+        {
+         "nom": "CTV News",
+         "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
+        }
+       ]
+      },
+      {
+       "titre": "Un carambolage d'une quarantaine de véhicules sur l'A40 à Berthierville",
+       "paras": [
+        "Un carambolage impliquant de 40 à 50 véhicules et 62 personnes s'est produit vendredi vers 17 h dans les voies en direction ouest de l'autoroute 40, près de Berthierville. Selon la Sûreté du Québec, un conducteur a perdu la maîtrise de son véhicule sur la chaussée glacée et a heurté les glissières. Trois personnes ont été conduites à l'hôpital, et leur vie ne semble pas en danger. Les voies vers l'ouest restaient fermées jusqu'à nouvel ordre."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308548/berthierville-accident-autoroute-40"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/patrouille/article/un-carambolage-impliquant-de-40-a-50-vehicules-fait-trois-blesses-graves-sur-lautoroute-40-dans-lanaudiere/"
+        }
+       ]
+      },
+      {
+       "titre": "Un supplément à l'allocation pour l'épicerie en janvier",
+       "paras": [
+        "Le projet de loi fédéral C-42, qui a reçu la sanction royale le 16 décembre, prévoit un versement unique en plus de l'Allocation canadienne pour l'épicerie et les besoins essentiels. Le montant maximal va de 339 $ pour une personne seule sans enfant à 796 $ pour un couple avec trois enfants, et il diminue quand le revenu familial net de 2025 dépasse 46 432 $. Aucune demande n'est nécessaire, mais il faut avoir produit sa déclaration de revenus de 2025; le versement est prévu en janvier 2027, sans date précise."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/allocation-epicerie-supplement-2027-loi-adoptee-montants"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "YouTube permet une bannière vidéo sur la page de chaîne",
+       "paras": [
+        "YouTube déploie depuis le 15 décembre les bannières de chaîne vidéo, un extrait muet en boucle tiré d'une vidéo de la chaîne qui remplace l'image fixe sur ordinateur et sur mobile. La vidéo source doit être publique ou non répertoriée, horizontale en 16:9 et durer au moins 6 secondes, et le créateur choisit le début et la fin de l'extrait. Sur les téléviseurs, la bannière reste une image fixe. L'article ne précise pas si la fonction est offerte au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/youtube-channel-banners-can-now-loop-video-but-tvs-still-get-the-still/"
+        }
+       ]
+      },
+      {
+       "titre": "IAS mesure maintenant la visibilité des pubs sur Threads",
+       "paras": [
+        "Depuis le 18 décembre, la firme IAS mesure la visibilité des publicités dans le fil de Threads, dont le temps d'affichage à l'écran, ainsi que le taux de trafic invalide, soit les vues qui ne viennent pas de vraies personnes. Elle offrait déjà sur Threads, depuis octobre 2025, des mesures de sécurité de marque. Meta revendique plus de 500 millions d'utilisateurs mensuels sur Threads. L'article ne précise pas les pays visés."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/were-threads-ads-seen-and-by-people-ias-now-measures-both/"
+        }
+       ]
+      },
+      {
+       "titre": "Plus de 2 milliards d'heures de Shorts regardées chaque mois sur la télé",
+       "paras": [
+        "YouTube indique que les gens regardent plus de 2 milliards d'heures de Shorts par mois sur des téléviseurs. En octobre 2026, plus de 900 millions d'heures de balados ont aussi été regardées sur la télé, et les vues de contenu sportif au salon ont grimpé de plus de 50 % en un an. Selon Google, la télé connectée représente plus du tiers des revenus publicitaires de YouTube. L'article ne donne pas de chiffres pour le Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-shares-stats-on-connected-tv-usage-in-2026/885980/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-18",
    "jour": "Vendredi 18 décembre 2026",
    "court": "Ven. 18 déc.",
@@ -1440,253 +1680,6 @@
         {
          "nom": "PPC Land",
          "url": "https://ppc.land/youtube-tests-5-minute-live-stream-levels-that-unlock-permanent-emojis/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-12",
-   "jour": "Samedi 12 décembre 2026",
-   "court": "Sam. 12 déc.",
-   "heure": "4 h 19",
-   "rubriques": [
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine, trêve des Fêtes",
-         "texte": "Donald Trump affirme que Vladimir Poutine a accepté deux cessez-le-feu, du 31 décembre au 2 janvier et du 6 au 8 janvier, à compter de 0 h 01. Le Kremlin dit que la proposition vient de Poutine, au terme d'un appel de 45 minutes avec Trump. Volodymyr Zelensky appuie les trêves et souhaite qu'elles mènent à une paix durable. Trump dit avoir aussi demandé une pause du 24 au 26 décembre, que les deux camps étudient. Les trêves de Pâques et d'octobre ont été violées, rappelle le Kyiv Independent."
-        },
-        {
-         "etiquette": "Prisonniers",
-         "texte": "Kyiv et Washington annoncent le plus gros échange de prisonniers de la guerre, soit 1702 personnes de chaque côté, 3404 au total. Le Kremlin parle d'un échange prévu les 15 et 16 décembre, et le Bélarus dit qu'il aura lieu sur son territoire."
-        },
-        {
-         "etiquette": "Zaporijjia",
-         "texte": "Des frappes russes sur des autobus à Zaporijjia ont fait 27 morts, dont un enfant, et 71 blessés, selon le gouverneur Ivan Fedorov. À l'échelle du pays, les attaques ont tué 31 personnes en 24 heures. Cette nuit, la Russie a lancé 151 drones, dont 134 ont été abattus ou neutralisés, selon l'armée de l'air ukrainienne."
-        },
-        {
-         "etiquette": "Kyiv",
-         "texte": "Une voiture piégée a tué quatre personnes vendredi midi au centre de Kyiv. Selon une source policière anonyme, le général de brigade Serhii Sirchenko figure parmi les morts, ce que les autorités n'ont pas confirmé officiellement. Le SBU parle d'un attentat terroriste lié à la Russie, et Zelensky affirme que le suspect a fui vers la Pologne, puis par le Bélarus."
-        },
-        {
-         "etiquette": "Golfe et Yémen",
-         "texte": "La coalition menée par l'Arabie saoudite dit avoir intercepté deux missiles balistiques houthis tirés vers Riyad. Au Yémen, les forces gouvernementales disent avoir repoussé plusieurs assauts houthis contre la ville assiégée de Taïz. Les Gardiens de la révolution iraniens affirment que deux pétroliers « voyous » ont explosé dans le détroit d'Ormuz, une version qu'aucune autre source ne confirme pour l'instant."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Des attaques israéliennes ont tué au moins neuf Palestiniens à Gaza et un jeune homme de 22 ans près de Ramallah, en Cisjordanie, vendredi, au premier jour du gouvernement de Gadi Eisenkot, selon Al Jazeera. La Knesset lui avait accordé sa confiance la veille, par 58 voix contre 50."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent (trêve)",
-         "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
-        },
-        {
-         "nom": "Al Jazeera (trêve)",
-         "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-        },
-        {
-         "nom": "Kyiv Independent (prisonniers)",
-         "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
-        },
-        {
-         "nom": "Kyiv Independent (bilan)",
-         "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
-        },
-        {
-         "nom": "Kyiv Independent (Kyiv)",
-         "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
-        },
-        {
-         "nom": "Al Jazeera (Golfe, en direct)",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
-        }
-       ]
-      },
-      {
-       "titre": "Explosion meurtrière dans une usine d'explosifs près de Belgrade",
-       "paras": [
-        "Une forte explosion, suivie d'une série de détonations, a frappé vers 3 h 30, heure locale, l'usine de défense Prva Iskra à Baric, au sud de Belgrade, en Serbie. L'entreprise d'État fabrique des explosifs et des employés travaillaient sur le quart de nuit.",
-        "Le ministère serbe de la Santé, cité par la BBC, parle d'au moins 700 blessés et de plusieurs morts. Des maisons ont été endommagées et les autorités demandent aux résidents de ne pas boire l'eau du réseau. La cause reste inconnue, et ce bilan provisoire vient d'une seule source lue ce matin."
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Le pétrole chute d'environ 6 % et entraîne la Bourse de Toronto",
-       "paras": [
-        "Le baril de WTI a reculé d'environ 6 % vendredi, autour de 77 $ US, selon Trading Economics. Le vote de la Chambre des représentants contre la guerre en Iran et l'arrivée au pouvoir de Gadi Eisenkot en Israël ont réduit les craintes de perturbations de l'offre.",
-        "L'indice S&P/TSX a perdu environ 0,4 %, à 34 712 points, tiré vers le bas par l'énergie. Canadian Natural et Suncor ont glissé de plus de 5 %, alors que l'or a gagné plus de 1 %. Mark Carney a déclaré que les négociations commerciales avec les États-Unis n'ont pas avancé depuis sa dernière rencontre avec Donald Trump."
-       ],
-       "sources": [
-        {
-         "nom": "Trading Economics (TSX)",
-         "url": "https://tradingeconomics.com/canada/stock-market"
-        },
-        {
-         "nom": "Trading Economics (pétrole)",
-         "url": "https://tradingeconomics.com/commodity/crude-oil"
-        }
-       ]
-      },
-      {
-       "titre": "Stellantis garde son usine de Brampton",
-       "paras": [
-        "Stellantis renonce à vendre son usine d'assemblage de Brampton, en Ontario, à l'entreprise de défense Roshel. En vertu d'une entente-cadre de trois ans, le constructeur pourra recevoir jusqu'à 159 M$ par année en fonds publics, dont les deux tiers d'Ottawa, pour convertir le site en parc industriel.",
-        "D'ici le 1er juillet 2027, Stellantis doit s'engager à créer 350 emplois à temps plein liés à l'automobile d'ici la fin de 2029. L'usine est à l'arrêt depuis environ trois ans et quelque 2200 travailleurs ont été mis à pied. Roshel se dit déçue."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306603/stellantis-usine-brampton-roshel"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Le projet de loi sur les trois semaines de vacances est déposé",
-       "paras": [
-        "Le ministre du Travail, Mathieu Lebrun, a déposé vendredi le projet de loi 5. Les salariés comptant un an de service continu chez le même employeur auraient droit à trois semaines de vacances, dont deux consécutives, et l'indemnité passerait de 4 % à 6 % du salaire brut. La mesure entrerait en vigueur le 31 décembre 2027 et toucherait environ 275 000 travailleurs, selon le premier ministre.",
-        "Québec solidaire votera pour, et le Parti libéral appuie le principe tout en demandant des consultations. Éric Duhaime s'inquiète des coûts pour les PME. Selon un sondage de la FCEI, 74 % des dirigeants de PME s'y opposent. Le ministre Stéphane Paquet exclut toute mesure d'atténuation propre à ce projet et renvoie à une baisse prévue du taux d'impôt des entreprises de 11,5 % à 9,5 %."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306829/depot-projet-loi-trois-semaines-vacances"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/politique/article/trois-semaines-de-vacances-duhaime-exprime-sa-reticence/"
-        }
-       ]
-      },
-      {
-       "titre": "Québec suspend le nouveau Code du bâtiment",
-       "paras": [
-        "Le ministre Mathieu Lebrun suspend pour une durée indéterminée l'entrée en vigueur du nouveau Code du bâtiment, prévue à l'automne 2027. Il dit vouloir corriger des « aberrations », dont l'obligation imposée à Granby d'installer des gicleurs au-dessus de sa piscine intérieure.",
-        "L'APCHQ et la Corporation des entrepreneurs généraux du Québec saluent la décision. L'Association de la construction du Québec estimait que le code aurait fait grimper les coûts de 7 % à 18 % dans le secteur institutionnel, commercial et industriel. L'Office des personnes handicapées s'inquiète des effets sur l'accessibilité."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306783/report-nouveau-code-batiment-quebec"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Un fromage québécois vendu chez Costco rappelé pour la listériose",
-       "paras": [
-        "Le Fromage au Village, de Lorrainville au Témiscamingue, rappelle son fromage à l'ail noir de 500 g en raison d'une possible contamination à la Listeria. Les dates « meilleur avant » touchées vont du 25 mai au 12 juillet 2027.",
-        "Costco offre un remboursement complet aux clients qui rapportent le produit en magasin. L'Agence canadienne d'inspection des aliments a élargi l'avis à d'autres fromages de la marque vendus au Québec et en Ontario, et ne signale aucune maladie liée à ces produits."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/un-fromage-quebecois-vise-par-un-rappel-costco-propose-a-ses-clients-un-remboursement-integral-pour-ces-produits/"
-        }
-       ]
-      },
-      {
-       "titre": "La croix du mont Royal s'illumine de nouveau",
-       "paras": [
-        "Éteinte depuis l'été pour une restauration majeure, la croix du mont Royal est de nouveau éclairée depuis vendredi soir, près d'un an plus tôt que prévu, grâce à un automne clément. Le nouvel éclairage DEL rappelle celui d'origine, en 1924.",
-        "Les travaux reprendront en 2027 pour terminer l'éclairage du bas de la croix et repeindre la structure. Le projet coûte environ 3,8 M$, dont 1,1 M$ de Québec, et doit se terminer à l'automne 2027."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/regions/grand-montreal/article/les-lumieres-de-la-croix-du-mont-royal-sont-de-retour/"
-        }
-       ]
-      },
-      {
-       "titre": "Le tramway de Québec traversera le parc Jean-Paul-L'Allier",
-       "paras": [
-        "CDPQ Infra a dévoilé jeudi un nouveau tracé du tramway dans Saint-Roch, qui passera en diagonale dans le parc Jean-Paul-L'Allier, où une station sera aménagée. La Ville et CDPQ Infra disent que le projet respecte l'enveloppe de 7,6 G$, et le budget final est attendu en juillet 2027.",
-        "Des commerçants du secteur s'attendent à plus d'achalandage, alors que des résidents regrettent la perte d'un parc fréquenté par les familles."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/transport/article/nouveau-trace-du-tramway-de-quebec-des-reactions-mitigees-dans-saint-roch/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Meta lance Edits Plus, un forfait payant pour son appli de montage",
-       "paras": [
-        "Meta ajoute à Edits un forfait Edits Plus à 4,99 $ US par mois, avec 200 Go de stockage infonuagique et des limites plus élevées pour les fonctions d'IA, comme les transitions automatiques, la restylisation vidéo et l'assistant Edits, qui s'appuie sur les statistiques Instagram pour suggérer des idées de contenu.",
-        "La version gratuite, Edits Cloud, offre 10 Go de stockage. La synchronisation fonctionne sur iOS et Android, et Meta prépare l'accès sur ordinateur. L'article ne précise pas les pays où le forfait est offert."
-       ],
-       "sources": [
-        {
-         "nom": "TechCrunch",
-         "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube teste le montage par conversation avec l'IA, au Canada aussi",
-       "paras": [
-        "Dans l'appli YouTube Create, des créateurs peuvent demander en anglais à une IA d'organiser leurs plans, d'ajouter un titre ou de choisir une musique. L'outil s'appelle Edit Assist pour les vidéos ordinaires et « Help me edit » pour les Shorts, et il travaille seulement avec les images déjà tournées.",
-        "On peut passer en tout temps à l'éditeur classique pour ajuster la ligne de temps. Le test vise un groupe restreint de créateurs dans 14 pays, dont le Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
-        }
-       ]
-      },
-      {
-       "titre": "Instagram explique ses algorithmes dans un balado",
-       "paras": [
-        "Instagram lance en Australie ReelTalk, un balado vidéo animé par Jimmy Rees sur ce qui façonne les recommandations. Meta y rappelle que le fil, les stories, Explorer et les Reels fonctionnent chacun avec leur propre classement.",
-        "Les signaux cités sont ce qu'une personne regarde, aime, enregistre ou partage, en plus de ses réactions directes. Meta mentionne aussi les outils Your Algorithm, Pas intéressé et la réinitialisation des recommandations, sans préciser où ils sont offerts."
-       ],
-       "sources": [
-        {
-         "nom": "Meta",
-         "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
-        },
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/one-year-into-australias-under-16-ban-instagram-starts-an-algorithm-podcast/"
         }
        ]
       }
