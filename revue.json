@@ -1,6 +1,190 @@
 {
  "editions": [
   {
+   "id": "2026-12-20",
+   "jour": "Dimanche 20 décembre 2026",
+   "court": "Dim. 20 déc.",
+   "heure": "4 h 17",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le Boxing Day pourra commencer dès 6 h",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Narcity Québec a publié samedi que les commerces pourront ouvrir de 6 h à 21 h le 26 décembre, au lieu de 13 h, grâce à un projet pilote sur les heures d'ouverture. L'article est le seul trouvé sur le sujet ce matin, et aucune donnée de vues ou de partages n'est rapportée."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Chaque commerce choisit son horaire du 26 décembre : la SAQ reste à 13 h, Best Buy ouvre à 9 h. Un propriétaire qui ouvre plus tôt gagne à l'annoncer clairement et à mettre à jour ses heures spéciales sur sa fiche Google, pour que les clients qui cherchent « ouvert maintenant » le trouvent."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb explique la nouvelle plage de 6 h à 21 h et montre où ajouter des heures spéciales dans la fiche Google."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Cette année, ton commerce a le droit d'ouvrir à 6 h le 26 décembre, et tes clients vont le chercher sur Google."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : une seule source, un sujet qui fait peu jaser pour l'instant, et le conseil (mettre ses heures à jour) se trouve en deux secondes."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/heures-ouverture-boxing-day-prolongees-quebec-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Les attaques russes ont fait 8 morts et au moins 42 blessés, dont quatre enfants, entre le 18 et le 19 décembre, selon les autorités régionales citées par le Kyiv Independent. La région de Donetsk compte à elle seule 4 morts et 15 blessés. Dans la nuit du 19 décembre, la Russie a lancé 3 missiles balistiques et 155 drones d'attaque, dont 126 ont été abattus, selon l'armée de l'air ukrainienne."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les Gardiens de la révolution affirment que deux autres pétroliers ont explosé samedi après avoir heurté des mines, au nord de l'île omanaise d'Umm al-Ghanam et à l'est d'Ormuz. Ils disent surveiller de près les transferts de pétrole d'un navire à l'autre, une pratique qu'ils jugent non autorisée. Ces affirmations n'ont pas été vérifiées de façon indépendante, et Washington en a déjà contesté plusieurs. Le trafic vérifié par l'agence maritime britannique UKMTO reste environ 80 % sous le niveau d'avant-guerre."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Une frappe aérienne israélienne a tué une mère et sa fille adolescente samedi avant l'aube dans le camp de Maghazi, au centre de la bande de Gaza, selon Al Jazeera. L'âge de la fille varie selon les sources, 14 ou 15 ans. Israël continue ses frappes malgré le cessez-le-feu négocié par les États-Unis, en accusant le Hamas de se réarmer."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Les ventes au détail reculent de 1 % en octobre",
+       "paras": [
+        "Les ventes au détail au Canada ont baissé de 1,0 % en octobre, selon les données de Statistique Canada publiées vendredi et analysées par Desjardins. Le recul atteint 1,3 % en volume, puisque les prix ont augmenté. Les concessionnaires automobiles expliquent une grande partie de la baisse, avec un recul de 2,5 %. Au Québec, les ventes ont reculé de 0,9 %. L'estimation préliminaire de Statistique Canada pointe vers une baisse de 0,2 % en novembre."
+       ],
+       "sources": [
+        {
+         "nom": "Desjardins Études économiques",
+         "url": "https://www.desjardins.com/fr/epargne-placements/etudes-economiques/canada-ventes-detail-18-decembre-2026.html"
+        }
+       ]
+      },
+      {
+       "titre": "Les loyers affichés baissent, les loyers payés montent",
+       "paras": [
+        "Selon de nouvelles données de Statistique Canada pour le troisième trimestre, le loyer demandé pour un deux chambres vacant dans les régions métropolitaines du pays est de 2 130 $ par mois, en baisse de 4,1 % sur un an. Les locataires déjà en place paient en moyenne 1 710 $, une hausse de 5,6 %. L'écart s'explique par les baux signés à différentes époques et par la hausse de l'offre de logements neufs. L'article ne donne aucun chiffre propre à Montréal ou au Québec."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/economie/article/si-les-loyers-des-logements-vacants-sont-en-baisse-pourquoi-les-locataires-paient-ils-davantage/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Le Nordik Spa Village retire ses massothérapeutes masculins",
+       "paras": [
+        "Le Nordik Spa Village de Chelsea, en Outaouais, a cessé de faire appel à des massothérapeutes masculins, une mesure de précaution temporaire selon l'entreprise. La décision survient dans le contexte d'un recours collectif autorisé par un juge en octobre, qui vise au moins 36 massothérapeutes pour des agressions sexuelles alléguées entre 2007 et 2026. Selon des documents publics, 143 personnes se sont jointes au recours. Le spa a aussi ajouté des agents de sécurité et un formulaire de consentement."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/recours-collectif-le-nordik-spa-village-suspend-les-services-offerts-par-ses-massotherapeutes-masculins/"
+        }
+       ]
+      },
+      {
+       "titre": "Des municipalités contestent les factures du CN pour les passages à niveau",
+       "paras": [
+        "Des municipalités, dont Portneuf et Sainte-Thècle, dénoncent une entente qui les oblige à payer la moitié des coûts d'entretien et de réfection des passages à niveau du Canadien National sur leur territoire. Sainte-Thècle a reçu une facture de 33 000 $, ramenée à environ 8 200 $ après une subvention fédérale. Le ministre des Affaires municipales, Nicolas Girard, déplore le manque de prévisibilité du CN et dit avoir entrepris des démarches. Le CN répond que la plupart des passages ont été aménagés à la demande des municipalités."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Les magasins pourront ouvrir à 6 h le lendemain de Noël",
+       "paras": [
+        "Comme le 26 décembre tombe un samedi, la loi aurait limité le magasinage à quatre heures, de 13 h à 17 h. Le ministère de l'Économie a confirmé dans un avis du 14 décembre que les commerces qui le veulent pourront ouvrir de 6 h à 21 h, en vertu d'un projet pilote en vigueur depuis le printemps. Le choix revient à chaque commerce : Best Buy ouvrira à 9 h, la SAQ à 13 h. Des conditions particulières s'appliquent aux épiceries et aux pharmacies."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/heures-ouverture-boxing-day-prolongees-quebec-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "LinkedIn retire les courriels de l'exportation des relations",
+       "paras": [
+        "À partir d'aujourd'hui, le 20 décembre, le fichier d'exportation des relations LinkedIn ne contient plus l'adresse courriel, l'entreprise actuelle ni le titre des personnes. Le fichier garde le nom, l'URL du profil et la date de connexion. LinkedIn présente le changement comme une meilleure protection de la vie privée. L'article ne précise pas les régions touchées."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/"
+        }
+       ]
+      },
+      {
+       "titre": "Meta dit que les achats ont coûté 13 % de moins pendant le Cyber 5",
+       "paras": [
+        "Selon des données internes publiées par Meta le 16 décembre, le coût médian par achat de ses publicités optimisées pour les achats a été 13 % plus bas du 26 au 30 novembre qu'en octobre, et 19 % plus bas le Cyber Monday. Le CPM médian a pourtant grimpé de 36 %, mais le taux de conversion médian a monté de 49 %. Les chiffres sont mondiaux et ne mentionnent pas le Canada. PPC Land note que Meta avait changé le 12 novembre la façon dont le pixel compte les achats, ce que la publication de Meta n'aborde pas."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-19",
    "jour": "Samedi 19 décembre 2026",
    "court": "Sam. 19 déc.",
@@ -1420,266 +1604,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-13",
-   "jour": "Dimanche 13 décembre 2026",
-   "court": "Dim. 13 déc.",
-   "heure": "6 h 10",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "L'achat local pendant les Fêtes",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Samedi, l'initiative « Le 12 du 12, j'achète une 12 », née en Estrie, soulignait ses 10 ans en invitant les gens à acheter une caisse de bière d'une microbrasserie locale, et Radio-Canada en a fait un reportage. Le même jour, Noovo Info publiait un sondage Léger pour TD où 51 % des Canadiens disent accorder plus d'importance cette année aux aliments et boissons d'ici."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Selon ce sondage, près de la moitié des gens vérifient toujours ou souvent la provenance de ce qu'ils achètent pour les Fêtes, et 28 % sont prêts à payer plus cher pour un produit local. Un commerce d'ici gagne donc à montrer clairement ce qui est fait ou fourni au Québec, dans ses publications comme en magasin. Le même sondage indique que les publications des Fêtes vues en ligne poussent 52 % des Canadiens à en faire plus, et 69 % chez la génération Z."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, présente les deux chiffres du sondage et montre un exemple de publication qui met la provenance en évidence."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "La moitié de tes clients vérifient d'où vient ce qu'ils achètent pour les Fêtes cette année, selon un sondage Léger pour TD."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : le 12 du 12 est déjà passé, aucune source lue ne montre que le sujet fait de grosses vagues sur les réseaux, et le conseil de mettre le local de l'avant reste connu de la plupart des commerçants."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306999/microbrasserie-marche-noel"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/economie/article/un-sondage-td-met-en-lumiere-levolution-des-habitudes-de-depenses-pendant-le-temps-des-fetes/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine, diplomatie",
-         "texte": "À Miami samedi, Donald Trump a affirmé que Vladimir Poutine veut un accord de paix plus que Volodymyr Zelensky. Selon le Kyiv Independent, Moscou rejette toujours le cessez-le-feu immédiat appuyé par Kyiv et exige des parties des régions de Donetsk et de Louhansk que ses troupes n'ont pas conquises. Invité par Zelensky à visiter l'Ukraine, Trump a répondu qu'il irait une fois la paix conclue."
-        },
-        {
-         "etiquette": "G20 à Miami",
-         "texte": "Le sommet du G20 se tient lundi et mardi au Trump National Doral, près de Miami. Selon Trump, Poutine y participera par vidéo et Sergueï Lavrov sera sur place, ce que Moscou n'avait pas confirmé dans l'immédiat. L'Ukraine n'est pas invitée, et Zelensky a déploré cette exclusion en entrevue à Sky News. Mark Carney compte demander une rencontre bilatérale avec Trump, mais Marco Rubio ne s'attend pas à un accord commercial final dans les prochains jours, selon Radio-Canada."
-        },
-        {
-         "etiquette": "Ukraine, frappes",
-         "texte": "Les attaques russes ont tué 2 personnes et en ont blessé 23 en 24 heures, surtout dans les régions de Kherson, de Dnipropetrovsk et de Soumy. Dans la nuit, la Russie a lancé 105 drones, dont 80 ont été interceptés, selon l'armée de l'air ukrainienne."
-        },
-        {
-         "etiquette": "Golfe et Yémen",
-         "texte": "Les Gardiens de la révolution iraniens affirment que trois pétroliers ont heurté des mines dans le détroit d'Ormuz depuis samedi soir, une version qu'aucune source indépendante ne confirme pour l'instant. La coalition menée par l'Arabie saoudite dit avoir abattu un drone houthi qui visait Riyad. Au Yémen, des combats ont fait quatre morts à Aden et deux à Hodeïda, selon Al Jazeera."
-        },
-        {
-         "etiquette": "Gaza et Israël",
-         "texte": "Des attaques israéliennes ont tué au moins neuf Palestiniens à Gaza samedi, dont une femme enceinte et son mari à Al-Mawasi, selon des sources médicales citées par Al Jazeera. Le ministère de la Santé de Gaza compte 1763 morts depuis le cessez-le-feu d'octobre 2025. À Tel-Aviv, des rassemblements rivaux ont eu lieu pour et contre le nouveau gouvernement de Gadi Eisenkot, et la police a arrêté 30 personnes, selon le Times of Israel."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent (Trump)",
-         "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/"
-        },
-        {
-         "nom": "Al Jazeera (G20)",
-         "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
-        },
-        {
-         "nom": "Radio-Canada (Carney au G20)",
-         "url": "https://ici.radio-canada.ca/article/info/2306817/trump-g20-carney-sommet-miami"
-        },
-        {
-         "nom": "Kyiv Independent (bilan)",
-         "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
-        },
-        {
-         "nom": "Al Jazeera (Golfe, en direct)",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
-        },
-        {
-         "nom": "Al Jazeera (Israël)",
-         "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
-        }
-       ]
-      },
-      {
-       "titre": "Le premier ministre belge démissionne",
-       "paras": [
-        "Bart De Wever a remis samedi la démission de son gouvernement, faute d'appui de ses quatre partenaires de coalition pour ses propositions budgétaires. Le désaccord porte sur la façon de réduire le déficit de 10 milliards d'euros d'ici 2029. Le roi Philippe a accepté la démission et demandé au gouvernement de rester en poste par intérim. On ignore si des élections seront nécessaires; le Kyiv Independent les juge possibles dès février 2027 et note que la crise ajoute au risque de retard du budget européen et du soutien à l'Ukraine."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/international/article/impasse-budgetaire-le-premier-ministre-belge-remet-sa-demission/"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Le Canada et l'Inde concluent leur accord de libre-échange",
-       "paras": [
-        "Mark Carney et Narendra Modi ont annoncé samedi à Ottawa la conclusion d'un accord de partenariat économique global, après des négociations intermittentes amorcées en 2010. L'entente réduit ou élimine les droits de douane sur plus de 95 % des échanges, et le secteur laitier fait partie des secteurs où les deux pays gardent des limites. Le ministre Maninder Sidhu cite entre autres le sirop d'érable du Québec, les bleuets de la Colombie-Britannique et les fruits de mer de l'Atlantique. Selon Radio-Canada, les échanges devraient doubler pour atteindre 70 milliards de dollars d'ici 2030, et l'accord entrerait en vigueur dans un an."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307007/inde-canada-accord-libre-echange"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/politique/article/mark-carney-accueillera-son-homologue-de-linde-a-ottawa/"
-        }
-       ]
-      },
-      {
-       "titre": "Plus d'un Canadien sur deux dépense trop pendant les Fêtes",
-       "paras": [
-        "Selon un sondage Léger mené pour TD du 18 au 25 novembre auprès de 1537 adultes, 55 % des Canadiens disent dépenser au-delà de leurs moyens pendant les Fêtes. Parmi eux, 22 % réduisent leur épargne et 18 % leurs remboursements de dettes. Cette année, 36 % prévoient dépenser moins qu'en 2025, surtout en cadeaux. Aussi, 51 % accordent plus d'importance qu'avant aux aliments et boissons d'ici, et 28 % se disent prêts à les payer plus cher."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/economie/article/un-sondage-td-met-en-lumiere-levolution-des-habitudes-de-depenses-pendant-le-temps-des-fetes/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Des centaines de personnes rendent hommage à Jacky Liang à Montréal",
-       "paras": [
-        "Des centaines de personnes se sont rassemblées samedi au centre-ville de Montréal, près de l'Université Concordia, en mémoire de Jacky Liang, un chef cuisinier de 42 ans battu à mort dans le métro de New York le 25 novembre. Trois adolescents de 13, 15 et 17 ans sont accusés. Le Conseil national des Canadiens asiatiques réclame une présence policière visible dans le métro et le quartier chinois, et d'autres intervenants insistent sur la prévention auprès des jeunes. Des marches semblables ont eu lieu le même jour à New York, Los Angeles et Toronto."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306938/meurtre-liang-jie-cai-manifestation-montreal"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/la-communaute-asiatique-de-montreal-se-joint-a-la-journee-mondiale-de-commemoration-pour-jacky-liant/"
-        }
-       ]
-      },
-      {
-       "titre": "Incendie mortel à Rivière-du-Loup, la SQ enquête",
-       "paras": [
-        "Un locataire est mort dans l'incendie d'un immeuble de huit logements de la rue Fraserville, à Rivière-du-Loup, samedi vers 5 h 15. Tous les occupants ont été évacués et la Croix-Rouge aide les sinistrés. Selon la Sûreté du Québec, les premières analyses laissent croire à un acte criminel, ce qui reste à confirmer. Le dossier a été confié aux enquêteurs des crimes contre la personne."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/patrouille/article/une-personne-perd-la-vie-dans-un-incendie-majeur-a-riviere-du-loup/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Caufield met fin à sa disette et le Canadien bat Columbus",
-       "paras": [
-        "Le Canadien a battu les Blue Jackets 5 à 2 samedi à Columbus. Cole Caufield a marqué son premier but en 15 matchs, et Juraj Slafkovsky, Zachary Bolduc, Dylan Larkin et Phillip Danault ont aussi touché la cible. Lane Hutson a récolté trois aides et Jakub Dobes a repoussé 24 tirs. Le Canadien, qui n'avait gagné que deux de ses 11 derniers matchs, reçoit les Oilers lundi au Centre Bell."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/sport/canadiens/article/caufield-trouve-le-fond-du-filet-et-le-canadien-defait-les-blue-jackets-5-2/"
-        }
-       ]
-      },
-      {
-       "titre": "Le 12 du 12, on achète une 12 de microbrasserie",
-       "paras": [
-        "Pour ses 10 ans, l'initiative « Le 12 du 12, j'achète une 12 », née en Estrie, invitait samedi les gens à acheter une caisse de 12 bières d'une microbrasserie locale. La Confrérie Artisans Brasseurs, de Windsor, y participe. Les brasseurs rappellent qu'aux marchés de Noël, la réglementation leur permet de faire goûter leurs produits, sans vendre de bouteilles à emporter, et souhaitent un cadre plus souple."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306999/microbrasserie-marche-noel"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Quatre sites créés par IA sur cinq échouent aux tests de vitesse de Google",
-       "paras": [
-        "Annie Sullivan, ingénieure chez Google, a analysé 91 796 sites bâtis avec des outils d'IA comme Lovable, Base44, Bolt, Replit et v0. Seulement 18,8 % passent les trois critères Core Web Vitals, contre 52,1 % pour des sites comparables du Web. Le contenu principal y apparaît en 3,7 secondes en moyenne, contre 2,4 secondes ailleurs. Plus de la moitié de ces sites sont des vitrines ou des pages de produit, et 52,3 % utilisent un rendu côté client, une architecture plus lourde. La présentation, donnée en novembre à Amsterdam, a été mise en ligne le 11 décembre."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/fast-to-build-slow-to-load-81-of-ai-built-sites-fail-googles-speed-test/"
-        }
-       ]
-      },
-      {
-       "titre": "Google teste des annonces Search pour les recherches exploratoires",
-       "paras": [
-        "Google mène un projet pilote d'annonces destinées aux gens qui explorent un sujet, sans intention d'achat immédiate. Nick Fox, vice-président principal chez Google, l'a annoncé le 7 décembre au Fortune Brainstorm AI, à San Francisco. Il présente ce test comme la suite des AI Overviews et du mode IA. Aucun format, tarif ni pays n'a été précisé, donc rien n'indique pour l'instant que le Canada est visé."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/tf1-bids-eur1-9bn-for-m6-as-google-tests-search-ads-for-people-just-browsing/"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube teste des niveaux de cinq minutes dans les directs",
-       "paras": [
-        "Depuis le 11 décembre, YouTube teste des « niveaux » pendant les diffusions en direct. Pendant cinq minutes, le clavardage remplit une barre de progression grâce aux messages, au temps de visionnage, aux Super Chats et aux abonnements offerts, et certains paliers débloquent des émojis permanents pour la chaîne. Le test vise un petit groupe de créateurs du Programme Partenaire YouTube avant une extension aux chaînes admissibles dans les prochaines semaines. Les pays visés ne sont pas précisés."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/youtube-tests-5-minute-live-stream-levels-that-unlock-permanent-emojis/"
         }
        ]
       }
