@@ -1,6 +1,226 @@
 {
  "editions": [
   {
+   "id": "2026-12-21",
+   "jour": "Lundi 21 décembre 2026",
+   "court": "Lun. 21 déc.",
+   "heure": "4 h 17",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le « lien en bio » ne nuit pas à la portée sur Instagram",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Adam Mosseri, le patron d'Instagram, a publié une nouvelle explication sur Threads à la fin de la semaine dernière pour nier encore une fois que l'expression « lien en bio » réduise la portée d'une publication. Social Media Today en a fait un article le 20 décembre; le sujet circule chez les créateurs, sans faire les manchettes au Québec."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Bien des propriétaires de PME évitent d'écrire « lien en bio » ou « solde » par peur d'être pénalisés. Selon Mosseri, ces mots ne changent rien; c'est un contenu trop promotionnel qui fait baisser l'engagement, et les partages pèsent lourd pour rejoindre de nouvelles personnes. Le message utile pour un commerçant est donc d'inviter clairement à cliquer, dans une publication que les gens ont envie d'envoyer à quelqu'un."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, montre la capture de la déclaration de Mosseri et explique ce qui compte vraiment pour la portée."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Tu peux écrire « lien en bio » dans tes publications Instagram, le patron d'Instagram vient de le confirmer encore une fois."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le sujet reste technique et ne fait pas jaser au Québec en ce moment, il fera une meilleure publication de conseil un jour plus tranquille."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "L'Ukraine a de nouveau attaqué le pont de Crimée avec des drones et des missiles, et la circulation ferroviaire y reste suspendue jusqu'à une inspection complète; Kiev dit avoir frappé l'arche et les voies, ce que l'AFP n'a pas pu vérifier. Les attaques russes ont fait 6 morts et 26 blessés au pays en une journée, surtout dans la région de Zaporijjia. Russes et Ukrainiens ont convenu de trois courtes trêves, du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier. Selon Volodymyr Zelensky, le Canada fournira 2,95 milliards d'euros pour soutenir le budget ukrainien de 2027; l'article ne précise pas s'il s'agit d'un prêt ou d'une subvention."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Un pétrolier et un vraquier ont été touchés par des projectiles dimanche dans le détroit d'Ormuz et ont pris feu, sans faire de blessés, selon l'agence britannique UKMTO. L'attaque n'a pas été revendiquée, mais l'Iran multiplie les frappes contre les navires qui n'empruntent pas ses routes autorisées. Le commandement américain dit avoir redirigé 174 navires commerciaux depuis le début de son blocus des ports iraniens."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Au moins quatre Palestiniens ont été tués dimanche, après une avancée de chars israéliens dans le sud-est de Deir el-Balah, où vivent de nombreux déplacés; samedi, au moins 11 personnes avaient été tuées. Selon Al Jazeera, une cinquantaine de personnes sont mortes en 10 jours, malgré le cessez-le-feu conclu en octobre 2025."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada (AFP)",
+         "url": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/"
+        },
+        {
+         "nom": "Kyiv Independent (aide canadienne)",
+         "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/"
+        },
+        {
+         "nom": "Al Jazeera (Golfe)",
+         "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La taxe sur l'essence baisse de 7 cents le litre au Québec",
+       "paras": [
+        "La réduction de 7 cents le litre de la taxe québécoise sur l'essence entre en vigueur ce lundi, pour un an. Annoncée dans la mise à jour économique du gouvernement St-Pierre Plamondon, la mesure coûtera 950 millions $ à l'État; Québec estime l'économie à 120 $ par année pour une berline et à 195 $ pour une camionnette. Pierre-Olivier Pineau, de HEC Montréal, croit que les détaillants garderont une partie de la baisse, alors qu'Yvan Cliche, du CERIUM, mise sur la concurrence pour qu'elle se rende aux automobilistes. La réduction fédérale de 10 cents de la taxe d'accise s'applique aussi jusqu'à la fin de janvier."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents"
+        },
+        {
+         "nom": "Radio-Canada (vidéo)",
+         "url": "https://ici.radio-canada.ca/videos/1-10840641/reduction-taxe-sur-essence-en-vigueur-a-partir-lundi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Le SPVM teste un drone premier répondant",
+       "paras": [
+        "Le Service de police de la Ville de Montréal mène depuis le 11 décembre un projet-pilote d'un an avec un drone piloté à distance, qui pourra partir d'un poste de police peu après un appel prioritaire. L'appareil transmettra des images en direct aux répartiteurs et aux policiers pour évaluer la situation avant leur arrivée. Le SPVM précise que le drone n'est pas armé, qu'il ne servira ni à la surveillance générale ni à la reconnaissance faciale, et qu'il n'avait pas encore été déployé au moment de l'annonce."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/la-police-de-montreal-veut-utiliser-des-drones-lors-dappels-durgence/"
+        }
+       ]
+      },
+      {
+       "titre": "Victor Bonspille redevient grand chef à Kanesatake",
+       "paras": [
+        "Le camp de Victor Bonspille a remporté samedi l'élection du Conseil mohawk de Kanehsatà:ke, et Victor Bonspille reprend le poste de grand chef. Un peu plus de 200 des quelque 3 300 résidents ont voté, un des plus faibles taux depuis longtemps selon un candidat défait. Les deux principaux adversaires disent qu'ils ne contesteront pas les résultats, que Radio-Canada n'a pas pu vérifier de façon indépendante. Le scrutin survient après une période d'instabilité politique dans la communauté, marquée notamment par l'annulation d'une élection la veille du vote."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308693/kanesatake-bonspille-election-conseil-bande"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Dune 3 de Denis Villeneuve face au record d'Avengers",
+       "paras": [
+        "Le dernier volet de la série de Denis Villeneuve a récolté environ 78 millions $ US en Amérique du Nord lors de son premier week-end, et 103 millions $ US à l'international. Sorti le même jour, Avengers : docteur Doom a signé le meilleur départ de l'histoire avec 365 millions $ US. Dune 3 obtient toutefois de meilleures critiques, avec 77 % sur Rotten Tomatoes contre 40 % pour Avengers, et une note A- chez CinemaScore."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308701/film-dune-3-succes-public-premiere-semaine"
+        }
+       ]
+      },
+      {
+       "titre": "Les stations de ski ouvrent enfin",
+       "paras": [
+        "Après un début d'hiver retardé par des redoux, plus de 30 stations de ski étaient ouvertes au Québec dimanche, selon l'Association des stations de ski du Québec. Le Mont-Sainte-Anne et le Mont Sutton ont accueilli leurs premiers skieurs samedi, et Ski Saint-Bruno signale déjà beaucoup de visiteurs. La période avant les Fêtes représente seulement 5 % de l'achalandage des stations."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/plusieurs-stations-de-ski-sont-enfin-ouvertes-apres-une-arrivee-tardive-du-froid/"
+        }
+       ]
+      },
+      {
+       "titre": "Des paniers de Noël retrouvés dans un conteneur à Shawinigan",
+       "paras": [
+        "Un élève de l'École secondaire Val-Mauricie et sa mère ont découvert cinq boîtes de denrées et des jouets dans un conteneur à déchets à Shawinigan. Les dons venaient d'au moins quatre écoles primaires et d'une paroisse; une partie des aliments était encore bonne jusqu'en 2027. La mère et son fils ont remis une partie de la nourriture à l'organisme Travail de rue à Shawinigan, alors que les demandes de paniers dépassent les denrées disponibles dans la ville."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308578/paniers-noel-poubelle-shawinigan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Instagram répète que « lien en bio » ne réduit pas la portée",
+       "paras": [
+        "Adam Mosseri, patron d'Instagram, a nié de nouveau sur Threads que les expressions « lien en bio », « solde » ou « algorithme » limitent la portée d'une publication. Il a toutefois rappelé qu'un contenu trop promotionnel peut faire baisser l'engagement. Selon lui, les mentions J'aime comptent davantage pour rejoindre les abonnés, et les partages un peu plus pour rejoindre un nouveau public."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
+        }
+       ]
+      },
+      {
+       "titre": "Threads veut donner plus de portée aux publications avec un lien",
+       "paras": [
+        "Threads dit mieux détecter les liens de faible qualité ou frauduleux, ce qui lui permet de donner plus de portée aux publications avec des liens jugés utiles. La probabilité qu'une personne ouvre un lien est maintenant prise en compte plus tôt dans le classement des publications. Les créateurs peuvent aussi lier un balado ou une infolettre Substack directement à leur profil. L'article ne précise pas de date de déploiement ni les pays visés, et rappelle que plusieurs pages Facebook sont limitées à deux publications avec lien par mois sans abonnement Meta One."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/"
+        }
+       ]
+      },
+      {
+       "titre": "YouTube permet de créer des effets pour les Shorts avec l'IA",
+       "paras": [
+        "Dans son application Effect Maker (effects.youtube.com), YouTube ajoute une option pour bâtir un effet visuel de Shorts en le décrivant à une IA conversationnelle, à partir de modèles de base. L'outil repose sur le modèle Nano Banana 2 de Google, et les effets créés peuvent servir au créateur comme aux autres utilisateurs de Shorts. Effect Maker est offert dans la plupart des régions, sauf pour ses fonctions d'IA dans l'Union européenne et au Royaume-Uni; l'article ne mentionne pas le Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-20",
    "jour": "Dimanche 20 décembre 2026",
    "court": "Dim. 20 déc.",
@@ -1388,222 +1608,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-14",
-   "jour": "Lundi 14 décembre 2026",
-   "court": "Lun. 14 déc.",
-   "heure": "4 h 17",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Le service client de Booking.com sur la sellette",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Un reportage de La Presse canadienne repris par Radio-Canada samedi rapporte une hausse des plaintes de clients qui disent courir des mois après un remboursement promis par Booking.com. Un groupe Facebook de clients mécontents compte plus de 23 000 membres."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Les clients décrivent surtout des transferts d'un service à l'autre, des réponses vagues et des promesses de remboursement sans suite. Un gîte, un hôtel ou un commerce local qui répond vite, par un vrai humain, et qui rembourse dans les délais se distingue des grandes plateformes. L'article rappelle qu'au Québec, un commerçant doit rembourser dans les 15 jours suivant une annulation."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story de 30 secondes où Seb, face à la caméra, résume le reportage et rappelle la règle des 15 jours, puis invite les commerçants à afficher clairement leur façon de traiter les remboursements."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Au Québec, quand une réservation est annulée, tu as 15 jours pour rembourser ton client."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : le reportage date de samedi, une seule source le rapporte et rien ne montre qu'il fait de grosses vagues au Québec, et le lien vise surtout l'hébergement plutôt que l'ensemble des PME."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada (La Presse canadienne)",
-         "url": "https://ici.radio-canada.ca/article/info/2306972/booking-service-client-remboursement"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine et G20",
-         "texte": "Le sommet du G20 s'ouvre aujourd'hui au complexe Doral de Donald Trump, en Floride. Sergueï Lavrov est arrivé à Miami dimanche soir pour diriger la délégation russe, et Vladimir Poutine doit participer par vidéo. Volodymyr Zelensky a reproché à Trump d'accueillir la Russie alors que l'Ukraine est exclue, et affirme que Moscou a lancé environ 1740 drones, près de 1500 bombes aériennes et plus de 80 missiles en une semaine."
-        },
-        {
-         "etiquette": "Ukraine, électricité",
-         "texte": "Des coupures planifiées touchent la plupart des régions ukrainiennes en continu, selon l'opérateur Ukrenergo, alors que les températures passent sous zéro. Dans la région de Tchernihiv, environ 67 000 abonnés ont perdu le courant après une frappe russe sur une installation électrique, selon le Kyiv Independent."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Les Gardiens de la révolution iraniens disent avoir visé un centre de communications de la base aérienne Ali Al Salem, au Koweït, qui servirait à guider des drones américains. Le Koweït condamne des attaques « répétées et criminelles » et dit que sa défense aérienne a intercepté des drones; aucun dégât ni blessé n'est rapporté. Trump affirme qu'il opposera son veto à toute loi de défense qui limiterait les opérations contre l'Iran, selon Al Jazeera."
-        },
-        {
-         "etiquette": "Gaza et Israël",
-         "texte": "Une fillette palestinienne a été tuée par balle dimanche à l'est de Deir el-Balah, et une frappe sur une tente a tué trois personnes dans le même secteur, selon Al Jazeera. Le bilan depuis le cessez-le-feu d'octobre 2025 atteint 1773 morts, selon les autorités de santé de Gaza. Trump doit recevoir le premier ministre israélien Gadi Eisenkot à Mar-a-Lago la semaine du 20 décembre, pour son premier voyage aux États-Unis à ce titre."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent (Zelensky et G20)",
-         "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
-        },
-        {
-         "nom": "Kyiv Independent (électricité)",
-         "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/"
-        },
-        {
-         "nom": "Al Jazeera (Koweït)",
-         "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
-        },
-        {
-         "nom": "Al Jazeera (Golfe, en direct)",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
-        },
-        {
-         "nom": "Al Jazeera (Eisenkot)",
-         "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
-        }
-       ]
-      },
-      {
-       "titre": "Un séisme fait au moins 61 morts dans le nord-ouest de la Chine",
-       "paras": [
-        "Un tremblement de terre de magnitude 5,8 selon le centre chinois des séismes (5,4 selon l'institut géologique américain) a frappé le comté de Huining, dans la province du Gansu, lundi à 5 h 13, heure locale. Les médias d'État font état d'au moins 61 morts, dont 2 dans la région voisine du Ningxia, et de 116 blessés. Plus de 6300 maisons ont été endommagées ou détruites, et des gens restent coincés sous les décombres. La neige et le froid compliquent les secours, selon Al Jazeera, qui s'appuie sur AP et Reuters."
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Pas d'accord commercial en vue avec Washington au G20",
-       "paras": [
-        "Le représentant américain au Commerce, Jamieson Greer, a dit dimanche sur ABC que des questions restent en suspens avec le Canada dans l'automobile, l'acier et l'aluminium, tout en jugant qu'une entente pourrait venir rapidement. Marco Rubio et l'ambassadeur Pete Hoekstra jugent peu probable un accord pendant le sommet. Ottawa réclame la levée complète des droits de 50 % imposés cet été sur environ 5 % des exportations canadiennes, surtout des textiles, dont une partie vient du Québec. Trump menace de porter à 50 % les droits sur les véhicules canadiens en janvier faute d'entente."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse canadienne)",
-         "url": "https://www.noovo.info/nouvelles/economie/guerre-commerciale/article/accord-entre-le-canada-et-les-etats-unis-il-y-a-des-questions-en-suspens-selon-jamieson-greer/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Mort de Paul Martin, ancien premier ministre et député montréalais",
-       "paras": [
-        "Paul Martin est mort à 88 ans, ont annoncé ses trois fils dimanche soir, à la veille du sommet du G20 qu'il avait contribué à fonder en 1999. Élu dans LaSalle-Émard, à Montréal, en 1988, il a été ministre des Finances à partir de 1993, puis premier ministre de 2003 à 2006; son gouvernement a fait adopter la loi sur le mariage entre personnes de même sexe. Depuis Miami, Mark Carney a dit que le Canada a perdu « un grand Canadien ». Jean Chrétien, Stephen Harper, Justin Trudeau et Jean Charest lui ont aussi rendu hommage."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307179/deces-paul-martin-ministre-finance"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
-        }
-       ]
-      },
-      {
-       "titre": "Douze projets informatiques inquiètent Québec",
-       "paras": [
-        "Radio-Canada a obtenu une analyse confidentielle datée d'octobre, préparée par le ministère de la Cybersécurité et du Numérique, qui recense 12 projets informatiques jugés préoccupants. Ensemble, ils valent environ 2 milliards de dollars, mais la facture pourrait atteindre 5 milliards. La moitié relève de Santé Québec, dont le système de finances et d'approvisionnement SIFA, passé d'une estimation de 96 M$ à 329 M$ en juillet. La liste comprend aussi Lexius, à la Justice, et le système de gestion policière de la Sûreté du Québec."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2306702/projets-informatiques-numerique-difficultes-quebec"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Antoine Cyr gagne sa première course de Coupe du monde",
-       "paras": [
-        "Le fondeur gatinois Antoine Cyr, 28 ans, a remporté le 5 km style libre de la Coupe du monde de ski de fond à Davos, en Suisse, devant le Norvégien Andreas Fjorden Ree, à 0,4 seconde. C'est la première victoire d'un Canadien en Coupe du monde depuis Alex Harvey, à Québec, en 2017. Ému, il a dédié sa victoire à son ami d'enfance, l'alpiniste Vincent Landry, mort dans une avalanche en Alberta une semaine plus tôt."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/sports/2307033/antoine-cyr-premiere-victoire-davos"
-        }
-       ]
-      },
-      {
-       "titre": "Des clients de Booking.com disent courir après leurs remboursements",
-       "paras": [
-        "Des clients rapportent des vols et des hébergements annulés sans remboursement, des transferts répétés d'un service à l'autre et des réponses vagues du service client de Booking.com. L'un d'eux réclamait 1333 $ depuis neuf mois; il en avait reçu 452 $ au 11 décembre, après les questions des journalistes. Booking.com n'a pas de permis de l'Office de la protection du consommateur, donc ses clients n'ont pas accès au fonds d'indemnisation des agences de voyages. Desjardins observe une hausse des demandes de rétrofacturation liées aux plateformes de voyage."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada (La Presse canadienne)",
-         "url": "https://ici.radio-canada.ca/article/info/2306972/booking-service-client-remboursement"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "TikTok publie ses prévisions de tendances pour 2027",
-       "paras": [
-        "TikTok a publié son rapport annuel de tendances destiné aux annonceurs, un document de 23 pages qui décrit neuf changements de comportement observés en 2026. Le rapport porte surtout sur la façon dont les sujets sont racontés, avec une étude de cas et des pistes pour les marques pour chaque tendance. TikTok estime que 54 millions de personnes ont acheté un produit en 2026 après avoir vu une vidéo sur l'appli, sans préciser sa méthode, selon Social Media Today."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube ajoute une caméra et un téléprompteur à son appli Create",
-       "paras": [
-        "L'appli de montage YouTube Create intègre maintenant une caméra et un téléprompteur, ce qui permet d'écrire, de filmer et de monter au même endroit, selon le PDG Neal Mohan. Les GIF sont aussi offerts dans les commentaires sur l'appli mobile, et arrivent graduellement sur le web. L'article ne précise pas les pays où ces fonctions sont offertes."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/"
         }
        ]
       }
