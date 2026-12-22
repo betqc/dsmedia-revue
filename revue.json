@@ -1,6 +1,243 @@
 {
  "editions": [
   {
+   "id": "2026-12-22",
+   "jour": "Mardi 22 décembre 2026",
+   "court": "Mar. 22 déc.",
+   "heure": "4 h 18",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le message de la SADC qui a semé la panique",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Une publication de la Société d'assurance-dépôts du Canada sur les réseaux sociaux, qui disait que son assurance ne couvre pas les pertes liées à la fraude ou aux cyberattaques, est devenue virale en pleine inquiétude sur les cyberattaques. Sa présidente s'est excusée pour la confusion, et Radio-Canada comme CTV en ont fait une nouvelle; un analyste cité par CTV parle d'une panique importante."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Une phrase sur ce qui n'est pas couvert, lue toute seule, fait plus de bruit que tout le reste du message. Quand un commerce annonce une politique de remboursement, une fermeture ou un changement de prix, il gagne à mettre d'abord ce que le client garde, puis la limite. Relire sa publication en se demandant comment un client inquiet la lirait en trois secondes règle la plupart des malentendus."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, montre la phrase qui a fait réagir, puis la même idée réécrite dans l'ordre inverse."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Cette semaine, quatre lignes publiées par la SADC ont fait paniquer bien du monde, et la même affaire peut arriver sur la page Facebook de ton commerce."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "Vaut la peine aujourd'hui : l'histoire est encore dans l'actualité ce matin, le lien avec la façon d'écrire une publication est naturel, et la leçon vient d'un cas réel plutôt que d'une recette générale."
+        },
+        "Réponds « go actu » dans ta conversation DS Média et je bâtis la publication."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308721/champagne-tente-rassurer-securite-banques"
+        },
+        {
+         "nom": "CP24 (CTV News)",
+         "url": "https://www.cp24.com/news/money/2026/12/22/what-does-the-canada-deposit-insurance-corporation-actually-cover-heres-what-experts-say/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Selon Volodymyr Zelensky, l'Ukraine a utilisé pour la première fois au combat son missile balistique FP-7, de fabrication nationale, contre une cible militaire russe. L'Ukraine aurait aussi frappé le pont qui relie la Crimée à la partie occupée de l'oblast de Kherson; la circulation y a été suspendue selon un responsable installé par Moscou, et la Russie annonce un transport des passagers par traversier. Les attaques russes ont fait 7 morts et 71 blessés en une journée, selon le Kyiv Independent."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les Gardiens de la révolution iraniens affirment avoir visé un système antimissile Patriot à la base aérienne d'Ali al-Salem, au Koweït, qui a condamné l'attaque. Une frappe de drone au sud de Bagdad a tué quatre combattants, dont trois Iraniens; son auteur n'est pas identifié. Le chef de la sécurité iranienne, Mohsen Rezaei, promet une vengeance douloureuse."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Au moins sept Palestiniens ont été tués dans la matinée du 21 décembre, selon Al Jazeera, et un quatrième bébé est mort d'hypothermie à Gaza. Selon l'ONU, 290 camions d'aide sont entrés sur les 4 200 attendus dans la semaine terminée le 18 décembre. Le premier ministre israélien Gadi Eisenkot a dit que les troupes resteront à Gaza très longtemps, avec une zone tampon."
+        },
+        {
+         "etiquette": "Liban",
+         "texte": "Des milliers de partisans du Hezbollah ont manifesté à Beyrouth et un manifestant a été tué; le gouvernement a ordonné une enquête. Un juge a aussi lancé des mandats d'arrêt contre un ancien chef de l'armée et un ex-premier ministre dans l'enquête sur l'explosion du port de 2020."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/"
+        },
+        {
+         "nom": "Al Jazeera (Golfe)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+        },
+        {
+         "nom": "Al Jazeera (Gaza)",
+         "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La SADC précise ce que couvre l'assurance-dépôts",
+       "paras": [
+        "Une publication de la Société d'assurance-dépôts du Canada affirmait que son assurance ne couvre pas les pertes dues à la fraude, au vol ou aux cyberattaques, et seulement la faillite d'une institution membre. Sa présidente, Gina Byrne, s'est excusée et a précisé que les dépôts admissibles restent protégés si une institution devient incapable de respecter ses obligations, y compris après une cyberattaque. La protection va jusqu'à 100 000 $ par catégorie assurée; les fonds communs, les actions et les FNB ne sont pas couverts. Le ministre des Finances, François-Philippe Champagne, a assuré sur X que le gouvernement protège les dépôts."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308721/champagne-tente-rassurer-securite-banques"
+        },
+        {
+         "nom": "CP24 (CTV News)",
+         "url": "https://www.cp24.com/news/money/2026/12/22/what-does-the-canada-deposit-insurance-corporation-actually-cover-heres-what-experts-say/"
+        }
+       ]
+      },
+      {
+       "titre": "Manifestations contre la privatisation des aéroports",
+       "paras": [
+        "Des travailleurs et des syndicats, dont Unifor, ont manifesté lundi aux aéroports Montréal-Trudeau, Toronto-Pearson, Calgary et Vancouver. Ils s'opposent au projet du gouvernement Carney de confier l'exploitation de ces aéroports à des investisseurs privés par des baux de 40 à 50 ans, Ottawa gardant les terrains. Les syndicats craignent une hausse du prix des billets et plus de sous-traitance. Ottawa vise 2029."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/des-manifestations-sont-prevues-aujourdhui-dans-les-principaux-aeroports-canadiens/"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308952/manifestations-contre-privatisation-aeroports-canada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Des Airbnb saccagés dans le Vieux-Québec",
+       "paras": [
+        "Un groupe militant qui se nomme Réseau des bandits bienfaiteurs a revendiqué sur les réseaux sociaux une série de gestes contre des logements de type Airbnb dans le Vieux-Québec, dont des graffitis et des téléphones arrachés à l'entrée d'un immeuble résidentiel. Le groupe attribue la difficulté de se loger dans la capitale aux Airbnb. Le Comité des citoyens du Vieux-Québec désapprouve les gestes tout en disant comprendre la colère, et l'Association des résidences de tourisme de Québec les juge inquiétants. Au moment de la publication, la police de Québec n'avait reçu aucune plainte."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/attaques-contre-des-airbnb-un-immeuble-residentiel-de-quebec-vise/"
+        }
+       ]
+      },
+      {
+       "titre": "Une enseignante de Longueuil doit quitter le Québec",
+       "paras": [
+        "Imane Benchouk, enseignante de mathématiques à l'École secondaire Saint-Edmond, et sa famille ont vu leur demande de certificat de sélection du Québec refusée. Son conjoint avait coché par erreur une case dans sa déclaration d'intérêt au Programme de sélection des travailleurs qualifiés, ce qui a classé la famille dans le mauvais volet; le ministère y voit une déclaration fausse ou trompeuse, tout en reconnaissant qu'il aurait été admissible dans un autre volet. La ministre Catherine Gentilcore refuse d'intervenir, et les libéraux et Québec solidaire demandent un réexamen. La famille a accepté une invitation du programme fédéral Entrée express, qui pourrait la mener en Ontario."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308860/imane-famille-enseignante-immigration-quebec"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Le vol Sunwing des influenceurs raconté sur Crave",
+       "paras": [
+        "La minisérie documentaire Le vol des influenceurs, du réalisateur Simon Sachel, revient sur le vol Sunwing vers Tulum de décembre 2021, où des influenceurs avaient fait la fête à bord en pleine pandémie. Justin Trudeau avait alors qualifié les passagers d'« Ostrogoths ». Selon le réalisateur, la plupart ont tiré des leçons de l'affaire. La série est offerte sur Crave."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/art-et-culture/article/le-vol-des-influenceurs-le-scandale-des-ostrogoths-du-vol-sunwing-raconte-dans-un-documentaire/"
+        }
+       ]
+      },
+      {
+       "titre": "Un 24 décembre à 15 °C et sous la pluie",
+       "paras": [
+        "Selon les prévisions d'Environnement Canada et de MétéoMédia reprises par Narcity, un redoux arrive dès le 23 décembre, suivi d'une journée de pluie presque partout au Québec le 24. On attend jusqu'à 15 °C à Montréal et de 40 à 50 mm de pluie à Québec. La neige serait limitée à environ 1 cm le 25, et les prévisions peuvent encore changer."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/meteo-noel-2026-quebec-pluie-douceur-regions"
+        }
+       ]
+      },
+      {
+       "titre": "Un record de 134 millionnaires chez Loto-Québec",
+       "paras": [
+        "Loto-Québec dit avoir fait 134 millionnaires en 2026, un sommet historique, et versé près de 1,6 milliard $ en lots. Le Lotto Max a été remporté cinq fois au Québec, dont un lot de 55 M$ partagé par 49 personnes qui jouaient en groupe en ligne et un lot de 40 M$ gagné par un couple de la Montérégie."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (CTV News)",
+         "url": "https://www.noovo.info/nouvelles/economie/article/un-nombre-record-de-quebecois-sont-devenus-millionnaires-en-2026-selon-loto-quebec/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Sur LinkedIn, l'aperçu de lien réduit la portée",
+       "paras": [
+        "Une étude de Buffer sur 3,1 millions de publications LinkedIn avec lien, comparées à autant de publications sans lien des mêmes comptes, montre que celles avec un aperçu de lien obtiennent 28 % moins d'impressions et un taux d'engagement inférieur de 22 %. Mettre le lien dans le premier commentaire donne les meilleurs résultats, selon Social Media Today, qui ne donne pas de chiffre précis pour cette option. LinkedIn maintient qu'il ne pénalise pas les liens, mais que ces publications génèrent moins d'interactions dans l'application."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
+        }
+       ]
+      },
+      {
+       "titre": "Meta utilisera les conversations avec Muse pour personnaliser Instagram",
+       "paras": [
+        "Meta a annoncé le 18 décembre un connecteur « Interests » qui transmet à Instagram, à Facebook et à ses autres applications un résumé des centres d'intérêt et des préférences d'achat tirés des conversations avec son assistant Muse. Le résumé sert d'abord à personnaliser le contenu, comme les Reels; les publicités personnalisées à partir de ce résumé ne commenceront pas avant le 31 mars 2027. Le réglage est activé par défaut pour les nouveaux utilisateurs de Muse et peut être désactivé. Meta parle de la plupart des régions sans nommer de pays; la disponibilité au Canada n'est pas précisée."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/"
+        }
+       ]
+      },
+      {
+       "titre": "LinkedIn publie des résultats pour ses pubs à la télé connectée",
+       "paras": [
+        "LinkedIn a partagé des données sur ses publicités diffusées sur la télé connectée, destinées aux audiences B2B. Selon une étude Kantar citée par LinkedIn, ces pubs sont deux fois plus efficaces pour la notoriété quand on les combine à d'autres formats LinkedIn. LinkedIn dit avoir étendu ces placements à plus de régions, sans préciser lesquelles; la disponibilité au Canada n'est pas mentionnée."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-21",
    "jour": "Lundi 21 décembre 2026",
    "court": "Lun. 21 déc.",
@@ -1358,256 +1595,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-15",
-   "jour": "Mardi 15 décembre 2026",
-   "court": "Mar. 15 déc.",
-   "heure": "4 h 20",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Dunkin' montre son menu des mois avant d'ouvrir",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Dunkin' a mis en ligne son menu canadien de plus d'une centaine de produits, et Narcity rapporte que chaque nouvelle sur son retour est accueillie avec curiosité et nostalgie. La première succursale au pays doit ouvrir en février ou en mars 2027, en Ontario ou au Québec, et aucune adresse n'est encore confirmée."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "La chaîne fait parler d'elle des mois avant d'ouvrir en montrant d'avance ce qui s'en vient. Un commerce local qui prépare une ouverture, un déménagement ou un nouveau produit peut faire pareil à son échelle, en montrant le menu, les rénos ou les premiers essais quelques semaines avant le jour J."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story ou un Reel de 30 secondes où Seb, face à la caméra, rappelle que Dunkin' dévoile son menu avant d'avoir une adresse, puis invite les commerçants à montrer ce qui s'en vient chez eux avant que ce soit prêt."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Dunkin' ouvre seulement en 2027, et son menu fait déjà jaser au Québec."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : la jasette reste modeste pour un menu sans prix ni adresse, et le conseil de bâtir l'attente avant une ouverture se trouve facilement. Le sujet sera plus chaud le jour où la première succursale québécoise ouvrira."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/dunkin-menu-canada-items"
-        },
-        {
-         "nom": "BNN Bloomberg",
-         "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/dunkin-returns-to-canada-next-year-but-winning-over-customers-may-be-a-tall-order/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Le ministère russe de la Défense a confirmé lundi trois trêves pour les Fêtes, du 23 au 25 décembre, du 30 décembre au 1er janvier et du 5 au 7 janvier, pendant lesquelles il dit suspendre les frappes d'artillerie, de missiles et de drones. Les dates diffèrent de celles évoquées par Donald Trump après son appel avec Vladimir Poutine le 11 décembre. Selon l'état-major ukrainien, la Russie avait violé plus de 10 700 fois sa trêve de Pâques orthodoxe. Neuf personnes, dont un enfant, ont été blessées par des bombes planantes à Zaporijjia, et l'Ukraine dit avoir frappé une usine de drones à Taganrog et une usine chimique dans l'oblast de Voronej."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Les forces armées iraniennes affirment que huit pétroliers ont heurté des mines dans le détroit d'Ormuz en une journée. La Qatar Gas Transport Company dit qu'un de ses navires a été touché par un objet non identifié, sans préciser les dégâts. Le chef de la sécurité iranien, Mohsen Rezaei, menace de frapper tout endroit utilisé par les États-Unis et Israël pour attaquer l'Iran. Un missile houthi a été abattu près de Riyad, selon Al Jazeera, qui ne donne pas de détails."
-        },
-        {
-         "etiquette": "Liban",
-         "texte": "Israël a frappé des installations souterraines du Hezbollah dans la vallée de la Bekaa, dont un site déjà utilisé pour produire des missiles, sans faire de victimes connues pour l'instant. C'est la première frappe au Liban approuvée par le nouveau premier ministre Gadi Eisenkot et son ministre de la Défense, Avigdor Lieberman, selon le quotidien Maariv. Le Hezbollah n'avait pas encore réagi."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
-        }
-       ]
-      },
-      {
-       "titre": "Un G20 divisé autour de Poutine, et Carney prône la discipline budgétaire",
-       "paras": [
-        "Le sommet du G20 s'est ouvert lundi à Doral, près de Miami. Vladimir Poutine y participe par visioconférence, et plusieurs dirigeants ont contesté la décision de Donald Trump de l'inviter. Volodymyr Zelensky n'a pas été invité, et l'Afrique du Sud, membre à part entière, a été exclue.",
-        "Mark Carney a demandé aux grandes économies de réduire leurs dépenses et d'alléger la réglementation, en rappelant que le ratio de la dette mondiale au PIB est presque aussi élevé qu'à la fin de la Seconde Guerre mondiale. Aucun tête-à-tête avec Trump n'était prévu, et les deux pays jugent peu probable l'annonce d'un accord commercial provisoire pendant le sommet."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307415/mark-carney-discipline-budgetaire-g20-miami"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "L'inflation ralentit à 2,4 % au Canada",
-       "paras": [
-        "L'inflation annuelle est passée de 3,1 % en octobre à 2,4 % en novembre, sous les 2,6 % attendus par la plupart des économistes sondés par Reuters. Le prix de l'essence a chuté de 13,6 % en un mois, le recul le plus marqué depuis avril 2020, et l'inflation alimentaire a reculé à 1,5 %.",
-        "Au Québec, l'inflation est descendue de 3,4 % à 2,8 %. Les services cellulaires ont baissé de 4,3 % sur un an, alors que le transport aérien a bondi de 26 %. La Banque du Canada avait haussé son taux directeur à 2,75 % la semaine dernière."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307209/indice-prix-consommation-ipc-hausse-annee-novembre-baisse-octobre"
-        }
-       ]
-      },
-      {
-       "titre": "Les pilotes de Porter donnent un préavis de grève",
-       "paras": [
-        "L'Air Line Pilots Association, qui représente environ 920 pilotes de Porter Airlines, a déposé lundi soir un préavis de grève de 72 heures. Une grève pourrait commencer dès jeudi soir faute d'entente, avec des annulations de vols. Les horaires et les salaires sont au cœur du désaccord, et 93 % des pilotes avaient voté pour un mandat de grève plus tôt ce mois-ci. Porter dit poursuivre activement les négociations et ne prévoit aucune perturbation."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307440/pilotes-porter-preavis-greve-72-heures"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/travail/article/les-pilotes-de-porter-lancent-un-preavis-de-greve-de-72-heures/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Ottawa accorderait 300 M$ au Port de Québec",
-       "paras": [
-        "Selon Radio-Canada, Ottawa verserait 300 millions de dollars au Port de Québec pour la première phase de réfection de ses quais, alors que le Port demandait près de 380 millions. Les travaux visent trois quais à l'Anse-au-Foulon et deux à Beauport, ainsi que des routes d'accès, et devraient se terminer vers 2030. Le projet doit hausser la capacité du port d'environ 15 % et permettre d'exporter plus d'un million de tonnes de céréales par année. Le ministre des Transports, Steven MacKinnon, doit faire l'annonce aujourd'hui à Québec."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307247/financement-federal-port-quebec-quais"
-        }
-       ]
-      },
-      {
-       "titre": "Un avocat met en demeure la ministre de l'Immigration",
-       "paras": [
-        "Le gouvernement a reporté au 2 février 2027 le dépôt de son plan annuel d'immigration, en invoquant le besoin de plus de consultations. L'avocat Maxime Lapointe soutient que la loi exigeait un dépôt plus tôt et a envoyé une mise en demeure à la ministre Catherine Gentilcore et à la ministre fédérale Lena Metlege Diab. Québec a reçu 18 742 demandes au PEQ entre le 2 juillet et le 31 octobre, soit environ 31 000 personnes avec les familles, et a renoncé à une deuxième phase du programme. Le cabinet de la ministre n'a pas voulu commenter."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Dunkin' dévoile son menu canadien",
-       "paras": [
-        "Dunkin' a publié en français et en anglais un menu canadien de plus d'une centaine de produits, sans prix pour l'instant, dont six saveurs de Munchkins, le Coolatta et le café frappé. Le croissant aux fruits de mer et la roue de tracteur n'y figurent pas encore. Foodtastic, l'entreprise montréalaise qui détient les droits au Canada, prévoit sept restaurants au Québec en 2027 et négocie un local sur le boulevard De Maisonneuve Ouest, à Montréal, sans entente finale."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/dunkin-menu-canada-items"
-        },
-        {
-         "nom": "BNN Bloomberg",
-         "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/dunkin-returns-to-canada-next-year-but-winning-over-customers-may-be-a-tall-order/"
-        }
-       ]
-      },
-      {
-       "titre": "Le Canadien freine les Oilers",
-       "paras": [
-        "Le Canadien a battu les Oilers d'Edmonton 4 à 1 lundi au Centre Bell, mettant fin à leur série de sept victoires. Dylan Larkin a marqué pour un quatrième match de suite, et Jakub Dobes a fait 19 arrêts. C'était le 400e match de saison régulière de Martin St-Louis derrière le banc, et la première fois depuis le 19 novembre que le Canadien gagne deux matchs d'affilée."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/sports/2307445/canadien-emporte-contre-connor-mcdavid-oilers"
-        }
-       ]
-      },
-      {
-       "titre": "Pluie, vent et grande douceur avant les Fêtes",
-       "paras": [
-        "Environnement Canada a émis plusieurs avertissements de pluie, de neige et de blizzard de lundi soir à mardi. On attend de 30 à 40 mm de pluie à Québec et de 20 à 30 mm à Montréal, avec des rafales de 70 à 80 km/h dans la vallée du Richelieu, selon MétéoMédia. Les températures pourraient dépasser les normales de 20 degrés par endroits mardi, avec environ 13 °C à Montréal et à Québec, avant un retour près du point de congélation mercredi."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/alertes-meteo-neige-pluie-douceur-quebec-14-decembre-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "L'IA de Google nomme des marques absentes du pays",
-       "paras": [
-        "Une étude d'un consultant SEO, rapportée par PPC Land, a testé AI Mode et les AI Overviews de Google dans dix marchés anglophones, dont le Canada. Hors des États-Unis, environ une réponse sur 17 nommait une marque qu'on ne peut pas utiliser localement. Au Canada, le taux était de 1,6 %, et Google a notamment nommé Dunkin', absent du pays depuis 2018. Les marques locales formaient 61,5 % des marques nommées au Canada. L'étude couvre une seule journée en anglais, et Google n'a pas réagi."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/googles-ai-names-chick-fil-a-in-six-countries-that-have-none/"
-        }
-       ]
-      },
-      {
-       "titre": "Threads lance des publications réservées aux amis",
-       "paras": [
-        "Threads ajoute Threads Friends, sa version des Amis proches d'Instagram. On peut y bâtir une liste de 50 personnes au plus et publier des messages visibles seulement par elles, marqués d'une étoile verte. Les membres de la liste voient les mentions J'aime et les réponses. L'article ne précise pas dans quels pays la fonction est offerte."
-       ],
-       "sources": [
-        {
-         "nom": "TechCrunch",
-         "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
-        }
-       ]
-      },
-      {
-       "titre": "Des vidéos TikTok auront leur place dans Disney+",
-       "paras": [
-        "TikTok élargit son partenariat avec Disney. Des vidéos courtes de TikTok auront un espace réservé dans l'appli Disney+. En échange, des créateurs pourront utiliser des personnages et des scènes de Disney dans leur contenu, que Disney pourra reprendre dans son appli. Des créateurs choisis seront invités dans les prochaines semaines à un programme d'ambassadeurs. L'article ne précise pas les pays visés."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
         }
        ]
       }
