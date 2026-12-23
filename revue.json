@@ -1,6 +1,223 @@
 {
  "editions": [
   {
+   "id": "2026-12-23",
+   "jour": "Mercredi 23 décembre 2026",
+   "court": "Mer. 23 déc.",
+   "heure": "4 h 21",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Les heures d'ouverture des Fêtes mêlent les clients",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Radio-Canada et Noovo Info ont chacun publié leur guide « ouvert ou fermé » pour Noël, et les deux ne disent pas la même chose pour le 26 décembre. Radio-Canada écrit que les commerces peuvent rester ouverts jusqu'à 21 h le 24 et rouvrir dès 6 h le 26, grâce à un projet pilote, alors que Noovo Info indique une réouverture à 13 h le 26."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Avec des règles qui viennent de changer, le client ne peut plus deviner l'horaire d'un commerce, et même les médias ne s'entendent pas. Le seul horaire qui compte pour lui, c'est celui que le commerce affiche lui-même sur sa fiche Google, sa page Facebook et sa porte. Un commerce qui écrit clairement ses heures du 24, du 25 et du 26 aujourd'hui évite les déplacements pour rien et les appels."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story ou un Reel de 30 secondes où Seb montre les deux guides qui se contredisent, puis la fiche Google d'un commerce avec ses heures spéciales des Fêtes déjà entrées."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Deux grands médias québécois donnent deux heures d'ouverture différentes pour le 26 décembre, alors tes clients vont se fier à ce que toi tu affiches."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "Vaut la peine aujourd'hui : c'est le dernier jour utile avant le 24, la confusion est confirmée par deux sources et le rappel touche tous les commerces locaux."
+        },
+        "Réponds « go actu » dans ta conversation DS Média et je bâtis la publication."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309123/ouvert-ferme-conges-de-noel-24-25-26-decembre-fetes"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/ouvert-ou-ferme-pendant-le-temps-des-fetes-2026/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Une attaque russe sur Kyiv dans la nuit de mardi à mercredi a fait au moins 2 morts et 21 blessés, selon le service d'urgence et le maire Vitali Klitschko. Des immeubles ont pris feu, des pannes d'électricité, de chauffage et d'eau touchent plusieurs quartiers, et les ponts de la capitale ont été fermés un temps. À Zaporijjia, des frappes ont fait six morts et neuf blessés mardi soir (un autre titre parle de sept morts). L'attaque survient à la veille de la première de trois trêves des Fêtes négociées par Washington, prévue les 24 et 25 décembre. Volodymyr Zelensky a appelé Donald Trump pour obtenir plus de défense antiaérienne."
+        },
+        {
+         "etiquette": "Iran et Israël",
+         "texte": "Le nouveau premier ministre israélien Gadi Eisenkot a rencontré Donald Trump pour la première fois mardi, à Mar-a-Lago. Le président américain a dit n'avoir « pas de plan immédiat » pour une nouvelle offensive contre l'Iran. Selon la Maison-Blanche, les discussions portaient sur le nucléaire iranien et sur le plan de paix en 20 points pour Gaza."
+        },
+        {
+         "etiquette": "Cuba",
+         "texte": "Les États-Unis mènent des exercices militaires près de Cuba, dont certains près de la base de Guantanamo, selon leur commandement pour les Caraïbes. Le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur. Des élus démocrates s'opposent à toute opération militaire."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+        },
+        {
+         "nom": "Radio-Canada (AFP)",
+         "url": "https://ici.radio-canada.ca/article/info/2309161/eisenkot-rencontre-trump-premier-echange-floride"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309068/cuba-etats-unis-trump-armee"
+        }
+       ]
+      },
+      {
+       "titre": "Clint Eastwood meurt à 96 ans",
+       "paras": [
+        "L'acteur et réalisateur américain Clint Eastwood est mort mardi à 96 ans, de causes naturelles, à son ranch de Carmel, en Californie, a confirmé son agente. Révélé dans les années 1960 par la trilogie du dollar de Sergio Leone, puis par Dirty Harry, il a remporté les Oscars de la meilleure réalisation et du meilleur film pour Impitoyable et Million Dollar Baby. Juré n° 2, sorti en 2024, était son 41e long métrage comme réalisateur."
+       ],
+       "sources": [
+        {
+         "nom": "France 24",
+         "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans"
+        },
+        {
+         "nom": "Noovo Info (AFP)",
+         "url": "https://www.noovo.info/nouvelles/art-et-culture/article/clint-eastwood-nest-plus/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Bourse de Toronto finit à plat malgré le pétrole",
+       "paras": [
+        "Le S&P/TSX a terminé mardi presque inchangé, en baisse de 4,32 points, après avoir effacé ses gains du matin. Le pétrole a gagné 2,82 $ US pour atteindre 84,49 $ US le baril, ce qui a soutenu les producteurs d'énergie, alors que l'or a reculé. Bombardier a été parmi les plus fortes baisses après avoir réduit ses prévisions. Le dollar canadien a gagné 0,09 cent, à 69,71 cents US, et le Nasdaq a perdu 1,1 %."
+       ],
+       "sources": [
+        {
+         "nom": "Baystreet",
+         "url": "https://baystreet.ca/marketupdates/15642/TSX-Flat-at-Finish"
+        }
+       ]
+      },
+      {
+       "titre": "L'alcool américain reste hors des tablettes de l'Ontario",
+       "paras": [
+        "Le ministre ontarien des Finances, Peter Bethlenfalvy, a dit à CBC que l'alcool américain restera retiré des tablettes de la LCBO tant qu'aucun accord commercial ne sera signé avec Washington. De nouveaux tarifs américains de 50 % sur l'automobile sont prévus le 1er janvier, mais l'ambassadeur américain Pete Hoekstra a laissé entendre que l'échéance pourrait être reportée. Par ailleurs, les rédactions de La Presse canadienne ont désigné la guerre commerciale avec les États-Unis comme la nouvelle canadienne de 2026, pour une deuxième année de suite."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308813/ontario-lcbo-bethlenfalvy-guerre-commerciale"
+        },
+        {
+         "nom": "Radio-Canada (La Presse canadienne)",
+         "url": "https://ici.radio-canada.ca/article/info/2309012/tarifs-americains-nouvelle-canadienne-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Bombardier réduit ses prévisions après le conflit de travail",
+       "paras": [
+        "Bombardier livrera de 5 à 7 % moins d'avions que les plus de 157 prévus pour 2026, et ses revenus seront de 3 à 4 % sous la cible de plus de 10 milliards $ US. Des perturbations avant la ratification de la nouvelle convention collective ont ralenti la production des Challenger à Dorval et à Saint-Laurent au quatrième trimestre. Les livraisons manquées sont reportées au premier trimestre de 2027, et les prévisions de bénéfice d'exploitation restent les mêmes. L'action a perdu environ 7,5 % mardi à la Bourse de Toronto."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309089/bombardier-prevision-baisse-conflit-travail"
+        },
+        {
+         "nom": "Baystreet",
+         "url": "https://baystreet.ca/marketupdates/15642/TSX-Flat-at-Finish"
+        }
+       ]
+      },
+      {
+       "titre": "Des paiements de carte de crédit invisibles dans AccèsD",
+       "paras": [
+        "Depuis mardi, des paiements de carte de crédit faits dans les derniers jours n'apparaissent plus dans AccèsD, à cause d'un problème technique chez Desjardins. La coopérative demande à ses membres de ne pas refaire ces paiements, pour éviter les doublons. Son porte-parole dit que les équipes travaillent à régler la situation au plus vite. Desjardins n'a pas précisé la cause, et le problème n'était pas réglé au moment de la publication de l'article mardi après-midi."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/technologie/article/paiements-par-carte-de-credit-desjardins-aux-prises-avec-un-probleme-technique/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "« Maîtres chez nous » sur les plaques d'immatriculation",
+       "paras": [
+        "Le premier ministre Paul St-Pierre Plamondon a dit à TV5 Monde qu'il aimerait remplacer « Je me souviens » par « Maîtres chez nous » sur les plaques. Son bureau a ensuite précisé qu'il s'agit d'un souhait, et la SAAQ dit n'avoir reçu aucune demande officielle; son contrat actuel de plaques court sur cinq ans. Le slogan remonte à la campagne libérale de Jean Lesage en 1962, associée à la nationalisation de l'électricité. La devise des plaques a changé pour la dernière fois en 1978. La nouvelle figurait en tête des plus lus du Soleil."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Meta lance une série de livres blancs sur l'IA en marketing",
+       "paras": [
+        "Meta a publié le premier texte d'une série intitulée « From Output to Outcome », sur l'effet de l'IA en marketing et de ses propres outils publicitaires. Le document présente l'IA comme un complément aux experts plutôt qu'un remplaçant. Il affirme que le temps gagné crée de la valeur seulement s'il sert à autre chose, par exemple servir de nouveaux clients, et que les résultats de l'IA doivent être vérifiés. L'article ne donne aucun chiffre et ne précise pas de restriction par pays pour ce document."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/"
+        }
+       ]
+      },
+      {
+       "titre": "Meta relie les agents Muse entre eux",
+       "paras": [
+        "Avec Muse Network, annoncé le 21 décembre, l'agent IA Muse d'un utilisateur peut travailler avec ceux des personnes à qui il fait confiance pour comparer des agendas, faire des suivis et planifier. Meta donne comme exemples des collègues qui préparent un calendrier de contenu, des suivis de clients ou un tableau d'inspiration de campagne, soumis à leur approbation. La fonction est offerte dans l'application Muse et directement dans WhatsApp, partout où Muse est offert. Meta ne précise pas si c'est le cas au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Meta",
+         "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        },
+        {
+         "nom": "TechCrunch",
+         "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-22",
    "jour": "Mardi 22 décembre 2026",
    "court": "Mar. 22 déc.",
@@ -1379,222 +1596,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-16",
-   "jour": "Mercredi 16 décembre 2026",
-   "court": "Mer. 16 déc.",
-   "heure": "4 h 18",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Des files d'attente pour une pâtisserie connue grâce aux réseaux sociaux",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Mon Secret Gourmand, la pâtisserie de Brossard devenue populaire sur les réseaux sociaux en 2024 avec ses desserts en trompe-l'œil, a ouvert à Blainville le 12 décembre. Selon Narcity, des centaines de personnes faisaient la file avant l'ouverture, et 250 desserts ont été donnés gratuitement aux premiers arrivés."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Un produit qui se filme bien fait une bonne partie du travail de promotion à lui seul. La cofondatrice dit ne payer personne pour en parler, même si plusieurs créateurs ont reçu des produits. Pour un commerce local, une ouverture ou un lancement se prépare en pensant à ce que les clients vont filmer en file et au comptoir."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, montre l'exemple de la file à Blainville et demande aux propriétaires quel produit de leur commerce donnerait envie de sortir son téléphone."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Des centaines de personnes ont fait la file à Blainville samedi pour des desserts qu'elles avaient d'abord vus sur leur téléphone."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : une seule source, aucun chiffre de vues ou de partages, et l'intérêt reste surtout régional à la Rive-Nord. Le sujet a aussi trois jours et il commence à refroidir."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/laval/mon-secret-gourmand-blainville-trompe-oeil-patisserie-meilleurs-desserts"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Des missiles balistiques russes ont frappé Kyiv mardi soir vers 21 h 20, heure locale, pendant qu'un échange de prisonniers se déroulait à la frontière entre l'Ukraine et le Bélarus. Le bilan est d'au moins 7 morts et 20 blessés, dont 4 enfants, et une conduite de chauffage a été endommagée. Les émissaires américains Steve Witkoff et Jared Kushner se rendaient à la frontière pour l'échange, dont le nombre de prisonniers reste à confirmer. Mardi aussi, une commission d'enquête de l'ONU a conclu que la politique scolaire russe dans les territoires occupés constitue un crime contre l'humanité de persécution."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Le responsable iranien de la sécurité, Mohsen Rezaei, affirme que des mesures pour briser le blocus naval américain des ports iraniens sont en cours et que les forces armées ont reçu des ordres à exécuter selon un calendrier déjà fixé. Les Gardiens de la révolution accusent Washington de pousser les propriétaires de pétroliers à prendre des risques dans le détroit d'Ormuz. Ces déclarations n'ont pas été confirmées de façon indépendante."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/international/article/moscou-utilise-lecole-pour-effacer-lidentite-ukrainienne-denonce-lonu/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
-        }
-       ]
-      },
-      {
-       "titre": "Écrasement à LaGuardia, deux contrôleurs aériens congédiés",
-       "paras": [
-        "Deux contrôleurs aériens de LaGuardia ont été congédiés pour avoir quitté la tour environ une heure avant la fin de leur quart, le soir où un appareil d'Air Canada Express parti de Montréal a percuté un camion de pompiers sur la piste, en mars. Les deux pilotes, Antoine Forest et Mackenzie Gunther, ont perdu la vie, et 39 personnes ont été hospitalisées. L'annonce vient du bureau de l'inspecteur général du département américain des Transports, qui a aussi congédié quatre autres employés dans une enquête sur des feuilles de temps falsifiées. La cause de l'écrasement n'a pas encore été établie officiellement."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (AP)",
-         "url": "https://www.noovo.info/nouvelles/international/article/accident-mortel-a-laguardia-deux-controleurs-renvoyes-pour-avoir-quitte-leur-poste/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Bourse de Toronto recule avec le pétrole",
-       "paras": [
-        "L'indice S&P/TSX a clôturé mardi en baisse de 173 points, à 34 220,90, dans le sillage du secteur de l'énergie. Le baril de pétrole pour livraison en janvier a perdu 1,44 $ US, à 76,08 $ US. À New York, le Dow Jones a reculé de 786 points et le Nasdaq de 202 points. Le dollar canadien s'est établi à 69,35 cents US, et l'or a gagné 48,50 $ US l'once."
-       ],
-       "sources": [
-        {
-         "nom": "BNN Bloomberg",
-         "url": "https://www.bnnbloomberg.ca/markets/2026/12/15/sptsx-composite-down-nearly-100-points-as-oil-moves-lower-us-stocks-mixed/"
-        }
-       ]
-      },
-      {
-       "titre": "Les mises en chantier bondissent de 6 % en novembre",
-       "paras": [
-        "Le rythme annuel des mises en chantier au Canada a atteint 258 438 logements en novembre, en hausse d'environ 6 % par rapport à octobre, selon la SCHL. La tendance sur six mois reste stable, à 246 550 logements. Dans la région de Montréal, la tendance est inchangée à environ 29 450 logements, alors qu'elle recule d'environ 6 % dans la région de Québec, à 10 834."
-       ],
-       "sources": [
-        {
-         "nom": "SCHL",
-         "url": "https://www.cmhc-schl.gc.ca/salle-de-presse/news-releases/2026/mises-chantier-habitations-novembre-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Les primes en région font grogner des médecins spécialistes",
-       "paras": [
-        "Des médecins spécialistes contestent la façon dont la FMSQ compte répartir une enveloppe de 12 millions de dollars en primes pour la pratique hors des grands centres, selon Radio-Canada. La radiologie recevrait environ 2,85 millions, alors que la gériatrie toucherait environ 15 600 $ et la physiatrie environ 12 300 $. La FMSQ refuse de commenter pendant les négociations et dit que les associations de spécialités trancheront en assemblée. L'entente d'avril prévoit 55 millions pour la pratique en région, mais le lien entre ces deux montants n'est pas précisé."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique"
-        }
-       ]
-      },
-      {
-       "titre": "Québec abolira graduellement le fonds discrétionnaire d'Investissement Québec",
-       "paras": [
-        "Le ministre de l'Économie et des Finances, Nicolas Marceau, a confirmé que le Fonds de développement économique, utilisé pour les interventions discrétionnaires du gouvernement, sera aboli de manière ordonnée et graduelle, sans échéancier précis. La mission d'Investissement Québec sera recentrée pour que l'aide de l'État profite à l'ensemble des entreprises. La Chambre de commerce du Montréal métropolitain demande une transition prudente, et sa présidente prévient qu'un retrait trop brusque ferait des perdants en emploi."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/nouvelles/economie/article/la-ccmm-demande-a-quebec-de-ne-pas-brusquer-sa-sortie-de-lapproche-interventionniste/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "L'étoile du sapin de la SAAQ retrouvera sa place",
-       "paras": [
-        "Une étoile au sommet du sapin de Noël d'un bureau de la SAAQ à Laval a été retirée après des plaintes d'employés qui y voyaient un symbole religieux, selon une nouvelle d'abord rapportée par le Journal de Montréal. Le gouvernement a ordonné à la SAAQ de la remettre, et la société d'État dit qu'elle va s'y conformer. Pour le cabinet du premier ministre, l'étoile relève d'une pratique courante et non d'un geste religieux. L'affaire a fait réagir sur X, notamment Éric Duhaime et le chef intérimaire de la CAQ, Mathieu Lévesque."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (CTV)",
-         "url": "https://www.noovo.info/nouvelles/societe/article/une-etoile-au-sommet-dun-sapin-de-noel-seme-la-controverse-dans-les-locaux-de-la-saaq/"
-        }
-       ]
-      },
-      {
-       "titre": "Mon Secret Gourmand attire les foules à Blainville",
-       "paras": [
-        "La pâtisserie connue pour ses desserts en trompe-l'œil a ouvert sa première succursale de la Rive-Nord le 12 décembre, boulevard du Curé-Labelle à Blainville. Des centaines de personnes faisaient la file avant l'ouverture, et les 250 premiers clients ont reçu un dessert gratuit. Les pièces coûtent environ 19 $ en moyenne, et une succursale à la Place Bell de Laval est prévue au début de 2027."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/laval/mon-secret-gourmand-blainville-trompe-oeil-patisserie-meilleurs-desserts"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "TikTok lance Promi, un assistant IA pour ses publicités",
-       "paras": [
-        "TikTok déploie Promi, un agent IA accessible dans la section Promouvoir de l'appli. Il répond aux questions sur les objectifs, les budgets et la performance des publicités, avec des conseils propres au compte. Il donne aussi des liens rapides vers les bons de réduction, les motifs de refus d'annonces et l'état des commandes. L'article ne précise pas les pays visés, donc la disponibilité au Canada reste à confirmer."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
-        }
-       ]
-      },
-      {
-       "titre": "LinkedIn ajoute deux forfaits payants pour les pages d'entreprise",
-       "paras": [
-        "LinkedIn ajoute les forfaits Plus et Pro à ses pages d'entreprise Premium, qui démarrent à 99,99 $ par mois avec le forfait Essentials. Les deux nouveaux forfaits ajoutent une section qui met en vedette les dirigeants et leurs publications, et le forfait Pro permet des boutons d'appel à l'action personnalisés sur la page, dans les publications et dans les résultats de recherche. Tous les forfaits peuvent inviter automatiquement les gens qui interagissent avec le contenu, et le nombre d'invitations mensuelles va de 300 à 2 000. Les prix de Plus et Pro et la disponibilité au Canada ne sont pas précisés."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/"
-        }
-       ]
-      },
-      {
-       "titre": "Threads permet de classer les publications sauvegardées dans des dossiers",
-       "paras": [
-        "Threads permet maintenant de créer et de nommer des dossiers pour classer les publications sauvegardées. Sur le Web, l'option apparaît après un clic sur le bouton de sauvegarde, et sur mobile, il faut appuyer longuement sur ce bouton. L'article ne précise pas les pays où la fonction est offerte."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/"
         }
        ]
       }
