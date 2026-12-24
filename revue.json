@@ -1,6 +1,234 @@
 {
  "editions": [
   {
+   "id": "2026-12-24",
+   "jour": "Jeudi 24 décembre 2026",
+   "court": "Jeu. 24 déc.",
+   "heure": "4 h 18",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Les achats en ligne des Fêtes ont grimpé quatre fois plus vite qu'en magasin",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Le rapport annuel de Visa sur le magasinage des Fêtes, repris le 23 décembre par La Presse Canadienne et Noovo Info, montre des achats en ligne en hausse de 10,7 % au Canada, contre 2,4 % en magasin. Il sort la veille de Noël, juste avant le Boxing Day."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Les magasins gardent quand même 86 % des dépenses des Fêtes selon Visa, mais la croissance se fait en ligne. Pour un commerce local, ça veut dire que la décision d'achat se prend souvent sur le téléphone avant de passer la porte. Des heures du 26 décembre à jour sur Google et Facebook, et une story qui montre les rabais en vrai, servent à capter ce client-là."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb, face à la caméra, donne les deux chiffres de Visa et rappelle de mettre à jour ses heures du Boxing Day sur sa fiche Google."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Cette année, les achats en ligne des Fêtes ont monté quatre fois plus vite qu'en magasin, selon Visa."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : la nouvelle fait peu jaser sur les réseaux, le rapport ne donne aucun chiffre pour le Québec, et le conseil de mettre ses heures à jour se trouve facilement ailleurs."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://www.noovo.info/jour-de-paye/article/les-achats-en-ligne-pour-les-fetes-ont-augmente-de-10-en-2026-selon-visa/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "La première trêve de Noël de 48 heures a commencé mercredi à 23 h 01, heure de Kyiv, après une journée de frappes russes massives. Selon Radio-Canada, la Russie a tiré 36 missiles balistiques, 40 missiles de croisière et plus de 240 drones; les bilans varient de 12 à 15 morts selon les sources. Un drone a endommagé une installation diplomatique canadienne à Kyiv, sans faire de blessés, et la ministre Anita Anand a convoqué l'ambassadeur de Russie. Les États-Unis ont mis en place un mécanisme de surveillance de la trêve, piloté par leur commandement européen avec des représentants des renseignements ukrainiens et russes. Deux autres trêves sont prévues du 30 décembre au 1er janvier et du 5 au 7 janvier."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les Gardiens de la révolution affirment que trois pétroliers ont subi des explosions et des incendies après avoir heurté des mines près du détroit d'Ormuz, et disent avoir abattu un drone américain MQ-9. Un autre pétrolier a été touché par un projectile au large d'Oman, selon l'agence maritime britannique UKMTO. En Irak, trois pétroliers ont été visés par des drones près de Bassora mercredi, et le pays n'a pas pu exporter de pétrole ce jour-là, selon un responsable de la sécurité. Personne n'a revendiqué ces attaques."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Un conseiller du Conseil de la paix, appuyé par Washington, affirme que la force internationale de stabilisation commencera à se déployer à Gaza à la mi-janvier et d'ici février. Le Maroc, le Kosovo et l'Albanie ont déjà des ententes, et le désarmement du Hamas reste la condition posée pour la reconstruction. Le Hamas accuse le Conseil d'adopter la position d'Israël. Selon Al Jazeera, au moins 60 Palestiniens ont été tués depuis l'entrée en fonction d'Eisenkot le 10 décembre."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+        }
+       ]
+      },
+      {
+       "titre": "Washington et Pékin prolongent leur trêve commerciale jusqu'en juillet",
+       "paras": [
+        "Les États-Unis et la Chine prolongent jusqu'au 10 juillet 2027 la trêve sur leurs droits de douane réciproques, qui devait prendre fin le 10 janvier. Le secrétaire au Trésor Scott Bessent et le représentant au Commerce Jamieson Greer l'ont annoncé mercredi, et le ministère chinois du Commerce l'a confirmé jeudi. Selon Al Jazeera, l'entente actuelle a ramené les surtaxes américaines sur les produits chinois de 145 % à 30 %, et celles de la Chine de 125 % à 10 %. Pékin promet d'autres annonces sur la mise en œuvre."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Banque du Canada explique sa hausse de taux de décembre",
+       "paras": [
+        "Le résumé des délibérations de la Banque du Canada, publié mercredi, explique la hausse d'un quart de point du 9 décembre, qui a porté le taux directeur à 2,75 %. Le Conseil de direction juge que l'économie a été plus résiliente que prévu et craint que les entreprises refilent davantage leurs hausses de coûts aux consommateurs. La baisse d'environ 20 % du prix du pétrole depuis novembre et les menaces de tarifs américains pesaient dans l'autre sens. L'inflation est passée de 3,1 % en octobre à 2,4 % en novembre, un chiffre que les décideurs n'avaient pas en main. La plupart des économistes prévoient un statu quo le 27 janvier."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309324/banuqe-canada-taux-directeur-justification"
+        }
+       ]
+      },
+      {
+       "titre": "Les dépenses des Fêtes en hausse de 3,5 % au Canada, selon Visa",
+       "paras": [
+        "Selon le rapport annuel de Visa, qui couvre les sept semaines à partir du 1er novembre, les dépenses des Fêtes au Canada ont augmenté de 3,5 % sur un an, sans tenir compte de l'inflation. Les achats en ligne ont crû de 10,7 %, contre 2,4 % en magasin, et les magasins représentent encore 86 % des dépenses. La santé et les soins personnels forment la catégorie qui a le plus progressé, avec 12,7 %. Le rapport ne donne pas de chiffres pour le Québec."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://www.noovo.info/jour-de-paye/article/les-achats-en-ligne-pour-les-fetes-ont-augmente-de-10-en-2026-selon-visa/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Québec dit que la loi 21 interdit les ménorahs sur les édifices municipaux",
+       "paras": [
+        "Le cabinet de la ministre de la Justice et de la Laïcité, Marie-Claude Sarrazin, affirme que la loi 21 interdit d'installer une ménorah de Hanoukka sur un édifice municipal. Le ministre de la Culture, Pascal Bérubé, qualifie de son côté l'étoile au sommet des sapins de pratique culturelle historique. À Montréal-Ouest, le maire Jonathan Cha a voté contre la résolution pour garder la ménorah afin de respecter la loi, alors que Westmount, Hampstead et Côte-Saint-Luc gardent les leurs. Des juristes et le CIJA dénoncent une application à deux vitesses."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/la-loi-21-interdit-dinstaller-des-menorahs-sur-les-batiments-municipaux-dit-quebec/"
+        }
+       ]
+      },
+      {
+       "titre": "Entente de principe avec les ressources intermédiaires d'hébergement",
+       "paras": [
+        "Québec et l'Association des ressources intermédiaires d'hébergement du Québec (ARIHQ) ont conclu mercredi une entente de principe de quatre ans, de 2025 à 2029. Elle vise plus de 1 200 ressources qui hébergent plus de 20 000 personnes vulnérables, et remplace l'entente nationale échue le 31 mars 2025. Les membres de l'ARIHQ devront l'approuver en janvier, et les détails restent confidentiels d'ici là. Québec a maintenant des ententes avec 8 des 9 groupes de ressources intermédiaires et de type familial."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/travail/article/entente-de-principe-entre-quebec-et-larihq-pour-les-ressources-intermediaires/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "28 Tim Hortons du Québec mis à l'amende par le MAPAQ en 2026",
+       "paras": [
+        "Narcity a épluché le registre des condamnations du MAPAQ et recensé 28 restaurants Tim Hortons condamnés en 2026, avec des amendes de 500 $ à 6 000 $ par établissement. La plus forte touche un restaurant du chemin de la Savane, à Gatineau. Les infractions vont de locaux ou d'équipements malpropres à des aliments gardés à la mauvaise température, en passant par la présence d'insectes ou de rongeurs. Montréal compte 10 des restaurants visés. Certaines infractions remontent à 2024 ou 2025 et peuvent avoir été corrigées depuis."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/restaurants-tim-hortons-amende-mapaq-insalubrite-permis-2026"
+        }
+       ]
+      },
+      {
+       "titre": "De fausses contraventions de la SAAQ circulent par texto",
+       "paras": [
+        "La SAAQ met la population en garde contre des textos qui réclament le paiement d'une infraction au Code de la sécurité routière. Les messages menacent de suspendre le permis, de bloquer l'immatriculation et d'envoyer le dossier en recouvrement. La SAAQ rappelle qu'elle ne réclame jamais de paiement d'infraction par texto et demande de supprimer le message sans cliquer sur le lien. Elle invite aussi à prévenir les proches plus vulnérables."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/attention-aux-fausses-contraventions-par-texto-la-saaq-met-en-garde-la-population/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Google remplace les campagnes intelligentes par Performance Max",
+       "paras": [
+        "Les pages d'aide de Google Ads indiquent maintenant que les campagnes intelligentes (Smart) ont été remplacées par Performance Max, et dirigent les nouvelles campagnes vers ce format. Les campagnes intelligentes existantes peuvent encore être gérées, et Google n'a donné aucune date de fin. Selon PPC Land, les emplacements de la fiche d'entreprise Google et les images ne sont pas encore transférés lors d'une conversion. L'article ne précise pas de règle propre au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"
+        }
+       ]
+      },
+      {
+       "titre": "Meta devra se défendre devant les tribunaux sur les pubs frauduleuses",
+       "paras": [
+        "Le 21 décembre, une juge de la Cour supérieure du District de Columbia a rejeté la requête de Meta pour faire annuler la poursuite de la Consumer Federation of America. L'organisme accuse Meta d'avoir trompé les utilisateurs de Facebook sur ses efforts pour bloquer les publicités frauduleuses, tout en profitant de ces publicités. La juge a écarté la défense fondée sur l'article 230, en estimant qu'il s'agit des propres déclarations de Meta. La cause vise les résidents de Washington; l'article ne mentionne aucun effet au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"
+        }
+       ]
+      },
+      {
+       "titre": "Pinterest améliore la diffusion de ses publicités",
+       "paras": [
+        "Pinterest a revu son système de sélection des publicités, selon un billet de son blogue d'ingénierie résumé par Social Media Today. L'entreprise rapporte une hausse de 9 % du rendement des dépenses publicitaires aux États-Unis et une baisse de 8,7 % des publicités de magasinage masquées par les utilisateurs. L'article ne précise pas si les changements s'appliquent au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-23",
    "jour": "Mercredi 23 décembre 2026",
    "court": "Mer. 23 déc.",
@@ -1331,271 +1559,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-17",
-   "jour": "Jeudi 17 décembre 2026",
-   "court": "Jeu. 17 déc.",
-   "heure": "4 h 18",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Ottawa conseille de garder de l'argent comptant",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Ottawa a dévoilé mardi un plan de cyberrésilience et un guide qui recommande de garder de l'argent comptant en petites coupures et plusieurs moyens de paiement en cas de panne majeure. Radio-Canada, Noovo et Narcity en ont fait des articles mercredi, en plein magasinage des Fêtes."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Un commerce local peut dire clairement à ses clients ce qui se passe chez lui quand le terminal Interac tombe en panne. Un analyste cité par Radio-Canada note qu'un commerçant risque de manquer de monnaie si les clients arrivent avec de gros billets. Prévoir un fond de caisse en petites coupures et l'annoncer d'avance, c'est du service client concret."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story de 30 secondes où Seb, face à la caméra, résume la recommandation d'Ottawa et montre ce qu'un commerce peut afficher à sa caisse."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Ottawa demande aux Canadiens de garder du comptant en cas de cyberattaque, et ton commerce, il accepte encore le cash?"
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : le sujet circule surtout comme une liste de préparation aux urgences, sans vague virale au Québec, et le conseil reste assez général pour se trouver facilement ailleurs."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307963/argent-liquide-comptant-cyberattaque"
-        },
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/ottawa-recommendations-cyberattaque-guide-survie-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Des frappes russes de missiles et de drones ont touché cinq quartiers de Kharkiv en plein jour mercredi, faisant au moins 4 morts et 28 blessés, selon le gouverneur de la région. Des personnes étaient encore coincées sous les décombres en soirée."
-        },
-        {
-         "etiquette": "Prisonniers",
-         "texte": "L'Ukraine a récupéré 502 prisonniers de guerre au deuxième jour du plus important échange du conflit, pour un total de 1002 en deux jours. Moscou confirme avoir récupéré 502 des siens."
-        },
-        {
-         "etiquette": "Ukraine et Union européenne",
-         "texte": "Les dirigeants européens réunis à Bruxelles ont convenu d'appuyer l'ouverture des derniers chapitres de négociation d'adhésion de l'Ukraine et de la Moldavie d'ici la fin de l'année, selon le Conseil européen."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Le secrétaire du Conseil suprême de sécurité nationale iranien affirme que les forces armées ont reçu l'ordre de briser le blocus naval américain, selon un calendrier qu'il n'a pas précisé. Les États-Unis disent avoir détourné 170 navires commerciaux liés aux ports iraniens depuis juillet. Selon Al Jazeera, une attaque houthie contre une centrale électrique saoudienne a causé une panne limitée."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "De fortes tempêtes hivernales continuent de frapper Gaza, où plus de 1,4 million de Palestiniens vivent sous des tentes ou dans des abris de fortune, selon Al Jazeera. Le maire de Gaza parle d'une catastrophe humanitaire causée par l'humain."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade"
-        }
-       ]
-      },
-      {
-       "titre": "Trump bloque la loi sur la transparence dans l'affaire Epstein",
-       "paras": [
-        "Donald Trump a opposé son veto mercredi soir, quelques minutes avant l'échéance de minuit, à une loi qui obligeait son administration à rendre publics davantage de documents liés à Jeffrey Epstein. Le texte avait été adopté plus tôt ce mois-ci à une très forte majorité à la Chambre des représentants et à l'unanimité au Sénat.",
-        "Le président juge la loi inconstitutionnelle et dit vouloir protéger les victimes. Le Congrès peut renverser le veto avec une majorité des deux tiers dans les deux chambres."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Bourse de Toronto termine en légère hausse",
-       "paras": [
-        "L'indice S&P/TSX a clôturé mercredi à 34 241,10 points, en hausse de 20,20 points, porté par les titres financiers après avoir reculé de plus de 150 points en cours de séance à cause de l'énergie et des métaux de base. Le baril de pétrole a remonté à 78,34 $ US.",
-        "Le dollar canadien a glissé à 69,06 cents US, contre 69,39 la veille. À New York, le S&P 500 a gagné 1,17 % et le Nasdaq, 342 points."
-       ],
-       "sources": [
-        {
-         "nom": "La Presse",
-         "url": "https://www.lapresse.ca/affaires/marches/2026-12-16/la-bourse-de-toronto-et-les-marches-americains-cloturent-en-hausse.php"
-        },
-        {
-         "nom": "BNN Bloomberg",
-         "url": "https://www.bnnbloomberg.ca/markets/2026/12/16/sptsx-composite-down-more-than-150-points-us-stock-markets-mixed/"
-        }
-       ]
-      },
-      {
-       "titre": "Google conteste le tarif d'Hydro-Québec pour les centres de données",
-       "paras": [
-        "Devant la Régie de l'énergie, Google demande de rejeter la proposition d'Hydro-Québec de créer un tarif pour les centres de données de plus de 5 mégawatts, qu'elle juge discriminatoire. Le tarif proposé serait en moyenne de 13 cents le kilowattheure, environ le double de ce que paient les gros consommateurs, et de 19,5 cents pour les cryptomonnaies.",
-        "Google attend toujours l'accès à l'électricité pour construire son centre de données de 735 M$ à Beauharnois, annoncé en 2021. L'audience doit se terminer cette semaine."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://noovo.info/nouvelles/economie/article/google-demande-a-la-regie-de-rejeter-la-hausse-des-tarifs-pour-les-centres-de-donnees/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Des diplômes inventés dans les CV de la ministre Anne Nguyen",
-       "paras": [
-        "Selon des CV obtenus par Radio-Canada, la ministre déléguée à l'Intelligence artificielle et au Numérique a inscrit un DESS qu'elle n'a jamais obtenu et un parcours universitaire en France qu'elle n'a pas complété, en postulant dans des établissements de santé en 2016 et en 2020. Son contrat de cadre au CHU Sainte-Justine a pris fin après 24 heures, faute de preuves de diplômes.",
-        "La ministre affirme n'avoir jamais présenté de qualifications qu'elle n'avait pas et parle de nuances absentes de ses CV. Le premier ministre Paul St-Pierre Plamondon lui a réitéré sa confiance, et les partis d'opposition demandent une enquête au DGEQ."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://noovo.info/fils-de-presse/article/lopposition-officielle-reclame-des-precisions-quant-au-cv-de-la-ministre-nguyen/"
-        }
-       ]
-      },
-      {
-       "titre": "Montréal adopte son budget avec une hausse de taxes de 6,5 %",
-       "paras": [
-        "Le conseil municipal de Montréal a adopté mercredi soir le budget 2027 de la mairesse Soraya Martinez Ferrada, par 38 voix contre 24. La hausse des taxes résidentielles, annoncée à 9,8 % à la fin novembre, a été ramenée à 6,5 % après le mécontentement.",
-        "Ensemble Montréal a obtenu l'appui d'élus indépendants, dont ceux d'Anjou et de LaSalle. Le parti a perdu trois élus pendant le processus et se retrouve à une voix de la majorité."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://noovo.info/regions/grand-montreal/article/hausse-de-taxes-municipales-de-65-le-budget-2027-de-la-ville-de-montreal-adopte/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Combien de comptant garder en cas de cyberattaque",
-       "paras": [
-        "Le guide fédéral publié mardi recommande de garder de l'argent comptant en petites coupures, d'avoir plus d'un moyen de paiement et de conserver des copies papier de ses renseignements bancaires. Ottawa ne donne aucun montant précis.",
-        "Un professeur de l'Université de Waterloo suggère jusqu'à 100 $, et un analyste parle de couvrir au moins trois jours de dépenses. Le plan suit une cyberattaque contre des réseaux fédéraux qui a touché environ 4600 personnes et organisations."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2307963/argent-liquide-comptant-cyberattaque"
-        },
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/ottawa-recommendations-cyberattaque-guide-survie-2026"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://noovo.info/nouvelles/economie/article/risque-de-cyberattaques-au-canada-ce-quil-faut-faire-pour-etre-bien-prepare/"
-        }
-       ]
-      },
-      {
-       "titre": "La première vraie bordée de neige dans le sud du Québec",
-       "paras": [
-        "Environnement Canada annonçait les premières accumulations importantes de neige pour 52 secteurs du sud du Québec, de Montréal à Lévis. MétéoMédia prévoyait de 5 à 10 cm mercredi à Montréal et à Québec, et de 20 à 30 cm en Estrie et dans le Bas-Saint-Laurent d'ici jeudi matin, avec de la pluie verglaçante dans l'est."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/bordee-de-neige-sud-quebec-16-decembre"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Meta lance Muse Video 2 et Muse Image 2",
-       "paras": [
-        "Meta présente de nouveaux modèles d'IA qui génèrent des vidéos jusqu'à 30 secondes avec son synchronisé, en plusieurs scènes, et des images plus réalistes. Sur Instagram, une photo peut devenir une courte vidéo pour les stories, et Edits reçoit de nouveaux effets.",
-        "Côté publicité, la génération d'images arrive dans les créations Advantage+ et la génération vidéo dans Ads Creative Studio. Les contenus portent un filigrane invisible qui les identifie comme générés par IA. Meta ne précise pas les pays où c'est offert, ni si le Canada en fait partie."
-       ],
-       "sources": [
-        {
-         "nom": "Meta",
-         "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-        }
-       ]
-      },
-      {
-       "titre": "Meta publie ses données du magasinage des Fêtes",
-       "paras": [
-        "Selon des données d'Adobe Analytics partagées par Meta, les achats en ligne aux États-Unis ont augmenté de 9,9 % entre l'Action de grâce américaine et le Cyber Monday. Le mobile a compté pour 59 % des ventes en ligne du Cyber Monday, et le trafic provenant d'outils d'IA vers les sites de détaillants a bondi de 91 %.",
-        "Meta indique que les impressions publicitaires ont coûté plus cher pendant cette période, avec de meilleurs taux de conversion. Les données portent seulement sur les États-Unis."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/"
-        }
-       ]
-      },
-      {
-       "titre": "Meta condamnée à une amende de 275 millions d'euros en France",
-       "paras": [
-        "L'autorité française de la concurrence a imposé à Meta une amende de 275 millions d'euros pour abus de position dominante sur le marché de la publicité sur les réseaux sociaux. Elle reproche à Meta d'avoir refusé de collaborer avec une plateforme locale de vérification publicitaire, poussée à fermer ses portes.",
-        "Social Media Today rapporte aussi une poursuite du Michigan contre Meta au sujet des publicités frauduleuses et une nouvelle enquête au Royaume-Uni sur WhatsApp. Aucune mesure canadienne n'est mentionnée."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/"
         }
        ]
       }
