@@ -1,6 +1,228 @@
 {
  "editions": [
   {
+   "id": "2026-12-26",
+   "jour": "Samedi 26 décembre 2026",
+   "court": "Sam. 26 déc.",
+   "heure": "4 h 19",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Les partys matinaux sans alcool gagnent du terrain",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Noovo Info a consacré un reportage le 25 décembre aux « partys matinaux » sans alcool, avec café et DJ, qui se multiplient à Montréal, Sherbrooke, Québec et en Outaouais. À Montréal, les événements Croissound sont passés d'environ 300 participants au premier à environ 1 000 en décembre."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Les exemples cités se tiennent dans des cafés, une boulangerie et une coopérative, tôt le matin, à heure fixe, comme le premier jeudi du mois de 7 h 30 à 8 h 30 au Petit Hôtel de Sherbrooke. Un commerce local qui a un peu d'espace peut créer un rendez-vous du genre pour faire entrer du monde à une heure tranquille. Chaque édition donne aussi du contenu vidéo prêt à publier."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, présente le phénomène avec les chiffres de Croissound et lance l'idée aux commerçants qui ont un local."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "À Montréal, un party matinal sans alcool dans un café a attiré environ 1 000 personnes ce mois-ci."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le sujet repose sur un seul reportage publié le jour de Noël, rien n'indique qu'il circule beaucoup sur les réseaux, et le 26 décembre l'attention des gens est au Boxing Day. L'idée reste bonne à garder pour un autre moment."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/les-partys-matinaux-sans-alcool-seduisent-de-plus-en-plus-de-quebecois/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "La Russie a repris ses frappes sur Kiev peu après minuit le 26 décembre, environ une heure après la fin de la trêve de Noël de 48 heures négociée par Washington. Selon l'administration militaire de la ville, au moins une personne est morte et 13 ont été blessées; des infrastructures énergétiques ont été touchées, causant des coupures d'électricité et d'eau, et Vinnytsia a aussi été frappée. Le Kremlin a refusé de prolonger la trêve et Moscou accuse Kiev de milliers de violations, ce que Kiev lui reproche aussi. Deux autres trêves sont prévues, autour du jour de l'An et du Noël orthodoxe; les dates exactes varient d'un jour selon les sources."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "La marine iranienne affirme qu'un pétrolier « non conforme » a pris feu à l'est du détroit d'Ormuz après avoir heurté une mine, le troisième navire en feu pour cette raison depuis la veille, selon elle. Le ministre iranien des Affaires étrangères, Abbas Araghchi, dit que Téhéran ne mène aucune négociation sérieuse de cessez-le-feu avec les États-Unis."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+        }
+       ]
+      },
+      {
+       "titre": "Un missile de croisière russe abattu au-dessus de la Finlande",
+       "paras": [
+        "Le président finlandais Alexander Stubb a affirmé le 25 décembre que l'objet abattu le 23 décembre par des F/A-18 finlandais était très probablement un missile de croisière russe Kh-101 chargé d'explosifs. Selon lui, rien n'indique un geste délibéré contre la Finlande, mais l'incident est extrêmement grave; le missile se dirigeait vers le dépôt de munitions de Haapajärvi, une piste parmi d'autres.",
+        "Helsinki a convoqué l'ambassadeur de Russie et les pays nordiques et baltes ont condamné l'incursion. Mark Carney a parlé de la dernière provocation de la Russie et Anita Anand a réitéré l'appui du Canada à la Finlande."
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+        },
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://www.noovo.info/nouvelles/politique/article/carney-condamne-lintrusion-dans-lespace-aerien-finlandais/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "La Bourse de Toronto en route vers un gain annuel de plus de 11 %",
+       "paras": [
+        "L'indice S&P/TSX a clôturé à 35 460,25 points le 24 décembre, en hausse de 185,41 points, lors d'une séance écourtée avant Noël. Il a gagné 681 points (1,95 %) sur la semaine, porté par Shopify et les minières d'or et d'argent.",
+        "Le baril de pétrole a fini à 80,54 $ US, en baisse de 75 cents, l'once d'or à 3 648 $ US et le huard à 69,71 cents US, toujours sous la barre des 70 cents."
+       ],
+       "sources": [
+        {
+         "nom": "Baystreet",
+         "url": "https://www.baystreet.ca/marketupdates/15649/TSX-Courts-11-Annual-Gains"
+        }
+       ]
+      },
+      {
+       "titre": "Les cyberattaques en hausse au Canada en 2026",
+       "paras": [
+        "Le Centre canadien pour la cybersécurité est intervenu dans plus de 3 200 incidents entre avril 2025 et mars 2026, environ 25 % de plus que l'année précédente. Décembre a fait grimper le bilan, avec entre autres une brèche en Alberta touchant environ 350 000 personnes et des fuites chez Affaires mondiales Canada et DoorDash.",
+        "Jeudi, HelloFresh a aussi annoncé que des pirates ont accédé, en s'aidant de l'IA, aux noms, adresses, courriels, numéros de téléphone et détails de commande de clients; l'entreprise dit que les données de paiement complètes et les mots de passe ne sont pas touchés. Le nombre de clients visés et la présence de Canadiens parmi eux restent inconnus."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309558/cyberattaques-canada-2026"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Inondations et pannes à Noël dans la région de Québec",
+       "paras": [
+        "La pluie et les vents de Noël ont privé de courant jusqu'à environ 59 600 clients d'Hydro-Québec jeudi; vendredi soir, un peu plus de 7 400 adresses étaient encore dans le noir, surtout dans la Capitale-Nationale, Lanaudière et en Montérégie.",
+        "À Sainte-Brigitte-de-Laval, la rivière Montmorency a débordé et 81 personnes ont été évacuées de façon préventive; le maire réclame de meilleurs programmes d'aide. Des sous-sols ont été inondés à Lac-Beauport, trois personnes ont été tirées de leur véhicule à Québec et, à Prévost, la rupture d'un ponceau isole 63 résidences."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
+        }
+       ]
+      },
+      {
+       "titre": "Un homicide au centre-ville de Montréal la nuit de Noël",
+       "paras": [
+        "Un homme a été mortellement blessé par un objet tranchant vers 1 h dans la nuit de jeudi à vendredi, à l'angle des rues Sainte-Catherine et Berger, dans Ville-Marie. Aucune arrestation n'a eu lieu et les circonstances restent inconnues. Selon le SPVM, il s'agit du 22e meurtre de l'année sur l'île de Montréal."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309552/agression-armee-reveillon-montreal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Les partys matinaux sans alcool se multiplient",
+       "paras": [
+        "Des événements matinaux sans alcool, avec DJ, café, sport ou activités de bien-être, se multiplient au Québec, inspirés des Morning Gloryville nés à Londres en 2013. À Montréal, Croissound est passé d'environ 300 personnes à environ 1 000 en décembre; le Petit Hôtel de Sherbrooke tient ses « Cafés dansants » le premier jeudi du mois et la Boîte à pain de Saint-Roch prévoit reprendre ses DJ cafés en 2027."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/societe/article/les-partys-matinaux-sans-alcool-seduisent-de-plus-en-plus-de-quebecois/"
+        }
+       ]
+      },
+      {
+       "titre": "Joshua Kutryk bat le record canadien de sorties dans l'espace",
+       "paras": [
+        "Avec une sortie d'environ 6 h 30 jeudi, l'astronaute Joshua Kutryk cumule 20 h 30 de sorties dans l'espace, devant les 17 h 47 de Dave Williams. Il doit ressortir dimanche avec Anil Menon pour réparer le système de refroidissement de la Station spatiale internationale, en direct sur la chaîne YouTube de la NASA dès 6 h."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/science-et-nature/article/joshua-kutryk-devient-le-canadien-ayant-passe-le-plus-de-temps-dans-lespace/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Meta ajoute une option pour relier plus de conversions à vos clients",
+       "paras": [
+        "Certains annonceurs voient apparaître dans le Gestionnaire d'événements de Meta un réglage pour associer davantage d'événements à des clients précis. Une fois activé, il permet de reconnaître un client qui revient sur le site jusqu'à 90 jours plus tard grâce aux renseignements saisis à sa première visite (nom, courriel, téléphone, pays), conservés dans un témoin du navigateur.",
+        "Le client doit revenir avec le même navigateur. L'article ne précise ni si l'option est activée par défaut ni si elle est offerte au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/"
+        }
+       ]
+      },
+      {
+       "titre": "Snap brevette des pubs générées par IA avec le visage des utilisateurs",
+       "paras": [
+        "Snap, la maison mère de Snapchat, a obtenu un brevet pour des vidéos publicitaires d'environ 10 secondes qui mettraient en scène l'image de l'utilisateur, dans le prolongement de sa fonction My Selfie. Les conditions de My Selfie prévoient déjà que le visage de l'utilisateur peut servir dans des publicités.",
+        "Le format n'est pas déployé à grande échelle, ni chez Snapchat ni chez Meta, qui avait testé l'idée en janvier 2025. L'article ne mentionne pas le Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-25",
    "jour": "Vendredi 25 décembre 2026",
    "court": "Ven. 25 déc.",
@@ -1303,246 +1525,6 @@
         {
          "nom": "PPC Land",
          "url": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-19",
-   "jour": "Samedi 19 décembre 2026",
-   "court": "Sam. 19 déc.",
-   "heure": "4 h 19",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Une hausse de taxes de 18 % qui fait réagir à Saint-Pie",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Saint-Pie, en Montérégie, augmente ses taxes foncières de 18 % pour 2027, soit 467,17 $ de plus pour une maison moyenne. CTV et Noovo en ont fait des reportages, et une résidente a lancé une pétition pour réclamer une assemblée extraordinaire."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Dans le reportage, la résidente dit ne pas s'opposer au nouveau service d'incendie et demande surtout à être mieux informée avant de payer. Pour un propriétaire d'entreprise qui monte ses prix en janvier, la leçon porte sur la façon d'annoncer une hausse, en expliquant d'avance ce qu'elle paie concrètement avant que le client la découvre sur sa facture."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story où Seb, face à la caméra pendant 30 secondes, explique comment annoncer une hausse de prix à ses clients avant qu'ils la voient sur la facture, en disant ce qu'elle finance."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Si tu montes tes prix en janvier, dis à tes clients ce que la hausse paie avant qu'ils la voient sur leur facture."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : l'histoire reste locale à une petite ville et elle touche une décision municipale, donc le lien avec les commerces demande un détour, et le conseil sur l'annonce d'une hausse de prix se trouve facilement ailleurs."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/les-taxes-municipales-explosent-de-18-en-2027-une-residente-de-saint-pie-se-demande-comment-les-gens-vont-pouvoir-payer/"
-        },
-        {
-         "nom": "CTV News",
-         "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Le commandant de la Garde nationale ukrainienne affirme que la ville de Dobropillia, dans l'oblast de Donetsk, a été libérée des troupes russes malgré un rapport de forces de quatre contre un; selon DeepState, la Russie contrôle tout de même 73,5 % de l'oblast. Zelensky dit avoir proposé de prolonger au-delà du 8 janvier les trêves des Fêtes acceptées par Moscou (24 et 25 décembre, 31 décembre et 1er janvier, 5 au 7 janvier), et la réponse russe reste inconnue. Une attaque russe sur Zaporijia a fait un mort et trois blessés, dont un enfant de 5 ans, et l'Ukraine aurait frappé la raffinerie russe d'Ilsky ainsi que le pont de Crimée, où le trafic ferroviaire a été interrompu quelques heures. Au large de la Roumanie, près de Sulina, des drones ont frappé trois navires, et le capitaine d'un pétrolier est porté disparu; Bucarest n'a pas dit d'où venaient les drones."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Les Gardiens de la révolution iraniens affirment que deux pétroliers ont pris feu dans le détroit d'Ormuz après avoir heurté des mines, tôt le 19 décembre. Ces affirmations n'ont pas été confirmées de façon indépendante, et Washington avait déjà contesté des annonces semblables en novembre. Selon Al Jazeera, les Houthis ont aussi frappé la région de Jazan, en Arabie saoudite, et Téhéran accuse les États-Unis d'armer des dissidents, disant avoir saisi près de 500 armes de contrebande en un mois."
-        },
-        {
-         "etiquette": "Gaza et Cisjordanie",
-         "texte": "Le nouveau premier ministre israélien, Gadi Eisenkot, en poste depuis le 10 décembre, affirme que l'armée restera à Gaza très longtemps et vise à détruire les capacités du Hamas d'ici 18 mois. Une frappe israélienne près du carrefour de Shujayea, à Gaza, a tué deux enfants vendredi. En Cisjordanie, l'armée a fermé samedi matin les accès de Ramallah, Naplouse, Qalqilya, Salfit et Tubas, et au moins 19 Palestiniens ont été arrêtés pendant la nuit, selon Al Jazeera."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/"
-        },
-        {
-         "nom": "Al Jazeera (Golfe, en direct)",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Bourse de Toronto gagne 249 points, portée par l'énergie",
-       "paras": [
-        "L'indice S&P/TSX a clôturé vendredi en hausse de 249,22 points, à 34 779,31, avec le secteur de l'énergie en tête. À New York, le Dow Jones a gagné 600,84 points et le Nasdaq 468 points. Le baril de pétrole a reculé de 22 cents, à 80,69 $ US, l'once d'or a perdu 56,70 $ US, et le dollar canadien a terminé à 69,34 cents US."
-       ],
-       "sources": [
-        {
-         "nom": "BNN Bloomberg (La Presse canadienne)",
-         "url": "https://www.bnnbloomberg.ca/markets/2026/12/18/sptsx-composite-up-more-than-300-points-us-stock-markets-also-rally/"
-        }
-       ]
-      },
-      {
-       "titre": "« Achetez canadien » couvre moins de 1 % des contrats fédéraux",
-       "paras": [
-        "Ideal Roofing, un fabricant de parements en acier d'Ottawa qui emploie 350 personnes, a perdu en septembre un contrat de la Défense nationale de 1 935 500 $, remporté par une entreprise de Trois-Rivières qui a livré de l'acier chinois. La Défense affirme avoir respecté la politique, qui s'applique seulement aux contrats de 5 M$ et plus; selon CTV, 290 des 54 041 appels d'offres de 10 000 $ et plus lancés en 2026 atteignent ce seuil. Le ministre de l'Approvisionnement, Joël Lightbound, dit que le gouvernement révisera ses politiques d'approvisionnement et encourage leur application aux plus petits contrats."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (CTV News)",
-         "url": "https://www.noovo.info/nouvelles/politique/article/achetez-canadien-une-entreprise-siderurgique-se-sent-trahie-par-le-gouvernement-federal/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "La Cour suprême met fin aux interceptions routières sans motif",
-       "paras": [
-        "La Cour suprême du Canada a invalidé vendredi l'article 636 du Code de la sécurité routière du Québec, qui permettait aux policiers d'intercepter un conducteur sans motif. Selon Radio-Canada, sept juges sur huit concluent qu'il viole la protection contre la détention arbitraire et le droit à l'égalité, et qu'il favorise le profilage racial; la juge Suzanne Côté est dissidente. La cause a été lancée par Joseph-Christopher Luamba, un Montréalais noir intercepté à répétition sans recevoir de contravention, et le jugement renverse l'arrêt Ladouceur de 1990. Le ministre de la Sécurité intérieure, Guy Jr Lapointe, dit prendre acte de la décision et rappelle que les barrages routiers restent permis."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/justice/article/la-cour-supreme-du-canada-se-prononce-sur-les-controles-aleatoires/"
-        }
-       ]
-      },
-      {
-       "titre": "Anne Nguyen suspendue, le DGEQ ouvre une enquête",
-       "paras": [
-        "Le premier ministre Paul St-Pierre Plamondon a suspendu sans salaire Anne Nguyen de ses fonctions de ministre déléguée à l'Intelligence artificielle et au Numérique, le temps d'une enquête. Le Directeur général des élections a confirmé vendredi qu'il enquête sur les allégations visant ses études et ses qualifications professionnelles, à la demande des partis d'opposition. Mme Nguyen nie avoir prétendu à des qualifications qu'elle n'avait pas, et Alain Therrien reprend ses responsabilités. La FPJQ critique la demande du premier ministre aux journalistes de fournir les CV et les témoignages appuyant leurs reportages."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Les taxes foncières bondissent de 18 % à Saint-Pie",
-       "paras": [
-        "Saint-Pie, en Montérégie, a adopté un budget 2027 qui hausse les taxes foncières de 18 %, soit 467,17 $ de plus pour une maison unifamiliale moyenne évaluée à 383 577 $. La mairesse par intérim, Laurence Bousquet, explique que la hausse finance un nouveau service de sécurité incendie et d'autres services. Une résidente a lancé une pétition pour obtenir une assemblée extraordinaire sur le budget."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/les-taxes-municipales-explosent-de-18-en-2027-une-residente-de-saint-pie-se-demande-comment-les-gens-vont-pouvoir-payer/"
-        },
-        {
-         "nom": "CTV News",
-         "url": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/"
-        }
-       ]
-      },
-      {
-       "titre": "Un carambolage d'une quarantaine de véhicules sur l'A40 à Berthierville",
-       "paras": [
-        "Un carambolage impliquant de 40 à 50 véhicules et 62 personnes s'est produit vendredi vers 17 h dans les voies en direction ouest de l'autoroute 40, près de Berthierville. Selon la Sûreté du Québec, un conducteur a perdu la maîtrise de son véhicule sur la chaussée glacée et a heurté les glissières. Trois personnes ont été conduites à l'hôpital, et leur vie ne semble pas en danger. Les voies vers l'ouest restaient fermées jusqu'à nouvel ordre."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308548/berthierville-accident-autoroute-40"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/patrouille/article/un-carambolage-impliquant-de-40-a-50-vehicules-fait-trois-blesses-graves-sur-lautoroute-40-dans-lanaudiere/"
-        }
-       ]
-      },
-      {
-       "titre": "Un supplément à l'allocation pour l'épicerie en janvier",
-       "paras": [
-        "Le projet de loi fédéral C-42, qui a reçu la sanction royale le 16 décembre, prévoit un versement unique en plus de l'Allocation canadienne pour l'épicerie et les besoins essentiels. Le montant maximal va de 339 $ pour une personne seule sans enfant à 796 $ pour un couple avec trois enfants, et il diminue quand le revenu familial net de 2025 dépasse 46 432 $. Aucune demande n'est nécessaire, mais il faut avoir produit sa déclaration de revenus de 2025; le versement est prévu en janvier 2027, sans date précise."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/allocation-epicerie-supplement-2027-loi-adoptee-montants"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "YouTube permet une bannière vidéo sur la page de chaîne",
-       "paras": [
-        "YouTube déploie depuis le 15 décembre les bannières de chaîne vidéo, un extrait muet en boucle tiré d'une vidéo de la chaîne qui remplace l'image fixe sur ordinateur et sur mobile. La vidéo source doit être publique ou non répertoriée, horizontale en 16:9 et durer au moins 6 secondes, et le créateur choisit le début et la fin de l'extrait. Sur les téléviseurs, la bannière reste une image fixe. L'article ne précise pas si la fonction est offerte au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/youtube-channel-banners-can-now-loop-video-but-tvs-still-get-the-still/"
-        }
-       ]
-      },
-      {
-       "titre": "IAS mesure maintenant la visibilité des pubs sur Threads",
-       "paras": [
-        "Depuis le 18 décembre, la firme IAS mesure la visibilité des publicités dans le fil de Threads, dont le temps d'affichage à l'écran, ainsi que le taux de trafic invalide, soit les vues qui ne viennent pas de vraies personnes. Elle offrait déjà sur Threads, depuis octobre 2025, des mesures de sécurité de marque. Meta revendique plus de 500 millions d'utilisateurs mensuels sur Threads. L'article ne précise pas les pays visés."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/were-threads-ads-seen-and-by-people-ias-now-measures-both/"
-        }
-       ]
-      },
-      {
-       "titre": "Plus de 2 milliards d'heures de Shorts regardées chaque mois sur la télé",
-       "paras": [
-        "YouTube indique que les gens regardent plus de 2 milliards d'heures de Shorts par mois sur des téléviseurs. En octobre 2026, plus de 900 millions d'heures de balados ont aussi été regardées sur la télé, et les vues de contenu sportif au salon ont grimpé de plus de 50 % en un an. Selon Google, la télé connectée représente plus du tiers des revenus publicitaires de YouTube. L'article ne donne pas de chiffres pour le Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/youtube-shares-stats-on-connected-tv-usage-in-2026/885980/"
         }
        ]
       }
