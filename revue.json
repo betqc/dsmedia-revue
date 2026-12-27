@@ -1,6 +1,218 @@
 {
  "editions": [
   {
+   "id": "2026-12-27",
+   "jour": "Dimanche 27 décembre 2026",
+   "court": "Dim. 27 déc.",
+   "heure": "4 h 18",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Un Boxing Day plus tranquille malgré les heures prolongées",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Radio-Canada et La Presse canadienne ont couvert samedi un lendemain de Noël où plusieurs grands centres commerciaux ont gardé leurs heures habituelles malgré le projet pilote qui permet d'ouvrir dès 6 h. Des clients disent trouver de meilleurs rabais au Black Friday, et un expert de l'UQAM estime que les promotions à longueur d'année réduisent l'effet des soldes d'après Noël."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Pour un commerce local, une grosse vente une fois par année pèse moins lourd quand les clients voient des rabais toutes les semaines. Le commerçant peut regarder combien de promotions il a faites en 2026 et lesquelles ont vraiment amené du monde. Janvier est un bon moment pour décider d'en faire moins, mais mieux annoncées."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story où Seb, face à la caméra, résume en 30 secondes ce que les médias ont rapporté du Boxing Day et pose la question des promotions trop fréquentes."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Hier, plusieurs centres d'achats ont ouvert à 13 h comme d'habitude, même s'ils avaient le droit d'ouvrir à 6 h."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le sujet s'éteint dès aujourd'hui avec la fin des soldes, et les articles parlent des grandes chaînes, sans données sur les petits commerces du Québec."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote"
+        },
+        {
+         "nom": "Noovo Info (La Presse canadienne)",
+         "url": "https://www.noovo.info/nouvelles/economie/article/les-soldes-de-lapres-noel-perdraient-leur-popularite-chez-les-clients-canadiens/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Peu après la fin de la trêve de Noël négociée par les États-Unis, une frappe russe sur une centrale thermique de Kyiv a fait 1 mort et 13 blessés samedi et coupé l'eau dans une partie de la ville. Volodymyr Zelensky accuse la Russie d'avoir utilisé des missiles balistiques nord-coréens, une affirmation que l'article d'Al Jazeera ne confirme pas de façon indépendante. Il dit aussi que Moscou prépare une attaque massive avant la trêve du Nouvel An, prévue du 30 décembre au 1er janvier."
+        },
+        {
+         "etiquette": "Liban",
+         "texte": "Une frappe israélienne a tué samedi soir Bilal Abou Issa, chef militaire du Hezbollah, au sud de Beyrouth. C'est la première frappe aussi près de la capitale depuis le 14 juin. Le Hezbollah a levé dimanche matin le blocage des routes vers l'aéroport de Beyrouth pour permettre la tenue des funérailles."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Un navire commercial a été touché par un projectile au large de l'Arabie saoudite, avec un incendie sur le pont supérieur. L'Iran affirme que deux pétroliers entrés dans la zone interdite du détroit d'Ormuz ont heurté des mines et pris feu."
+        },
+        {
+         "etiquette": "Gaza",
+         "texte": "Des attaques israéliennes ont tué au moins 11 personnes samedi, dont un enfant de 12 ans à Jabalia, selon Al Jazeera. Depuis le cessez-le-feu d'octobre 2025, plus de 1800 personnes ont été tuées dans des attaques israéliennes, selon les chiffres cités."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+        },
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309651/hezbollah-mort-chef-militaire-frappe-israel"
+        }
+       ]
+      },
+      {
+       "titre": "La Serbie élit son président",
+       "paras": [
+        "Environ 6,4 millions d'électeurs serbes votent aujourd'hui pour élire un président pour cinq ans. Radomir Saicic, professeur de chimie de 65 ans appuyé par le mouvement étudiant, est le favori. Le parti d'Aleksandar Vucic, battu aux législatives d'octobre, ne présente aucun candidat. La campagne avait été suspendue après les explosions du 12 décembre dans une usine d'armement près de Belgrade, qui ont fait 20 morts."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Le Code d'épicerie du Canada a un an",
+       "paras": [
+        "Le Code d'épicerie du Canada, en vigueur depuis le 1er janvier 2026, est volontaire et encadre les relations entre fournisseurs et détaillants, sans viser une baisse des prix. Son bureau compte plus de 200 membres et dit avoir reçu une vingtaine de plaintes. Le Conseil de la transformation alimentaire du Québec y voit un progrès, mais rapporte encore des négociations difficiles pour les fournisseurs. Une révision est prévue après 18 mois."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2306091/canada-code-epiciers-premiere-annee"
+        }
+       ]
+      },
+      {
+       "titre": "Les voyages en avion vers les États-Unis restent sous le niveau de 2024",
+       "paras": [
+        "Selon Statistique Canada, les retours de voyages en avion depuis les États-Unis ont augmenté de 5,7 % en novembre par rapport à l'an dernier, mais restent 14,7 % sous novembre 2024. Air Canada a suspendu la liaison Montréal-New York (JFK) et ajouté Montréal-Cleveland et Montréal-Columbus. La baisse du nombre de vols, le prix du carburant et le taux de change font partie des raisons citées pour la hausse des tarifs."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2305526/baisse-vols-etat-unis-donald-trump"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Granule 777 déclenche un plan d'urgence au port de Saguenay",
+       "paras": [
+        "Des points de chaleur ont été détectés dans un dôme d'entreposage de granules de Granule 777 au port de Saguenay. Le porte-parole du port dit que de la fumée et des odeurs avaient été remarquées dès le 24 décembre, et un foyer de combustion a été trouvé samedi après-midi. L'entreprise retire les granules du dôme, voisin de celui qui avait explosé en décembre 2025, et le service de sécurité incendie de Saguenay surveille la situation."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309640/dome-granule-777-port-saguenay"
+        }
+       ]
+      },
+      {
+       "titre": "Les heures prolongées du lendemain de Noël reçoivent un accueil mitigé",
+       "paras": [
+        "Le projet pilote québécois permettait cette année d'ouvrir les magasins dès 6 h le 26 décembre, mais aucun grand centre commercial de la région de Montréal n'a ouvert à l'aube. Carrefour Laval et Place Versailles ont ouvert à 9 h, Royalmount et les Promenades Saint-Bruno à 10 h, et le Centre Eaton à 13 h. Selon le Conseil québécois du commerce de détail, de 60 à 70 % de ses membres sondés s'opposent au projet pilote, qui prend fin en mars 2027. Ailleurs au Canada, La Presse canadienne rapporte des rabais souvent limités à 30 % et un achalandage moins fort qu'avant dans certains centres."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote"
+        },
+        {
+         "nom": "Noovo Info (La Presse canadienne)",
+         "url": "https://www.noovo.info/nouvelles/economie/article/les-soldes-de-lapres-noel-perdraient-leur-popularite-chez-les-clients-canadiens/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Le Canadien bat les Maple Leafs en prolongation",
+       "paras": [
+        "Zachary Bolduc a donné la victoire 3 à 2 au Canadien en prolongation samedi soir au Centre Bell, sur une passe de Lane Hutson. Auston Matthews avait créé l'égalité avec deux minutes à faire, avec le patin, un but maintenu après révision au grand déplaisir de la foule. Le Canadien a obtenu au moins un point dans ses sept derniers matchs, mais Juraj Slafkovsky et Dylan Larkin ont quitté le match blessés, et Martin St-Louis serait surpris de les voir jouer dimanche contre Dallas."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/sports/2309647/bolduc-canadien-maple-leafs-dobes-larkin"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Google Analytics intègre les tendances de recherche de Google Trends",
+       "paras": [
+        "L'assistant Ask Advisor de Google Analytics affiche maintenant des données d'intérêt de recherche tirées de Google Trends. Ça permet de voir si une variation du trafic d'un site vient du site lui-même ou d'un changement dans le marché. On peut aussi lui demander quelles recherches montent dans son secteur depuis 30 jours. L'outil est en bêta pour les propriétés en anglais, et l'article ne précise pas s'il est offert au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/"
+        }
+       ]
+      },
+      {
+       "titre": "Les créateurs de taille moyenne voient leurs revenus fondre",
+       "paras": [
+        "Selon TechCrunch, qui reprend un reportage du magazine The Cut, les dépenses des marques en marketing d'influence augmenteraient, mais une part croissante va directement à Meta et TikTok. Les créateurs de 100 000 à 500 000 abonnés seraient les plus touchés, alors que les très grandes vedettes et les micro-influenceurs obtiennent encore des contrats. Une influenceuse beauté dit avoir deux fois plus de partenariats qu'en 2023 pour environ la moitié des revenus. L'article ne donne aucun chiffre sur le Canada."
+       ],
+       "sources": [
+        {
+         "nom": "TechCrunch",
+         "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-26",
    "jour": "Samedi 26 décembre 2026",
    "court": "Sam. 26 déc.",
@@ -1341,190 +1553,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-20",
-   "jour": "Dimanche 20 décembre 2026",
-   "court": "Dim. 20 déc.",
-   "heure": "4 h 17",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Le Boxing Day pourra commencer dès 6 h",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Narcity Québec a publié samedi que les commerces pourront ouvrir de 6 h à 21 h le 26 décembre, au lieu de 13 h, grâce à un projet pilote sur les heures d'ouverture. L'article est le seul trouvé sur le sujet ce matin, et aucune donnée de vues ou de partages n'est rapportée."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Chaque commerce choisit son horaire du 26 décembre : la SAQ reste à 13 h, Best Buy ouvre à 9 h. Un propriétaire qui ouvre plus tôt gagne à l'annoncer clairement et à mettre à jour ses heures spéciales sur sa fiche Google, pour que les clients qui cherchent « ouvert maintenant » le trouvent."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story de 30 secondes où Seb explique la nouvelle plage de 6 h à 21 h et montre où ajouter des heures spéciales dans la fiche Google."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Cette année, ton commerce a le droit d'ouvrir à 6 h le 26 décembre, et tes clients vont le chercher sur Google."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : une seule source, un sujet qui fait peu jaser pour l'instant, et le conseil (mettre ses heures à jour) se trouve en deux secondes."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/heures-ouverture-boxing-day-prolongees-quebec-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Les attaques russes ont fait 8 morts et au moins 42 blessés, dont quatre enfants, entre le 18 et le 19 décembre, selon les autorités régionales citées par le Kyiv Independent. La région de Donetsk compte à elle seule 4 morts et 15 blessés. Dans la nuit du 19 décembre, la Russie a lancé 3 missiles balistiques et 155 drones d'attaque, dont 126 ont été abattus, selon l'armée de l'air ukrainienne."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Les Gardiens de la révolution affirment que deux autres pétroliers ont explosé samedi après avoir heurté des mines, au nord de l'île omanaise d'Umm al-Ghanam et à l'est d'Ormuz. Ils disent surveiller de près les transferts de pétrole d'un navire à l'autre, une pratique qu'ils jugent non autorisée. Ces affirmations n'ont pas été vérifiées de façon indépendante, et Washington en a déjà contesté plusieurs. Le trafic vérifié par l'agence maritime britannique UKMTO reste environ 80 % sous le niveau d'avant-guerre."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Une frappe aérienne israélienne a tué une mère et sa fille adolescente samedi avant l'aube dans le camp de Maghazi, au centre de la bande de Gaza, selon Al Jazeera. L'âge de la fille varie selon les sources, 14 ou 15 ans. Israël continue ses frappes malgré le cessez-le-feu négocié par les États-Unis, en accusant le Hamas de se réarmer."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Les ventes au détail reculent de 1 % en octobre",
-       "paras": [
-        "Les ventes au détail au Canada ont baissé de 1,0 % en octobre, selon les données de Statistique Canada publiées vendredi et analysées par Desjardins. Le recul atteint 1,3 % en volume, puisque les prix ont augmenté. Les concessionnaires automobiles expliquent une grande partie de la baisse, avec un recul de 2,5 %. Au Québec, les ventes ont reculé de 0,9 %. L'estimation préliminaire de Statistique Canada pointe vers une baisse de 0,2 % en novembre."
-       ],
-       "sources": [
-        {
-         "nom": "Desjardins Études économiques",
-         "url": "https://www.desjardins.com/fr/epargne-placements/etudes-economiques/canada-ventes-detail-18-decembre-2026.html"
-        }
-       ]
-      },
-      {
-       "titre": "Les loyers affichés baissent, les loyers payés montent",
-       "paras": [
-        "Selon de nouvelles données de Statistique Canada pour le troisième trimestre, le loyer demandé pour un deux chambres vacant dans les régions métropolitaines du pays est de 2 130 $ par mois, en baisse de 4,1 % sur un an. Les locataires déjà en place paient en moyenne 1 710 $, une hausse de 5,6 %. L'écart s'explique par les baux signés à différentes époques et par la hausse de l'offre de logements neufs. L'article ne donne aucun chiffre propre à Montréal ou au Québec."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/economie/article/si-les-loyers-des-logements-vacants-sont-en-baisse-pourquoi-les-locataires-paient-ils-davantage/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Le Nordik Spa Village retire ses massothérapeutes masculins",
-       "paras": [
-        "Le Nordik Spa Village de Chelsea, en Outaouais, a cessé de faire appel à des massothérapeutes masculins, une mesure de précaution temporaire selon l'entreprise. La décision survient dans le contexte d'un recours collectif autorisé par un juge en octobre, qui vise au moins 36 massothérapeutes pour des agressions sexuelles alléguées entre 2007 et 2026. Selon des documents publics, 143 personnes se sont jointes au recours. Le spa a aussi ajouté des agents de sécurité et un formulaire de consentement."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/recours-collectif-le-nordik-spa-village-suspend-les-services-offerts-par-ses-massotherapeutes-masculins/"
-        }
-       ]
-      },
-      {
-       "titre": "Des municipalités contestent les factures du CN pour les passages à niveau",
-       "paras": [
-        "Des municipalités, dont Portneuf et Sainte-Thècle, dénoncent une entente qui les oblige à payer la moitié des coûts d'entretien et de réfection des passages à niveau du Canadien National sur leur territoire. Sainte-Thècle a reçu une facture de 33 000 $, ramenée à environ 8 200 $ après une subvention fédérale. Le ministre des Affaires municipales, Nicolas Girard, déplore le manque de prévisibilité du CN et dit avoir entrepris des démarches. Le CN répond que la plupart des passages ont été aménagés à la demande des municipalités."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308592/municipalites-canadien-national-train-quebec"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Les magasins pourront ouvrir à 6 h le lendemain de Noël",
-       "paras": [
-        "Comme le 26 décembre tombe un samedi, la loi aurait limité le magasinage à quatre heures, de 13 h à 17 h. Le ministère de l'Économie a confirmé dans un avis du 14 décembre que les commerces qui le veulent pourront ouvrir de 6 h à 21 h, en vertu d'un projet pilote en vigueur depuis le printemps. Le choix revient à chaque commerce : Best Buy ouvrira à 9 h, la SAQ à 13 h. Des conditions particulières s'appliquent aux épiceries et aux pharmacies."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/heures-ouverture-boxing-day-prolongees-quebec-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "LinkedIn retire les courriels de l'exportation des relations",
-       "paras": [
-        "À partir d'aujourd'hui, le 20 décembre, le fichier d'exportation des relations LinkedIn ne contient plus l'adresse courriel, l'entreprise actuelle ni le titre des personnes. Le fichier garde le nom, l'URL du profil et la date de connexion. LinkedIn présente le changement comme une meilleure protection de la vie privée. L'article ne précise pas les régions touchées."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/"
-        }
-       ]
-      },
-      {
-       "titre": "Meta dit que les achats ont coûté 13 % de moins pendant le Cyber 5",
-       "paras": [
-        "Selon des données internes publiées par Meta le 16 décembre, le coût médian par achat de ses publicités optimisées pour les achats a été 13 % plus bas du 26 au 30 novembre qu'en octobre, et 19 % plus bas le Cyber Monday. Le CPM médian a pourtant grimpé de 36 %, mais le taux de conversion médian a monté de 49 %. Les chiffres sont mondiaux et ne mentionnent pas le Canada. PPC Land note que Meta avait changé le 12 novembre la façon dont le pixel compte les achats, ce que la publication de Meta n'aborde pas."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/"
         }
        ]
       }
