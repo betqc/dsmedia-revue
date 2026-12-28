@@ -1,6 +1,234 @@
 {
  "editions": [
   {
+   "id": "2026-12-28",
+   "jour": "Lundi 28 décembre 2026",
+   "court": "Lun. 28 déc.",
+   "heure": "4 h 19",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "La première tempête de neige de la semaine",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Noovo Info rapporte que la neige commence aujourd'hui et s'intensifie dans la nuit de lundi à mardi, avec 10 à 20 cm dans plusieurs régions, dont la Montérégie et le Grand Montréal. C'est la semaine entre Noël et le jour de l'An, quand beaucoup de gens se déplacent et magasinent."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Un commerce local qui change ses heures ou annule des rendez-vous à cause de la tempête peut l'indiquer le jour même dans sa fiche Google et en story. Le client qui vérifie avant de prendre la route voit la bonne information au lieu de trouver la porte barrée. Ça évite au client un déplacement pour rien."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb montre, sur son téléphone, où on modifie les heures spéciales dans une fiche Google."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Si tu fermes plus tôt mardi à cause de la neige, ta fiche Google devrait le dire avant que ton client parte de chez lui."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : une tempête de 10 à 20 cm reste ordinaire en décembre au Québec, et la marche à suivre pour modifier ses heures se trouve en deux secondes dans ChatGPT ou dans l'aide de Google."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/nouvelles/environnement/article/de-fortes-chutes-de-neige-prevues-en-debut-de-semaine-dans-plusieurs-regions/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Des attaques russes ont tué au moins 13 personnes dimanche dans plusieurs régions, dont 4 à Donetsk et 4 à Kharkiv, et fait au moins 26 blessés à Krementchouk, selon les autorités locales citées par Al Jazeera. Volodymyr Zelensky affirme que la Russie a lancé plus de 1750 drones d'attaque et près de 1000 bombes guidées en une semaine. L'Ukraine dit avoir frappé une usine russe qui fabrique des composantes de missiles Iskander et Kinjal."
+        },
+        {
+         "etiquette": "Liban",
+         "texte": "Israël a frappé dimanche la vallée de la Bekaa en disant viser des installations du Hezbollah, alors que des sources de sécurité libanaises parlent de maisons civiles touchées. Dans la nuit de dimanche à lundi, trois explosions ont endommagé des immeubles et des voitures dans la banlieue sud de Beyrouth. Un député du Hezbollah les attribue à des réactions chimiques dans une usine de chaussures, et l'armée israélienne nie toute attaque sur Beyrouth lundi. Aucun mort n'est rapporté."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "L'Iran affirme que trois autres pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz. Téhéran annonce aussi une hausse de ses dépenses militaires, sans montant précisé. Ces affirmations n'ont pas été confirmées de façon indépendante dans les articles consultés."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+        },
+        {
+         "nom": "Al Jazeera (en direct)",
+         "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+        }
+       ]
+      },
+      {
+       "titre": "Les États-Unis frappent des installations militaires à La Havane",
+       "paras": [
+        "Donald Trump a annoncé cette nuit que l'armée américaine a mené une frappe contre Cuba pour éliminer son programme de drones et de missiles. Selon CBS News, l'opération a commencé vers 2 h, heure de l'Est, avec des chasseurs F-35 qui ont tiré de l'extérieur de l'espace aérien cubain sur quatre entrepôts du port de La Havane. Des responsables américains disaient que l'opération était limitée et qu'aucune autre frappe n'était prévue. Aucun bilan de victimes ni réaction officielle de Cuba n'étaient rapportés au moment d'écrire ces lignes. Dimanche, Ottawa avait appelé au respect du droit international face à une possible intervention américaine."
+       ],
+       "sources": [
+        {
+         "nom": "CBS News",
+         "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309698/cuba-alliance-caribeenne-mediation-diplomatique-intervention"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Postes Canada envisage de confier ses retraites à AON",
+       "paras": [
+        "Postes Canada étudie la possibilité de confier l'administration complète de son Centre du régime de retraite à AON, une multinationale d'origine américaine dont le siège social est aujourd'hui en Irlande. Une vingtaine de postes seraient touchés, mais la société dit que les employés seraient réaffectés et ne parle d'aucune mise à pied. Le changement pourrait entrer en vigueur dès février 2027, ce que Postes Canada ne confirme pas. Le syndicat dénonce le manque de consultation et réclame une justification économique détaillée. Postes Canada a perdu 1,57 G$ en 2025."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309579/retraite-postes-canada-changement"
+        }
+       ]
+      },
+      {
+       "titre": "Une année 2027 chargée pour les grands projets énergétiques",
+       "paras": [
+        "Plusieurs décisions sur des projets pétroliers et gaziers canadiens sont attendues en 2027. L'oléoduc Pacific Link, d'Edmonton au sud de Vancouver, est évalué entre 35,2 et 43,7 G$, mais sa construction à grande échelle ne commencerait pas avant 2028. L'agrandissement de Trans Mountain, à 3,97 G$, ferait passer la capacité à 1,19 million de barils par jour. Le projet de GNL Ksi Lisims, de 30 G$, pourrait démarrer ses travaux en 2027 s'il obtient une décision finale d'investissement. Aucun projet québécois n'est mentionné."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309706/secteur-energetique-projets-2027"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "De 10 à 20 cm de neige attendus dans plusieurs régions",
+       "paras": [
+        "La neige commence aujourd'hui et doit s'intensifier dans la nuit de lundi à mardi en Montérégie, dans le Grand Montréal, en Estrie, en Mauricie, au Centre-du-Québec, dans les Laurentides et dans la Capitale-Nationale. Les prévisions annoncent généralement de 10 à 20 cm, parfois mêlés de grésil, et une vingtaine de centimètres sur la Côte-Nord et au Saguenay–Lac-Saint-Jean. Des rafales de 70 à 80 km/h sont possibles le long du fleuve mardi. Environnement Canada signale que la trajectoire du système reste incertaine."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/nouvelles/environnement/article/de-fortes-chutes-de-neige-prevues-en-debut-de-semaine-dans-plusieurs-regions/"
+        }
+       ]
+      },
+      {
+       "titre": "Des résidents toujours isolés à Sainte-Brigitte-de-Laval",
+       "paras": [
+        "Une dizaine de résidents du rang Saint-Léon, à Sainte-Brigitte-de-Laval, sont coupés du reste de la municipalité depuis que la crue du jour de Noël a endommagé le pont Denis. Un ingénieur a jugé le pont trop dangereux pour la circulation. Comme c'est une structure privée, la Municipalité cherche encore à joindre son propriétaire, et elle travaille avec le ministère de la Sécurité intérieure pour définir les travaux. Aucun échéancier n'est annoncé, et les résidents aménagent un sentier de VTT en forêt pour sortir."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2309701/sainte-brigitte-inondation-pont"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Zachary Bolduc fait gagner le Canadien deux soirs de suite",
+       "paras": [
+        "Le Canadien a battu les Stars de Dallas 3 à 2 en prolongation dimanche soir au Centre Bell. Zachary Bolduc a marqué en prolongation, son deuxième but gagnant en deux soirs. Josh Anderson avait créé l'égalité en troisième période, son premier but en 13 matchs."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2309728/canadien-stars-dallas-victoire-prolongation"
+        }
+       ]
+      },
+      {
+       "titre": "Les Maple Leafs congédient Jim Hiller",
+       "paras": [
+        "Les Maple Leafs de Toronto ont congédié dimanche leur entraîneur-chef Jim Hiller, nommé en début de saison par le directeur général John Chayka. L'équipe affichait une fiche de 12-21-7. Gerard Gallant prend la relève par intérim."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2309727/maple-leafs-jim-hiller-entraineur-gerard-gallant"
+        }
+       ]
+      },
+      {
+       "titre": "Les plus grosses amendes du MAPAQ aux restos de Montréal en 2026",
+       "paras": [
+        "Narcity a recensé 19 restaurants de l'île de Montréal condamnés en 2026 à des amendes totales de 6000 $ à 24 800 $, d'après le registre public des condamnations du MAPAQ. La plus grosse, 24 800 $, vise un restaurant de Westmount, dont 22 000 $ pour avoir exploité sans permis valide. Les autres infractions touchent la présence d'animaux ou d'insectes, l'entretien des lieux et la température des aliments. Les condamnations peuvent porter sur des infractions de plus d'un an, déjà corrigées depuis."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/mapaq-amendes-restaurants-plus-grosses-montreal-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "L'outil de traduction de Google Ads ajoute le français du Canada",
+       "paras": [
+        "L'outil de traduction de campagnes par IA de Google Ads, en version bêta, passe de 10 à 32 langues cibles, dont le français du Canada et le français d'Europe. Le texte de départ doit toutefois être en anglais américain. L'outil fonctionne seulement pour les campagnes sur le Réseau de Recherche, et la mention d'un soutien à Performance Max a été retirée de la page d'aide en anglais. Le changement a été signalé le 23 décembre."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/"
+        }
+       ]
+      },
+      {
+       "titre": "Google Ads signale les adresses IP mal formatées dans les conversions hors ligne",
+       "paras": [
+        "Google Ads affiche maintenant une alerte « Fix IP Address Format » quand des téléversements de conversions hors ligne contiennent des adresses IP inutilisables, par exemple hachées, multiples dans un même champ ou remplacées par « N/A ». Seules les adresses IPv4 ou IPv6 non hachées sont acceptées. L'alerte apparaît dans le Gestionnaire de données et dans les diagnostics des conversions hors ligne. Google dit que des adresses fautives peuvent fausser l'attribution des ventes aux annonces. Aucune restriction de pays n'est indiquée, et la page d'aide en anglais du Canada décrivait déjà l'alerte le 27 décembre."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/scrambled-ip-addresses-now-set-off-an-alarm-in-google-ads/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-27",
    "jour": "Dimanche 27 décembre 2026",
    "court": "Dim. 27 déc.",
@@ -1333,226 +1561,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-21",
-   "jour": "Lundi 21 décembre 2026",
-   "court": "Lun. 21 déc.",
-   "heure": "4 h 17",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Le « lien en bio » ne nuit pas à la portée sur Instagram",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Adam Mosseri, le patron d'Instagram, a publié une nouvelle explication sur Threads à la fin de la semaine dernière pour nier encore une fois que l'expression « lien en bio » réduise la portée d'une publication. Social Media Today en a fait un article le 20 décembre; le sujet circule chez les créateurs, sans faire les manchettes au Québec."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Bien des propriétaires de PME évitent d'écrire « lien en bio » ou « solde » par peur d'être pénalisés. Selon Mosseri, ces mots ne changent rien; c'est un contenu trop promotionnel qui fait baisser l'engagement, et les partages pèsent lourd pour rejoindre de nouvelles personnes. Le message utile pour un commerçant est donc d'inviter clairement à cliquer, dans une publication que les gens ont envie d'envoyer à quelqu'un."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Un Reel de 30 secondes où Seb, face à la caméra, montre la capture de la déclaration de Mosseri et explique ce qui compte vraiment pour la portée."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Tu peux écrire « lien en bio » dans tes publications Instagram, le patron d'Instagram vient de le confirmer encore une fois."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : le sujet reste technique et ne fait pas jaser au Québec en ce moment, il fera une meilleure publication de conseil un jour plus tranquille."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "L'Ukraine a de nouveau attaqué le pont de Crimée avec des drones et des missiles, et la circulation ferroviaire y reste suspendue jusqu'à une inspection complète; Kiev dit avoir frappé l'arche et les voies, ce que l'AFP n'a pas pu vérifier. Les attaques russes ont fait 6 morts et 26 blessés au pays en une journée, surtout dans la région de Zaporijjia. Russes et Ukrainiens ont convenu de trois courtes trêves, du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier. Selon Volodymyr Zelensky, le Canada fournira 2,95 milliards d'euros pour soutenir le budget ukrainien de 2027; l'article ne précise pas s'il s'agit d'un prêt ou d'une subvention."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Un pétrolier et un vraquier ont été touchés par des projectiles dimanche dans le détroit d'Ormuz et ont pris feu, sans faire de blessés, selon l'agence britannique UKMTO. L'attaque n'a pas été revendiquée, mais l'Iran multiplie les frappes contre les navires qui n'empruntent pas ses routes autorisées. Le commandement américain dit avoir redirigé 174 navires commerciaux depuis le début de son blocus des ports iraniens."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Au moins quatre Palestiniens ont été tués dimanche, après une avancée de chars israéliens dans le sud-est de Deir el-Balah, où vivent de nombreux déplacés; samedi, au moins 11 personnes avaient été tuées. Selon Al Jazeera, une cinquantaine de personnes sont mortes en 10 jours, malgré le cessez-le-feu conclu en octobre 2025."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada (AFP)",
-         "url": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/"
-        },
-        {
-         "nom": "Kyiv Independent (aide canadienne)",
-         "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/"
-        },
-        {
-         "nom": "Al Jazeera (Golfe)",
-         "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-        },
-        {
-         "nom": "Al Jazeera (Gaza)",
-         "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La taxe sur l'essence baisse de 7 cents le litre au Québec",
-       "paras": [
-        "La réduction de 7 cents le litre de la taxe québécoise sur l'essence entre en vigueur ce lundi, pour un an. Annoncée dans la mise à jour économique du gouvernement St-Pierre Plamondon, la mesure coûtera 950 millions $ à l'État; Québec estime l'économie à 120 $ par année pour une berline et à 195 $ pour une camionnette. Pierre-Olivier Pineau, de HEC Montréal, croit que les détaillants garderont une partie de la baisse, alors qu'Yvan Cliche, du CERIUM, mise sur la concurrence pour qu'elle se rende aux automobilistes. La réduction fédérale de 10 cents de la taxe d'accise s'applique aussi jusqu'à la fin de janvier."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents"
-        },
-        {
-         "nom": "Radio-Canada (vidéo)",
-         "url": "https://ici.radio-canada.ca/videos/1-10840641/reduction-taxe-sur-essence-en-vigueur-a-partir-lundi"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Le SPVM teste un drone premier répondant",
-       "paras": [
-        "Le Service de police de la Ville de Montréal mène depuis le 11 décembre un projet-pilote d'un an avec un drone piloté à distance, qui pourra partir d'un poste de police peu après un appel prioritaire. L'appareil transmettra des images en direct aux répartiteurs et aux policiers pour évaluer la situation avant leur arrivée. Le SPVM précise que le drone n'est pas armé, qu'il ne servira ni à la surveillance générale ni à la reconnaissance faciale, et qu'il n'avait pas encore été déployé au moment de l'annonce."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/la-police-de-montreal-veut-utiliser-des-drones-lors-dappels-durgence/"
-        }
-       ]
-      },
-      {
-       "titre": "Victor Bonspille redevient grand chef à Kanesatake",
-       "paras": [
-        "Le camp de Victor Bonspille a remporté samedi l'élection du Conseil mohawk de Kanehsatà:ke, et Victor Bonspille reprend le poste de grand chef. Un peu plus de 200 des quelque 3 300 résidents ont voté, un des plus faibles taux depuis longtemps selon un candidat défait. Les deux principaux adversaires disent qu'ils ne contesteront pas les résultats, que Radio-Canada n'a pas pu vérifier de façon indépendante. Le scrutin survient après une période d'instabilité politique dans la communauté, marquée notamment par l'annulation d'une élection la veille du vote."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308693/kanesatake-bonspille-election-conseil-bande"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Dune 3 de Denis Villeneuve face au record d'Avengers",
-       "paras": [
-        "Le dernier volet de la série de Denis Villeneuve a récolté environ 78 millions $ US en Amérique du Nord lors de son premier week-end, et 103 millions $ US à l'international. Sorti le même jour, Avengers : docteur Doom a signé le meilleur départ de l'histoire avec 365 millions $ US. Dune 3 obtient toutefois de meilleures critiques, avec 77 % sur Rotten Tomatoes contre 40 % pour Avengers, et une note A- chez CinemaScore."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308701/film-dune-3-succes-public-premiere-semaine"
-        }
-       ]
-      },
-      {
-       "titre": "Les stations de ski ouvrent enfin",
-       "paras": [
-        "Après un début d'hiver retardé par des redoux, plus de 30 stations de ski étaient ouvertes au Québec dimanche, selon l'Association des stations de ski du Québec. Le Mont-Sainte-Anne et le Mont Sutton ont accueilli leurs premiers skieurs samedi, et Ski Saint-Bruno signale déjà beaucoup de visiteurs. La période avant les Fêtes représente seulement 5 % de l'achalandage des stations."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/plusieurs-stations-de-ski-sont-enfin-ouvertes-apres-une-arrivee-tardive-du-froid/"
-        }
-       ]
-      },
-      {
-       "titre": "Des paniers de Noël retrouvés dans un conteneur à Shawinigan",
-       "paras": [
-        "Un élève de l'École secondaire Val-Mauricie et sa mère ont découvert cinq boîtes de denrées et des jouets dans un conteneur à déchets à Shawinigan. Les dons venaient d'au moins quatre écoles primaires et d'une paroisse; une partie des aliments était encore bonne jusqu'en 2027. La mère et son fils ont remis une partie de la nourriture à l'organisme Travail de rue à Shawinigan, alors que les demandes de paniers dépassent les denrées disponibles dans la ville."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308578/paniers-noel-poubelle-shawinigan"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Instagram répète que « lien en bio » ne réduit pas la portée",
-       "paras": [
-        "Adam Mosseri, patron d'Instagram, a nié de nouveau sur Threads que les expressions « lien en bio », « solde » ou « algorithme » limitent la portée d'une publication. Il a toutefois rappelé qu'un contenu trop promotionnel peut faire baisser l'engagement. Selon lui, les mentions J'aime comptent davantage pour rejoindre les abonnés, et les partages un peu plus pour rejoindre un nouveau public."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
-        }
-       ]
-      },
-      {
-       "titre": "Threads veut donner plus de portée aux publications avec un lien",
-       "paras": [
-        "Threads dit mieux détecter les liens de faible qualité ou frauduleux, ce qui lui permet de donner plus de portée aux publications avec des liens jugés utiles. La probabilité qu'une personne ouvre un lien est maintenant prise en compte plus tôt dans le classement des publications. Les créateurs peuvent aussi lier un balado ou une infolettre Substack directement à leur profil. L'article ne précise pas de date de déploiement ni les pays visés, et rappelle que plusieurs pages Facebook sont limitées à deux publications avec lien par mois sans abonnement Meta One."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/"
-        }
-       ]
-      },
-      {
-       "titre": "YouTube permet de créer des effets pour les Shorts avec l'IA",
-       "paras": [
-        "Dans son application Effect Maker (effects.youtube.com), YouTube ajoute une option pour bâtir un effet visuel de Shorts en le décrivant à une IA conversationnelle, à partir de modèles de base. L'outil repose sur le modèle Nano Banana 2 de Google, et les effets créés peuvent servir au créateur comme aux autres utilisateurs de Shorts. Effect Maker est offert dans la plupart des régions, sauf pour ses fonctions d'IA dans l'Union européenne et au Royaume-Uni; l'article ne mentionne pas le Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
         }
        ]
       }
