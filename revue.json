@@ -1,6 +1,213 @@
 {
  "editions": [
   {
+   "id": "2026-12-30",
+   "jour": "Mercredi 30 décembre 2026",
+   "court": "Mer. 30 déc.",
+   "heure": "4 h 19",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le boycottage des alcools frappe les distilleries d'ici",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Noovo Info rapportait mardi soir que les exportations canadiennes d'alcool ont chuté de 64 % entre janvier et octobre 2026, depuis que les États-Unis bloquent l'alcool canadien. Le sujet circule dans les nouvelles économiques, sans signe qu'il soit devenu viral sur les réseaux sociaux."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Le reportage montre des PME québécoises, comme le groupe Geloso à Laval, qui vendaient surtout aux États-Unis et qui doivent maintenant réorganiser leur production. Pour un propriétaire d'ici, la leçon touche la dépendance à un seul marché ou à un seul gros client. Le marché local devient la base à solidifier, et ça passe par une présence régulière auprès de la clientèle de la région."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb, face à la caméra, résume le chiffre de 64 % et demande aux propriétaires quelle part de leurs ventes vient de leur région."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Les distilleries québécoises ont perdu presque les deux tiers de leurs exportations cette année, et ça dit quelque chose sur ta propre entreprise."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le sujet reste une nouvelle économique plutôt qu'une conversation qui fait jaser, et le lien avec une PME de services en Montérégie demande un détour."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/economie/guerre-commerciale/article/boycottage-des-alcools-americains-le-canada-le-grand-perdant/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "La Russie a frappé Kiev et d'autres villes avec des missiles balistiques et des drones dans la nuit de mardi à mercredi, quelques heures avant la trêve du Nouvel An. Le dernier bilan fait état d'un mort à Brovary et de cinq blessés, dont quatre dans un bâtiment de services sociaux à Kiev. Une panne a privé Kryvy Rih d'électricité et 223 mineurs sont restés coincés sous terre. La trêve doit commencer mercredi à 23 h 01, heure de Kiev, et durer jusqu'au 1er janvier. Donald Trump affirme aussi que l'Ukraine et la Russie échangeront 1 400 prisonniers de guerre d'ici la fin de décembre."
+        },
+        {
+         "etiquette": "Cuba",
+         "texte": "Le Conseil de sécurité de l'ONU a tenu une réunion d'urgence mardi sur les frappes américaines de lundi à Cuba. Le secrétaire général Antonio Guterres y voit une violation du droit international, la France et le Royaume-Uni ont pris leurs distances, et la séance s'est terminée sans mesure concrète. Donald Trump dit avoir envoyé Marco Rubio porter les conditions américaines à La Havane, mais l'ambassadeur cubain à l'ONU affirme qu'aucune discussion n'a eu lieu depuis l'attaque. À Ottawa, des voix demandent au gouvernement Carney de revoir sa coopération militaire avec Washington; Mark Carney s'est dit profondément préoccupé sans condamner les frappes."
+        },
+        {
+         "etiquette": "Golfe persique",
+         "texte": "Les Gardiens de la révolution iraniens disent que des pétroliers ont explosé et pris feu dans le détroit d'Ormuz; Al Jazeera rapporte des chiffres différents, deux ou six navires, selon les passages. Téhéran a aussi critiqué la mission navale de la Corée du Sud près du détroit. Au Yémen, les Houthis revendiquent des attaques contre des installations énergétiques saoudiennes, dont une station de pompage d'Aramco près de Yanbu, et appellent à évacuer sept ports saoudiens de la mer Rouge. Riyad n'a pas confirmé ces attaques et affirme avoir détruit des ateliers de missiles et de drones des Houthis."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310384/pression-ottawa-agir-apres-attaque-americaine-cuba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Les exportations canadiennes d'alcool ont fondu de 64 %",
+       "paras": [
+        "Les exportations canadiennes d'alcool ont chuté de 64 % entre janvier et octobre 2026, dont une baisse de 93 millions de dollars en octobre seulement. Les États-Unis interdisent l'alcool canadien depuis septembre, en réponse au retrait des produits américains des tablettes provinciales en mars 2025.",
+        "Le chercheur Sylvain Charlebois, de l'Université Dalhousie, estime la perte à au moins 1 milliard de dollars par année et à 5 000 à 6 000 emplois. Le groupe Geloso, à Laval, qui exporte plus de 80 % de sa production aux États-Unis, a supprimé des postes et déplacera une partie de sa production au sud de la frontière. Les contenants de plus de quatre litres échappent à l'interdiction."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/economie/guerre-commerciale/article/boycottage-des-alcools-americains-le-canada-le-grand-perdant/"
+        }
+       ]
+      },
+      {
+       "titre": "Un pirate copie du code des modèles d'IA de Google",
+       "paras": [
+        "Google a annoncé mardi qu'un pirate a copié du code de deux de ses modèles d'IA, Gemini 4 Hydrogen et Gemini 4 Carbon, les 24 et 25 décembre. L'intrus a profité d'une faille dans l'identifiant d'un employé pour entrer dans un espace de test isolé.",
+        "Google ne sait pas encore si les poids des modèles ont aussi été copiés et travaille avec le FBI pour identifier le pirate. L'entreprise dit n'avoir trouvé aucune modification des modèles ni aucun accès aux données des clients. L'action d'Alphabet a reculé de 1,6 % mardi à Wall Street."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310395/secrets-ia-google-copies-pirate-ampleur-inconnue"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Plus de 120 000 clients privés de courant pendant la tempête",
+       "paras": [
+        "La tempête de mardi a laissé de 9 à 17 cm de neige à Montréal, près de 30 cm en Mauricie et 25 cm dans Charlevoix et le Bas-Saint-Laurent, avec de 30 à 50 cm attendus au Saguenay et sur la Côte-Nord. Hydro-Québec comptait plus de 120 000 clients sans électricité en fin d'avant-midi, surtout en Mauricie, en Montérégie, en Chaudière-Appalaches, dans la Capitale-Nationale et au Centre-du-Québec.",
+        "L'autoroute 20 et la route 132 ont été fermées entre Lévis et Montmagny en après-midi à cause de la visibilité, et deux traversiers du fleuve ont été annulés. Le ministère des Transports a demandé d'éviter les déplacements, puisque les routes pouvaient se détériorer jusqu'à mercredi matin."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite"
+        }
+       ]
+      },
+      {
+       "titre": "Féminicide présumé en Haute-Yamaska",
+       "paras": [
+        "Une femme de 30 ans a été tuée par balle lundi à Saint-Joachim-de-Shefford. Son ex-conjoint, principal suspect, est mort à l'hôpital après une interception de la Sûreté du Québec; il aurait retourné l'arme contre lui. Il avait été libéré le 24 novembre, sous interdiction de posséder des armes, alors qu'il faisait face à des accusations d'agression sexuelle et de séquestration contre elle.",
+        "Le Bureau des enquêtes indépendantes examine l'intervention policière et dit que rien n'indique pour l'instant que les policiers ont tiré. Selon la Coalition féministe contre la violence envers les femmes, il s'agirait du 24e féminicide au Québec en 2026."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/patrouille/article/enlevement-et-meurtre-dune-femme-en-estrie-le-bei-enquete-sur-loperation-policiere/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Le Canada bat la Norvège 7 à 1 au Mondial junior",
+       "paras": [
+        "Le Canada a battu la Norvège 7 à 1 mardi à Edmonton, pour une troisième victoire en trois matchs au Championnat mondial junior. Le capitaine Cole Reschny a récolté un but et trois passes, et Caleb Desnoyers a marqué dans chacun des trois matchs.",
+        "Le gardien gatinois William Lacelle, ancien de l'Armada de Blainville-Boisbriand, a disputé son premier match avec Équipe Canada et a arrêté 12 des 13 tirs. Le Canada affronte la Tchéquie jeudi."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310363/mondial-hockey-junior-canada-norvege"
+        }
+       ]
+      },
+      {
+       "titre": "Loto-Québec a fait 134 millionnaires en 2026",
+       "paras": [
+        "Loto-Québec a confirmé 134 nouveaux millionnaires dans 16 régions en 2026, pour près de 1,9 milliard de dollars en lots remis depuis janvier. Le plus gros lot de l'année, 55 M$ au Lotto Max en septembre, est allé à un groupe de 49 personnes de la Montérégie. Narcity a compilé la liste des gagnants annoncés en date du 28 décembre."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/nouveaux-millionnaires-loto-quebec-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Le pixel de Meta au cœur d'une poursuite contre Delta",
+       "paras": [
+        "Un couple de la Floride a déposé le 22 décembre une demande d'action collective contre Delta Air Lines et deux fournisseurs technologiques. La plainte allègue qu'une recherche de vol sur Delta.com, faite avant tout consentement aux témoins, transmettait l'itinéraire et des identifiants au pixel de Meta, ainsi qu'à Adobe, Google, Amazon et Pinterest.",
+        "La plainte reproche aussi au bandeau de témoins de Delta de n'offrir qu'un bouton d'acceptation. Meta n'est pas visée par la poursuite, et aucun tribunal ne s'est encore prononcé; ce sont des allégations. La cause est devant la Cour fédérale du district sud de la Floride."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/search-a-delta-flight-and-meta-hears-about-it-lawsuit-says-does-the-fare/"
+        }
+       ]
+      },
+      {
+       "titre": "Un lecteur poursuit le magazine Maxim pour le partage de ses vidéos avec Facebook",
+       "paras": [
+        "Un résident de la Californie poursuit Maxim en vertu de la loi américaine sur la confidentialité des locations vidéo. Il allègue que le pixel de Meta installé sur maxim.com envoyait à Facebook le titre des vidéos qu'il regardait, l'adresse des pages et son identifiant Facebook.",
+        "La plainte a été déposée le 17 décembre en Californie et Maxim n'avait pas encore répondu au 29 décembre. Aucun groupe n'a été autorisé pour une action collective jusqu'ici. La cause relève du droit américain."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/a-maxim-reader-says-the-magazine-told-facebook-which-videos-he-watched/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-29",
    "jour": "Mardi 29 décembre 2026",
    "court": "Mar. 29 déc.",
@@ -1323,223 +1530,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-23",
-   "jour": "Mercredi 23 décembre 2026",
-   "court": "Mer. 23 déc.",
-   "heure": "4 h 21",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Les heures d'ouverture des Fêtes mêlent les clients",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Radio-Canada et Noovo Info ont chacun publié leur guide « ouvert ou fermé » pour Noël, et les deux ne disent pas la même chose pour le 26 décembre. Radio-Canada écrit que les commerces peuvent rester ouverts jusqu'à 21 h le 24 et rouvrir dès 6 h le 26, grâce à un projet pilote, alors que Noovo Info indique une réouverture à 13 h le 26."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Avec des règles qui viennent de changer, le client ne peut plus deviner l'horaire d'un commerce, et même les médias ne s'entendent pas. Le seul horaire qui compte pour lui, c'est celui que le commerce affiche lui-même sur sa fiche Google, sa page Facebook et sa porte. Un commerce qui écrit clairement ses heures du 24, du 25 et du 26 aujourd'hui évite les déplacements pour rien et les appels."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story ou un Reel de 30 secondes où Seb montre les deux guides qui se contredisent, puis la fiche Google d'un commerce avec ses heures spéciales des Fêtes déjà entrées."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Deux grands médias québécois donnent deux heures d'ouverture différentes pour le 26 décembre, alors tes clients vont se fier à ce que toi tu affiches."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "Vaut la peine aujourd'hui : c'est le dernier jour utile avant le 24, la confusion est confirmée par deux sources et le rappel touche tous les commerces locaux."
-        },
-        "Réponds « go actu » dans ta conversation DS Média et je bâtis la publication."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309123/ouvert-ferme-conges-de-noel-24-25-26-decembre-fetes"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/ouvert-ou-ferme-pendant-le-temps-des-fetes-2026/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "Une attaque russe sur Kyiv dans la nuit de mardi à mercredi a fait au moins 2 morts et 21 blessés, selon le service d'urgence et le maire Vitali Klitschko. Des immeubles ont pris feu, des pannes d'électricité, de chauffage et d'eau touchent plusieurs quartiers, et les ponts de la capitale ont été fermés un temps. À Zaporijjia, des frappes ont fait six morts et neuf blessés mardi soir (un autre titre parle de sept morts). L'attaque survient à la veille de la première de trois trêves des Fêtes négociées par Washington, prévue les 24 et 25 décembre. Volodymyr Zelensky a appelé Donald Trump pour obtenir plus de défense antiaérienne."
-        },
-        {
-         "etiquette": "Iran et Israël",
-         "texte": "Le nouveau premier ministre israélien Gadi Eisenkot a rencontré Donald Trump pour la première fois mardi, à Mar-a-Lago. Le président américain a dit n'avoir « pas de plan immédiat » pour une nouvelle offensive contre l'Iran. Selon la Maison-Blanche, les discussions portaient sur le nucléaire iranien et sur le plan de paix en 20 points pour Gaza."
-        },
-        {
-         "etiquette": "Cuba",
-         "texte": "Les États-Unis mènent des exercices militaires près de Cuba, dont certains près de la base de Guantanamo, selon leur commandement pour les Caraïbes. Le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur. Des élus démocrates s'opposent à toute opération militaire."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
-        },
-        {
-         "nom": "Radio-Canada (AFP)",
-         "url": "https://ici.radio-canada.ca/article/info/2309161/eisenkot-rencontre-trump-premier-echange-floride"
-        },
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309068/cuba-etats-unis-trump-armee"
-        }
-       ]
-      },
-      {
-       "titre": "Clint Eastwood meurt à 96 ans",
-       "paras": [
-        "L'acteur et réalisateur américain Clint Eastwood est mort mardi à 96 ans, de causes naturelles, à son ranch de Carmel, en Californie, a confirmé son agente. Révélé dans les années 1960 par la trilogie du dollar de Sergio Leone, puis par Dirty Harry, il a remporté les Oscars de la meilleure réalisation et du meilleur film pour Impitoyable et Million Dollar Baby. Juré n° 2, sorti en 2024, était son 41e long métrage comme réalisateur."
-       ],
-       "sources": [
-        {
-         "nom": "France 24",
-         "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans"
-        },
-        {
-         "nom": "Noovo Info (AFP)",
-         "url": "https://www.noovo.info/nouvelles/art-et-culture/article/clint-eastwood-nest-plus/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Bourse de Toronto finit à plat malgré le pétrole",
-       "paras": [
-        "Le S&P/TSX a terminé mardi presque inchangé, en baisse de 4,32 points, après avoir effacé ses gains du matin. Le pétrole a gagné 2,82 $ US pour atteindre 84,49 $ US le baril, ce qui a soutenu les producteurs d'énergie, alors que l'or a reculé. Bombardier a été parmi les plus fortes baisses après avoir réduit ses prévisions. Le dollar canadien a gagné 0,09 cent, à 69,71 cents US, et le Nasdaq a perdu 1,1 %."
-       ],
-       "sources": [
-        {
-         "nom": "Baystreet",
-         "url": "https://baystreet.ca/marketupdates/15642/TSX-Flat-at-Finish"
-        }
-       ]
-      },
-      {
-       "titre": "L'alcool américain reste hors des tablettes de l'Ontario",
-       "paras": [
-        "Le ministre ontarien des Finances, Peter Bethlenfalvy, a dit à CBC que l'alcool américain restera retiré des tablettes de la LCBO tant qu'aucun accord commercial ne sera signé avec Washington. De nouveaux tarifs américains de 50 % sur l'automobile sont prévus le 1er janvier, mais l'ambassadeur américain Pete Hoekstra a laissé entendre que l'échéance pourrait être reportée. Par ailleurs, les rédactions de La Presse canadienne ont désigné la guerre commerciale avec les États-Unis comme la nouvelle canadienne de 2026, pour une deuxième année de suite."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308813/ontario-lcbo-bethlenfalvy-guerre-commerciale"
-        },
-        {
-         "nom": "Radio-Canada (La Presse canadienne)",
-         "url": "https://ici.radio-canada.ca/article/info/2309012/tarifs-americains-nouvelle-canadienne-2026"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Bombardier réduit ses prévisions après le conflit de travail",
-       "paras": [
-        "Bombardier livrera de 5 à 7 % moins d'avions que les plus de 157 prévus pour 2026, et ses revenus seront de 3 à 4 % sous la cible de plus de 10 milliards $ US. Des perturbations avant la ratification de la nouvelle convention collective ont ralenti la production des Challenger à Dorval et à Saint-Laurent au quatrième trimestre. Les livraisons manquées sont reportées au premier trimestre de 2027, et les prévisions de bénéfice d'exploitation restent les mêmes. L'action a perdu environ 7,5 % mardi à la Bourse de Toronto."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309089/bombardier-prevision-baisse-conflit-travail"
-        },
-        {
-         "nom": "Baystreet",
-         "url": "https://baystreet.ca/marketupdates/15642/TSX-Flat-at-Finish"
-        }
-       ]
-      },
-      {
-       "titre": "Des paiements de carte de crédit invisibles dans AccèsD",
-       "paras": [
-        "Depuis mardi, des paiements de carte de crédit faits dans les derniers jours n'apparaissent plus dans AccèsD, à cause d'un problème technique chez Desjardins. La coopérative demande à ses membres de ne pas refaire ces paiements, pour éviter les doublons. Son porte-parole dit que les équipes travaillent à régler la situation au plus vite. Desjardins n'a pas précisé la cause, et le problème n'était pas réglé au moment de la publication de l'article mardi après-midi."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/technologie/article/paiements-par-carte-de-credit-desjardins-aux-prises-avec-un-probleme-technique/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "« Maîtres chez nous » sur les plaques d'immatriculation",
-       "paras": [
-        "Le premier ministre Paul St-Pierre Plamondon a dit à TV5 Monde qu'il aimerait remplacer « Je me souviens » par « Maîtres chez nous » sur les plaques. Son bureau a ensuite précisé qu'il s'agit d'un souhait, et la SAAQ dit n'avoir reçu aucune demande officielle; son contrat actuel de plaques court sur cinq ans. Le slogan remonte à la campagne libérale de Jean Lesage en 1962, associée à la nationalisation de l'électricité. La devise des plaques a changé pour la dernière fois en 1978. La nouvelle figurait en tête des plus lus du Soleil."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Meta lance une série de livres blancs sur l'IA en marketing",
-       "paras": [
-        "Meta a publié le premier texte d'une série intitulée « From Output to Outcome », sur l'effet de l'IA en marketing et de ses propres outils publicitaires. Le document présente l'IA comme un complément aux experts plutôt qu'un remplaçant. Il affirme que le temps gagné crée de la valeur seulement s'il sert à autre chose, par exemple servir de nouveaux clients, et que les résultats de l'IA doivent être vérifiés. L'article ne donne aucun chiffre et ne précise pas de restriction par pays pour ce document."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/"
-        }
-       ]
-      },
-      {
-       "titre": "Meta relie les agents Muse entre eux",
-       "paras": [
-        "Avec Muse Network, annoncé le 21 décembre, l'agent IA Muse d'un utilisateur peut travailler avec ceux des personnes à qui il fait confiance pour comparer des agendas, faire des suivis et planifier. Meta donne comme exemples des collègues qui préparent un calendrier de contenu, des suivis de clients ou un tableau d'inspiration de campagne, soumis à leur approbation. La fonction est offerte dans l'application Muse et directement dans WhatsApp, partout où Muse est offert. Meta ne précise pas si c'est le cas au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Meta",
-         "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
-        },
-        {
-         "nom": "TechCrunch",
-         "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
         }
        ]
       }
