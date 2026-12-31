@@ -1,6 +1,234 @@
 {
  "editions": [
   {
+   "id": "2026-12-31",
+   "jour": "Jeudi 31 décembre 2026",
+   "court": "Jeu. 31 déc.",
+   "heure": "4 h 19",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Les mèmes québécois de 2026 misaient sur le local",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Radio-Canada publie ce matin son bilan des mèmes de 2026, le jour même du Bye bye, qui doit revenir sur plusieurs de ces moments viraux (Paul Arcand au concert de Céline Dion, le Kraft Dinner, Angine de Poitrine). Selon le sémiologue Jean-Michel Berthiaume, les mèmes d'ici se sont tournés vers des références québécoises plutôt que vers l'actualité américaine. L'article ne donne aucun chiffre de vues."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Les contenus qui ont circulé au Québec cette année reposaient sur des références que seuls les gens d'ici comprennent. Pour une PME locale, une vidéo qui parle de sa ville, de son quartier ou d'une habitude bien québécoise crée plus de connexion qu'une tendance importée. C'est une piste à garder pour le calendrier de janvier."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story de 30 secondes où Seb, face à la caméra, montre que les mèmes les plus partagés de 2026 venaient d'ici et invite les entrepreneurs à miser sur leurs propres références locales en 2027."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "Les mèmes qui ont le plus circulé au Québec en 2026 parlaient de nous, pas des États-Unis."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : la leçon reste générale, l'article n'avance aucun chiffre de portée, et plusieurs des mèmes cités touchent des personnalités politiques, ce qui rend le sujet glissant pour une agence."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310282/annee-2026-memes-kraft-dinner-patrice-roy"
+        },
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/moments-marquants-bye-bye-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "Une deuxième trêve des Fêtes de 48 heures, négociée par Washington et surveillée par le commandement américain en Europe, a commencé mercredi à 23 h 01, heure de Kyiv, et doit durer jusqu'au 1er janvier au soir. Avant son entrée en vigueur, la Russie a lancé plus de 50 missiles et environ 350 drones selon Volodymyr Zelensky, et plus de 400 000 familles ont perdu l'électricité. Un gouverneur russe affirme qu'une frappe ukrainienne a fait 18 morts dans la région de Koursk. Les deux pays ont échangé 350 prisonniers chacun mercredi au Bélarus, et un deuxième groupe de 350 est attendu jeudi."
+        },
+        {
+         "etiquette": "Cuba",
+         "texte": "L'ambassade américaine à La Havane suggère maintenant aux Américains d'envisager de quitter l'île, deux jours après les frappes des États-Unis sur des sites militaro-industriels du port de La Havane. Le président Miguel Díaz-Canel rejette les accusations de Washington. Affaires mondiales Canada déconseille tout voyage à Cuba; 1 670 Canadiens y étaient inscrits mercredi, et aucun n'a été signalé comme touché."
+        },
+        {
+         "etiquette": "Iran et golfe Persique",
+         "texte": "Selon le New York Times et Axios, Donald Trump a discuté d'une nouvelle série de bombardements contre l'Iran avec ses principaux conseillers à Mar-a-Lago, sans avoir encore pris de décision. Les attaques contre les navires marchands se poursuivent dans le détroit d'Ormuz, où un vraquier a été touché par un drone lundi. Téhéran a confirmé avoir reçu il y a environ trois semaines une demande américaine de reprendre des négociations directes."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an"
+        },
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310559/etats-unis-suggerent-ressortissants-envisager-quitter-cuba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Ce qui change dans le portefeuille des Québécois au 1er janvier",
+       "paras": [
+        "Les tranches d'imposition du Québec seront indexées de 3,15 % et l'Allocation famille atteindra jusqu'à 3 165 $ par enfant. Le plafond annuel du CELI passe de 7 000 $ à 7 500 $. Le taux de cotisation à l'assurance-emploi au Québec baisse à 1,29 $ par tranche de 100 $ pour les employés, mais la cotisation maximale monte à 913,32 $. Radio-Canada rappelle aussi le retour graduel de la taxe d'accise fédérale sur l'essence, de 5 cents le 1er février puis de 5 cents le 1er avril, soit environ 11,50 cents le litre avec les taxes au Québec."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/nouvelles/societe/article/voici-10-changements-au-quebec-en-2027/"
+        }
+       ]
+      },
+      {
+       "titre": "Stellantis vend sa part d'une usine de batteries à Samsung SDI",
+       "paras": [
+        "Stellantis cède à Samsung SDI sa participation de 49 % dans StarPlus Energy, une usine de batteries en Indiana. Le prix n'a pas été divulgué; selon des médias, il tournerait autour de 812 millions de dollars américains. La transaction doit être approuvée par le département américain de l'Énergie. En février, Stellantis avait déjà vendu sa participation dans NextStar Energy, à Windsor, en Ontario, dans le même recul face aux véhicules électriques."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310438/stellantis-samsung-sdi-usine-batteries-indiana"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "Le tourisme québécois vise plus haut après une année record",
+       "paras": [
+        "Le Québec figure au palmarès Best in Travel 2027 de Lonely Planet, comme meilleur endroit en Amérique du Nord pour vivre une culture francophone. La présence américaine a augmenté de 8 % cette année, et pour la première fois, plus d'Américains sont venus au Canada que de Canadiens ne sont allés aux États-Unis. Tourisme Montréal prévoit une hausse de 4 à 5 % des visiteurs en 2027, et Québec accueillera les Jeux du Canada du 27 février au 14 mars."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://noovo.info/nouvelles/societe/article/apres-une-annee-record-le-milieu-touristique-vise-encore-plus-haut-pour-2027/"
+        }
+       ]
+      },
+      {
+       "titre": "Montréal lance son premier chargement de neige le 2 janvier",
+       "paras": [
+        "La Ville de Montréal commencera le 2 janvier à ramasser les 15 à 20 cm de neige tombés dans la nuit de lundi à mardi. Près de 3 000 personnes et 2 500 véhicules seront mobilisés dans tous les arrondissements. La Ville a choisi une approche progressive pour éviter des interdictions de stationnement généralisées pendant le Nouvel An, et certains arrondissements peuvent commencer plus tôt. Elle offre 8 223 places de stationnement de nuit, de 21 h à 7 h."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310532/premiere-operation-chargement-neige-2-janvier-montreal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Le Bye bye 2026 ce soir à 23 h",
+       "paras": [
+        "Le Bye bye 2026 sera diffusé ce soir à 23 h sur ICI Télé et ICI TOU.TV, avec une rediffusion le 1er janvier à 21 h 30. Narcity recense les moments qui risquent d'y passer, dont la vidéo virale de Paul Arcand au concert de Céline Dion à Paris, la danse de Justin Trudeau et Katy Perry dans une quincaillerie de Montréal, le « scandale de la demi-banane » et le Kraft Dinner de la mairesse de Montréal. Anne Dorval, Antoine Bertrand et Stéphane Rousseau font partie de la distribution."
+       ],
+       "sources": [
+        {
+         "nom": "Narcity Québec",
+         "url": "https://www.narcity.com/fr/moments-marquants-bye-bye-2026"
+        }
+       ]
+      },
+      {
+       "titre": "L'année 2026 en mèmes, selon Radio-Canada",
+       "paras": [
+        "Radio-Canada revient sur les mèmes qui ont marqué le Québec cette année, de la réaction de Patrice Roy à la chanson de la CAQ pour François Legault jusqu'à la poitrine de poulet en jean associée au groupe Angine de Poitrine. Le sémiologue Jean-Michel Berthiaume y voit un « web douillet » tourné vers les références locales. Les propos de la mairesse Soraya Martinez Ferrada sur le Kraft Dinner ont même mené à une manifestation et au site kdgate.ca."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310282/annee-2026-memes-kraft-dinner-patrice-roy"
+        }
+       ]
+      },
+      {
+       "titre": "Le Canada affronte la Tchéquie au Mondial junior",
+       "paras": [
+        "Le Canada et la Tchéquie, tous deux invaincus en trois matchs, s'affrontent ce soir à Edmonton pour le premier rang du groupe B. La Tchéquie a éliminé le Canada en quarts de finale en 2024 et en 2025, et l'a battu deux fois au dernier tournoi. Le gagnant affrontera la quatrième équipe du groupe A en quart de finale samedi."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/sports/2310537/canada-tchequie-revanche-mondial-hockey-junior"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Snap versera 350 M$ US et resserre la sécurité des ados",
+       "paras": [
+        "Snap, propriétaire de Snapchat, a conclu une entente de 350 millions de dollars américains avec 39 procureurs généraux américains qui l'accusaient d'avoir conçu l'application pour attirer les jeunes. L'entente prévoit la conservation des conversations des ados pendant sept jours par défaut, le floutage automatique des photos possiblement explicites et des outils parentaux de limite de temps. Elle doit être approuvée par un tribunal. Le Canada n'est pas visé par l'entente."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info",
+         "url": "https://noovo.info/nouvelles/technologie/article/snap-va-verser-350-m-us-et-renforcer-les-mesures-de-securite-pour-les-adolescents/"
+        }
+       ]
+      },
+      {
+       "titre": "Une boutique en ligne passe de 352 000 pages indexées par Google à une seule",
+       "paras": [
+        "PPC Land rapporte le cas d'un vendeur de pièces en ligne actif depuis plus de 20 ans dont presque toutes les pages ont disparu de l'index de Google. Le consultant Glenn Gabe soupçonne les systèmes antipourriel automatisés de Google, en raison des pages générées en série et du texte rédigé par l'IA ajouté à environ 200 000 d'entre elles; la cause exacte reste non confirmée. L'entreprise évalue ses pertes à 1,3 million de dollars depuis février et a réduit son personnel de 20 à 13. Ces retraits automatiques arrivent sans avis ni appel formel."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/google-listed-352-000-of-a-shops-pages-now-it-lists-one/"
+        }
+       ]
+      },
+      {
+       "titre": "Une poursuite vise le partage des pourboires YouTube achetés sur iPhone",
+       "paras": [
+        "Une poursuite déposée en Californie reproche à YouTube la façon dont il répartit les Super Chat, Super Stickers et Super Thanks achetés dans l'application iPhone. Selon la plainte, sur un pourboire de 1,99 $, Apple garde 60 cents, YouTube 42 cents et le créateur reçoit 98 cents. Sur un ordinateur, le créateur toucherait plutôt 1,39 $, selon le calcul de PPC Land. L'article ne mentionne pas le Canada."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/a-1-99-youtube-tip-on-an-iphone-pays-the-creator-98-cents-lawsuit-says/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-30",
    "jour": "Mercredi 30 décembre 2026",
    "court": "Mer. 30 déc.",
@@ -1302,234 +1530,6 @@
         {
          "nom": "PPC Land",
          "url": "https://ppc.land/google-post-admitting-ai-answers-cut-clicks-vanishes-as-hochul-vetoes-bills/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24",
-   "jour": "Jeudi 24 décembre 2026",
-   "court": "Jeu. 24 déc.",
-   "heure": "4 h 18",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Les achats en ligne des Fêtes ont grimpé quatre fois plus vite qu'en magasin",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Le rapport annuel de Visa sur le magasinage des Fêtes, repris le 23 décembre par La Presse Canadienne et Noovo Info, montre des achats en ligne en hausse de 10,7 % au Canada, contre 2,4 % en magasin. Il sort la veille de Noël, juste avant le Boxing Day."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Les magasins gardent quand même 86 % des dépenses des Fêtes selon Visa, mais la croissance se fait en ligne. Pour un commerce local, ça veut dire que la décision d'achat se prend souvent sur le téléphone avant de passer la porte. Des heures du 26 décembre à jour sur Google et Facebook, et une story qui montre les rabais en vrai, servent à capter ce client-là."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story de 30 secondes où Seb, face à la caméra, donne les deux chiffres de Visa et rappelle de mettre à jour ses heures du Boxing Day sur sa fiche Google."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Cette année, les achats en ligne des Fêtes ont monté quatre fois plus vite qu'en magasin, selon Visa."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : la nouvelle fait peu jaser sur les réseaux, le rapport ne donne aucun chiffre pour le Québec, et le conseil de mettre ses heures à jour se trouve facilement ailleurs."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/jour-de-paye/article/les-achats-en-ligne-pour-les-fetes-ont-augmente-de-10-en-2026-selon-visa/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "La première trêve de Noël de 48 heures a commencé mercredi à 23 h 01, heure de Kyiv, après une journée de frappes russes massives. Selon Radio-Canada, la Russie a tiré 36 missiles balistiques, 40 missiles de croisière et plus de 240 drones; les bilans varient de 12 à 15 morts selon les sources. Un drone a endommagé une installation diplomatique canadienne à Kyiv, sans faire de blessés, et la ministre Anita Anand a convoqué l'ambassadeur de Russie. Les États-Unis ont mis en place un mécanisme de surveillance de la trêve, piloté par leur commandement européen avec des représentants des renseignements ukrainiens et russes. Deux autres trêves sont prévues du 30 décembre au 1er janvier et du 5 au 7 janvier."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Les Gardiens de la révolution affirment que trois pétroliers ont subi des explosions et des incendies après avoir heurté des mines près du détroit d'Ormuz, et disent avoir abattu un drone américain MQ-9. Un autre pétrolier a été touché par un projectile au large d'Oman, selon l'agence maritime britannique UKMTO. En Irak, trois pétroliers ont été visés par des drones près de Bassora mercredi, et le pays n'a pas pu exporter de pétrole ce jour-là, selon un responsable de la sécurité. Personne n'a revendiqué ces attaques."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Un conseiller du Conseil de la paix, appuyé par Washington, affirme que la force internationale de stabilisation commencera à se déployer à Gaza à la mi-janvier et d'ici février. Le Maroc, le Kosovo et l'Albanie ont déjà des ententes, et le désarmement du Hamas reste la condition posée pour la reconstruction. Le Hamas accuse le Conseil d'adopter la position d'Israël. Selon Al Jazeera, au moins 60 Palestiniens ont été tués depuis l'entrée en fonction d'Eisenkot le 10 décembre."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone"
-        },
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
-        }
-       ]
-      },
-      {
-       "titre": "Washington et Pékin prolongent leur trêve commerciale jusqu'en juillet",
-       "paras": [
-        "Les États-Unis et la Chine prolongent jusqu'au 10 juillet 2027 la trêve sur leurs droits de douane réciproques, qui devait prendre fin le 10 janvier. Le secrétaire au Trésor Scott Bessent et le représentant au Commerce Jamieson Greer l'ont annoncé mercredi, et le ministère chinois du Commerce l'a confirmé jeudi. Selon Al Jazeera, l'entente actuelle a ramené les surtaxes américaines sur les produits chinois de 145 % à 30 %, et celles de la Chine de 125 % à 10 %. Pékin promet d'autres annonces sur la mise en œuvre."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "La Banque du Canada explique sa hausse de taux de décembre",
-       "paras": [
-        "Le résumé des délibérations de la Banque du Canada, publié mercredi, explique la hausse d'un quart de point du 9 décembre, qui a porté le taux directeur à 2,75 %. Le Conseil de direction juge que l'économie a été plus résiliente que prévu et craint que les entreprises refilent davantage leurs hausses de coûts aux consommateurs. La baisse d'environ 20 % du prix du pétrole depuis novembre et les menaces de tarifs américains pesaient dans l'autre sens. L'inflation est passée de 3,1 % en octobre à 2,4 % en novembre, un chiffre que les décideurs n'avaient pas en main. La plupart des économistes prévoient un statu quo le 27 janvier."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309324/banuqe-canada-taux-directeur-justification"
-        }
-       ]
-      },
-      {
-       "titre": "Les dépenses des Fêtes en hausse de 3,5 % au Canada, selon Visa",
-       "paras": [
-        "Selon le rapport annuel de Visa, qui couvre les sept semaines à partir du 1er novembre, les dépenses des Fêtes au Canada ont augmenté de 3,5 % sur un an, sans tenir compte de l'inflation. Les achats en ligne ont crû de 10,7 %, contre 2,4 % en magasin, et les magasins représentent encore 86 % des dépenses. La santé et les soins personnels forment la catégorie qui a le plus progressé, avec 12,7 %. Le rapport ne donne pas de chiffres pour le Québec."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/jour-de-paye/article/les-achats-en-ligne-pour-les-fetes-ont-augmente-de-10-en-2026-selon-visa/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Québec dit que la loi 21 interdit les ménorahs sur les édifices municipaux",
-       "paras": [
-        "Le cabinet de la ministre de la Justice et de la Laïcité, Marie-Claude Sarrazin, affirme que la loi 21 interdit d'installer une ménorah de Hanoukka sur un édifice municipal. Le ministre de la Culture, Pascal Bérubé, qualifie de son côté l'étoile au sommet des sapins de pratique culturelle historique. À Montréal-Ouest, le maire Jonathan Cha a voté contre la résolution pour garder la ménorah afin de respecter la loi, alors que Westmount, Hampstead et Côte-Saint-Luc gardent les leurs. Des juristes et le CIJA dénoncent une application à deux vitesses."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/la-loi-21-interdit-dinstaller-des-menorahs-sur-les-batiments-municipaux-dit-quebec/"
-        }
-       ]
-      },
-      {
-       "titre": "Entente de principe avec les ressources intermédiaires d'hébergement",
-       "paras": [
-        "Québec et l'Association des ressources intermédiaires d'hébergement du Québec (ARIHQ) ont conclu mercredi une entente de principe de quatre ans, de 2025 à 2029. Elle vise plus de 1 200 ressources qui hébergent plus de 20 000 personnes vulnérables, et remplace l'entente nationale échue le 31 mars 2025. Les membres de l'ARIHQ devront l'approuver en janvier, et les détails restent confidentiels d'ici là. Québec a maintenant des ententes avec 8 des 9 groupes de ressources intermédiaires et de type familial."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/travail/article/entente-de-principe-entre-quebec-et-larihq-pour-les-ressources-intermediaires/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "28 Tim Hortons du Québec mis à l'amende par le MAPAQ en 2026",
-       "paras": [
-        "Narcity a épluché le registre des condamnations du MAPAQ et recensé 28 restaurants Tim Hortons condamnés en 2026, avec des amendes de 500 $ à 6 000 $ par établissement. La plus forte touche un restaurant du chemin de la Savane, à Gatineau. Les infractions vont de locaux ou d'équipements malpropres à des aliments gardés à la mauvaise température, en passant par la présence d'insectes ou de rongeurs. Montréal compte 10 des restaurants visés. Certaines infractions remontent à 2024 ou 2025 et peuvent avoir été corrigées depuis."
-       ],
-       "sources": [
-        {
-         "nom": "Narcity Québec",
-         "url": "https://www.narcity.com/fr/restaurants-tim-hortons-amende-mapaq-insalubrite-permis-2026"
-        }
-       ]
-      },
-      {
-       "titre": "De fausses contraventions de la SAAQ circulent par texto",
-       "paras": [
-        "La SAAQ met la population en garde contre des textos qui réclament le paiement d'une infraction au Code de la sécurité routière. Les messages menacent de suspendre le permis, de bloquer l'immatriculation et d'envoyer le dossier en recouvrement. La SAAQ rappelle qu'elle ne réclame jamais de paiement d'infraction par texto et demande de supprimer le message sans cliquer sur le lien. Elle invite aussi à prévenir les proches plus vulnérables."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/societe/article/attention-aux-fausses-contraventions-par-texto-la-saaq-met-en-garde-la-population/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Google remplace les campagnes intelligentes par Performance Max",
-       "paras": [
-        "Les pages d'aide de Google Ads indiquent maintenant que les campagnes intelligentes (Smart) ont été remplacées par Performance Max, et dirigent les nouvelles campagnes vers ce format. Les campagnes intelligentes existantes peuvent encore être gérées, et Google n'a donné aucune date de fin. Selon PPC Land, les emplacements de la fiche d'entreprise Google et les images ne sont pas encore transférés lors d'une conversion. L'article ne précise pas de règle propre au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"
-        }
-       ]
-      },
-      {
-       "titre": "Meta devra se défendre devant les tribunaux sur les pubs frauduleuses",
-       "paras": [
-        "Le 21 décembre, une juge de la Cour supérieure du District de Columbia a rejeté la requête de Meta pour faire annuler la poursuite de la Consumer Federation of America. L'organisme accuse Meta d'avoir trompé les utilisateurs de Facebook sur ses efforts pour bloquer les publicités frauduleuses, tout en profitant de ces publicités. La juge a écarté la défense fondée sur l'article 230, en estimant qu'il s'agit des propres déclarations de Meta. La cause vise les résidents de Washington; l'article ne mentionne aucun effet au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"
-        }
-       ]
-      },
-      {
-       "titre": "Pinterest améliore la diffusion de ses publicités",
-       "paras": [
-        "Pinterest a revu son système de sélection des publicités, selon un billet de son blogue d'ingénierie résumé par Social Media Today. L'entreprise rapporte une hausse de 9 % du rendement des dépenses publicitaires aux États-Unis et une baisse de 8,7 % des publicités de magasinage masquées par les utilisateurs. L'article ne précise pas si les changements s'appliquent au Canada."
-       ],
-       "sources": [
-        {
-         "nom": "Social Media Today",
-         "url": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/"
         }
        ]
       }
