@@ -1,6 +1,219 @@
 {
  "editions": [
   {
+   "id": "2027-01-01",
+   "jour": "Vendredi 1er janvier 2027",
+   "court": "Ven. 1er janv.",
+   "heure": "4 h 20",
+   "rubriques": [
+    {
+     "nom": "L'angle du jour",
+     "items": [
+      {
+       "titre": "Le Bye Bye 2026 et le lendemain de veille",
+       "paras": [
+        {
+         "etiquette": "Pourquoi ça attire",
+         "texte": "Le Bye Bye 2026 a été diffusé hier soir à 23 h sur ICI Télé et ICI tou.tv, et Showbizz parle de près de 3 millions de téléspectateurs (chiffre approximatif, sans source de mesure précisée). Les critiques ont retenu notamment le sketch sur Céline Dion à Paris, la parodie du film Obsession et le pastiche de Bellefleur, et une rediffusion est prévue ce soir à 21 h 30."
+        },
+        {
+         "etiquette": "L'angle",
+         "texte": "Le lendemain d'un moment télé que presque tout le Québec a vu, un clin d'œil rejoint les clients sur un sujet qu'ils ont déjà en tête. Pour un commerce local, ça marche si le lien part de son propre métier ou de ses clients, sans reprendre d'extraits de l'émission, qui appartiennent à Radio-Canada."
+        },
+        {
+         "etiquette": "Le format",
+         "texte": "Une story où Seb, face à la caméra, demande aux abonnés quel sketch les a fait rire et lance un sondage."
+        },
+        {
+         "etiquette": "Première phrase",
+         "texte": "T'as vu le Bye Bye hier soir? Près de 3 millions de Québécois étaient devant leur télé, pis c'est de ça que tes clients jasent ce matin."
+        },
+        {
+         "etiquette": "Verdict",
+         "texte": "À passer : le lien avec un propriétaire d'entreprise reste mince, le conseil tient en une phrase et l'intérêt pour l'émission retombe d'ici deux ou trois jours."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Showbizz.net",
+         "url": "https://showbizz.net/tele/bye-bye-2026-un-succes-vif-et-proteine"
+        },
+        {
+         "nom": "Radio-Canada (en direct, Nouvel An 2027)",
+         "url": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027?publication=2310637"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Monde",
+     "items": [
+      {
+       "titre": "Les conflits en cours",
+       "paras": [
+        {
+         "etiquette": "Ukraine",
+         "texte": "La deuxième des trois trêves de 48 heures négociées par Washington est en vigueur depuis le 30 décembre à 23 h 01, heure de Kyiv, sous la surveillance du Commandement européen des États-Unis. Le Kyiv Independent rapporte qu'un enfant a été tué et deux personnes blessées à Kharkiv après le début de la trêve, et Moscou affirme qu'une attaque ukrainienne a fait 18 morts dans la région de Koursk. Le 31 décembre, l'Ukraine a récupéré 350 prisonniers de guerre en échange de 350 Russes; une dernière étape est prévue vers le 7 janvier, et une troisième trêve doit aller du 5 au 7 janvier. L'interdiction européenne des importations de gaz naturel liquéfié russe entre en vigueur aujourd'hui."
+        },
+        {
+         "etiquette": "Iran",
+         "texte": "Donald Trump a affirmé jeudi soir qu'aucune nouvelle attaque contre l'Iran n'était « imminente », alors que le New York Times, Axios et le Wall Street Journal rapportent qu'il envisage une nouvelle série de frappes. Téhéran promet une réponse immédiate à toute agression et doit accueillir cette semaine les ministres des Affaires étrangères de six pays de la région. Le Brent a bondi d'environ 6 % jeudi sur ces craintes."
+        },
+        {
+         "etiquette": "Cuba",
+         "texte": "Quatre jours après avoir ordonné des frappes sur Cuba, Donald Trump a demandé par mémo au secrétaire à la Justice d'appliquer une loi anticommuniste de 1954, le Communist Control Act, aux personnes et organisations liées au régime cubain. Selon Politico, la décision fait suite à la condamnation de l'attaque par les Socialistes démocrates d'Amérique. Il s'agit de la première intervention militaire américaine à Cuba depuis 1961."
+        }
+       ],
+       "sources": [
+        {
+         "nom": "Kyiv Independent",
+         "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
+        },
+        {
+         "nom": "Radio-Canada (AFP)",
+         "url": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent"
+        },
+        {
+         "nom": "Radio-Canada (AFP)",
+         "url": "https://ici.radio-canada.ca/article/info/2310736/trump-exhume-loi-anticommuniste-guerre-froide-frappe-cuba"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Économie",
+     "items": [
+      {
+       "titre": "Washington hausse à 35 % les droits sur les autos canadiennes",
+       "paras": [
+        "La Maison-Blanche a annoncé jeudi que les droits de douane sur les véhicules et pièces automobiles canadiens passeront de 25 % à 35 %, moins que le doublement évoqué par Donald Trump en août. La hausse entrera en vigueur une semaine après la publication d'un avis du département du Commerce; une source de Radio-Canada parle plutôt d'environ deux semaines. Pour les véhicules admissibles à l'ACEUM, le droit s'applique seulement à la valeur des composants non américains.",
+        "Les droits sur les armoires de cuisine et les meubles-lavabos doublent à 50 %, ceux sur les meubles rembourrés passent à 30 %, et un droit de 15 % sur le cuivre raffiné s'applique depuis le 1er janvier. Mark Carney juge les mesures injustifiées et contraires à l'ACEUM, et l'Association des fabricants de meubles du Québec demande une entente."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump"
+        },
+        {
+         "nom": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        }
+       ]
+      },
+      {
+       "titre": "Le pétrole termine 2026 en hausse de plus de 40 %",
+       "paras": [
+        "Le Brent a clôturé l'année à 90,33 $ US le baril, en hausse de 48,45 % sur un an, et le WTI à 80,87 $ US, en hausse de 40,84 %. La flambée a suivi les premières frappes américaines et israéliennes en Iran, le 28 février 2026, même si les cours restent bien sous leur sommet du printemps. L'Agence internationale de l'énergie prévoit un surplus de 2,5 millions de barils par jour en 2027."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310718/prix-petrole-plus-40-pour-cent-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Québec",
+     "items": [
+      {
+       "titre": "La pataterie Chez Gérard de Laval détruite par un incendie",
+       "paras": [
+        "Un incendie a détruit jeudi matin Chez Gérard, une pataterie ouverte depuis 1959 sur le boulevard Curé-Labelle, dans le quartier Fabreville. Selon le copropriétaire Dominic Auger, un transformateur a explosé vers 6 h et le feu a gagné le restaurant par l'entrée électrique. Personne n'a été blessé, le bâtiment est une perte totale, et l'établissement était fermé pour sa seule semaine de congé de l'année. Il est trop tôt pour dire s'il rouvrira."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada",
+         "url": "https://ici.radio-canada.ca/article/info/2310639/pataterie-chez-gerard-incendie-laval"
+        }
+       ]
+      },
+      {
+       "titre": "L'assurance-médicaments du Québec a 30 ans",
+       "paras": [
+        "Le régime public d'assurance-médicaments, le premier du genre au Canada, est entré en vigueur le 1er janvier 1997. Son coût pour l'État est passé de 700 M$ en 1997-1998 à 2,6 G$ en 2025-2026, et il couvre 1213 molécules contre 858 au départ, selon la RAMQ. L'ancien premier ministre Philippe Couillard et la Coalition Solidarité Santé jugent qu'il faut revoir la politique, le premier en gardant le modèle mixte public-privé, la seconde en faveur d'un régime entièrement public."
+       ],
+       "sources": [
+        {
+         "nom": "Noovo Info (La Presse Canadienne)",
+         "url": "https://www.noovo.info/fils-de-presse/article/assurance-medicaments-des-experts-jugent-necessaire-de-revoir-le-regime-quebecois/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Ça fait jaser au Québec",
+     "items": [
+      {
+       "titre": "Près de 3 millions de téléspectateurs pour le Bye Bye 2026",
+       "paras": [
+        "La 51e édition du Bye Bye a été diffusée hier à 23 h, suivie d'Infoman 2026. Showbizz parle de près de 3 millions de téléspectateurs et salue le sketch sur Céline Dion, campée par Marc Labrèche, la parodie d'Obsession et le pastiche de Bellefleur. Le même texte juge moins réussis l'ouverture sur les protéines et certains numéros après le décompte. L'émission est rediffusée ce soir à 21 h 30."
+       ],
+       "sources": [
+        {
+         "nom": "Showbizz.net",
+         "url": "https://showbizz.net/tele/bye-bye-2026-un-succes-vif-et-proteine"
+        },
+        {
+         "nom": "Radio-Canada (en direct, Nouvel An 2027)",
+         "url": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027?publication=2310637"
+        }
+       ]
+      },
+      {
+       "titre": "Le Canadien finit l'année par une victoire de 4 à 1 à Tampa",
+       "paras": [
+        "Le Canadien a battu le Lightning 4 à 1 jeudi à Tampa. David Reinbacher a marqué son premier but dans la LNH, Lane Hutson a compté en avantage numérique et Josh Anderson a inscrit son 10e but. Jacob Fowler a accordé un seul but, celui de Jake Guentzel, son 700e point en carrière. C'est une 12e victoire à l'étranger pour Montréal, deuxième total dans l'Est derrière la Caroline."
+       ],
+       "sources": [
+        {
+         "nom": "Radio-Canada Sports",
+         "url": "https://ici.radio-canada.ca/article/sports/2310707/canadien-montreal-hutson-caufield-lightning"
+        },
+        {
+         "nom": "Noovo Info",
+         "url": "https://www.noovo.info/nouvelles/sport/canadiens/article/le-ch-conclut-lannee-en-beaute-avec-une-victoire-de-4-1-contre-tampa/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nom": "Médias sociaux",
+     "items": [
+      {
+       "titre": "Brancher une IA à un compte publicitaire, c'est gratuit, mais l'usage se paie",
+       "paras": [
+        "PPC Land a comparé le 30 décembre le coût réel des connexions qui permettent à un assistant d'IA de lire et de gérer des comptes publicitaires chez Google, Meta, Amazon, X et Microsoft. Le branchement est généralement gratuit (Meta l'offre en bêta ouverte depuis avril 2026), mais le fournisseur d'IA facture chaque jeton lu et écrit. Selon un test du fournisseur Skai, une question simple consomme environ 143 000 jetons, soit de 0,14 $ US à 1,15 $ US par question selon le modèle. L'outil de Google Ads ne peut toujours pas modifier les budgets ni les enchères. L'article ne précise pas la disponibilité au Canada."
+       ],
+       "sources": [
+        {
+         "nom": "PPC Land",
+         "url": "https://ppc.land/connecting-ai-to-ad-accounts-is-free-the-meter-starts-after-that/"
+        }
+       ]
+      },
+      {
+       "titre": "Sur LinkedIn, les publications avec aperçu de lien rejoignent moins de monde",
+       "paras": [
+        "Buffer a comparé 3,1 millions de publications LinkedIn avec lien à autant de publications sans lien venant des mêmes comptes. Celles avec une carte d'aperçu ont obtenu 28 % moins d'impressions et un taux d'engagement 22 % plus bas. Mettre l'adresse dans le texte sans aperçu a donné de meilleurs résultats, et le lien en premier commentaire, les meilleurs. LinkedIn affirme qu'il ne pénalise pas volontairement les liens. L'article est paru le 21 décembre, pendant une semaine des Fêtes très tranquille du côté des plateformes."
+       ],
+       "sources": [
+        {
+         "nom": "Social Media Today",
+         "url": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-31",
    "jour": "Jeudi 31 décembre 2026",
    "court": "Jeu. 31 déc.",
@@ -1306,230 +1519,6 @@
         {
          "nom": "Social Media Today",
          "url": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2026-12-25",
-   "jour": "Vendredi 25 décembre 2026",
-   "court": "Ven. 25 déc.",
-   "heure": "4 h 18",
-   "rubriques": [
-    {
-     "nom": "L'angle du jour",
-     "items": [
-      {
-       "titre": "Des guichets à court de billets avant Noël",
-       "paras": [
-        {
-         "etiquette": "Pourquoi ça attire",
-         "texte": "Des clients de Desjardins et d'autres banques ont fait face à des limites de retrait et à des guichets vides cette semaine, après qu'Ottawa a recommandé de garder assez d'argent comptant pour 72 heures de dépenses essentielles. Radio-Canada et La Presse Canadienne en font une manchette le 24 décembre, et la Banque du Canada a dû préciser qu'il y a assez de billets pour tout le monde."
-        },
-        {
-         "etiquette": "L'angle",
-         "texte": "Un commerce local peut dire clairement à sa clientèle quels modes de paiement il accepte et ce qui se passe si le terminal ou le réseau tombe. Un client qui sait d'avance qu'il peut payer comptant, par virement ou plus tard revient sans stress. C'est aussi une occasion de vérifier qu'il y a un petit fonds de caisse prêt pour les journées achalandées de l'Après-Noël."
-        },
-        {
-         "etiquette": "Le format",
-         "texte": "Une story où Seb, devant le comptoir d'un client, montre en 20 secondes l'affiche des modes de paiement acceptés et explique quoi faire si le paiement par carte ne passe pas."
-        },
-        {
-         "etiquette": "Première phrase",
-         "texte": "Cette semaine, des guichets ont manqué de billets au Québec, et ton client se demande sûrement s'il peut payer chez toi si la carte ne passe pas."
-        },
-        {
-         "etiquette": "Verdict",
-         "texte": "À passer : c'est Noël, la plupart des commerces sont fermés aujourd'hui et le sujet touche surtout les banques; le conseil reste simple à trouver par soi-même. À reprendre seulement si une vraie panne des paiements frappe le Québec."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309491/banques-canadiennes-argent-comptant-retraits-cyberattaque"
-        },
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/nouvelles/economie/article/la-demande-dargent-comptant-est-superieure-a-la-normale-selon-la-banque-du-canada/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Monde",
-     "items": [
-      {
-       "titre": "Les conflits en cours",
-       "paras": [
-        {
-         "etiquette": "Ukraine",
-         "texte": "La trêve de Noël de 48 heures négociée par Washington est entrée en vigueur mercredi à 23 h 01, heure de Kyiv, et doit durer jusqu'à vendredi soir. Juste avant, la Russie a lancé 40 missiles de croisière, 36 missiles balistiques et 295 drones sur Kyiv et d'autres villes, selon Zelensky, endommageant quatre centrales qui alimentent la capitale. Depuis le début de la trêve, l'état-major ukrainien rapporte 101 assauts russes au sol, et Moscou accuse Kyiv d'avoir lancé 337 drones, ce qui n'a pas été vérifié. Les deux camps disent quand même que la trêve tient pour l'essentiel, et cinq pays européens souhaitent qu'elle soit prolongée au-delà des Fêtes."
-        },
-        {
-         "etiquette": "Golfe persique",
-         "texte": "Les Gardiens de la révolution affirment que deux pétroliers ont explosé et pris feu après avoir heurté des mines à l'est du détroit d'Ormuz. Selon AP, deux marins indiens sont portés disparus après une attaque contre le pétrolier MT Al Tarf au large d'Oman. Le ministre iranien des Affaires étrangères, Abbas Araghchi, dit que la réouverture du détroit dépend de la fin de l'« agression » américaine. Au Yémen, les houthis revendiquent trois attaques contre l'Arabie saoudite, dont une contre une raffinerie de Riyad, sans victimes rapportées."
-        },
-        {
-         "etiquette": "Gaza",
-         "texte": "Une frappe israélienne dans la nuit a tué un couple dans le sud de Gaza, selon l'hôpital Nasser; l'armée israélienne dit avoir visé un militant du Hamas. Le ministère de la Santé de Gaza compte au moins 60 Palestiniens tués depuis l'arrivée de Gadi Eisenkot au poste de premier ministre, au début du mois."
-        }
-       ],
-       "sources": [
-        {
-         "nom": "Kyiv Independent",
-         "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
-        },
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
-        },
-        {
-         "nom": "Noovo Info (AP)",
-         "url": "https://www.noovo.info/fils-de-presse/article/les-conflits-continuent-au-moyen-orient-pour-la-veille-de-noel/"
-        }
-       ]
-      },
-      {
-       "titre": "Au moins 115 morts dans des inondations à Kinshasa",
-       "paras": [
-        "Des pluies torrentielles ont fait déborder la rivière Ndjili et un de ses affluents dans la capitale de la République démocratique du Congo, de lundi à jeudi. Les autorités locales comptent au moins 115 morts, 12 disparus et 5 600 ménages touchés. Le gouverneur Daniel Bumba attribue les décès à des murs effondrés, à des glissements de terrain et aux débordements des rivières. Le service météo national prévoit de fortes pluies jusqu'en février au moins."
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Économie",
-     "items": [
-      {
-       "titre": "Des succursales bancaires ont manqué de billets cette semaine",
-       "paras": [
-        "Des clients de banques canadiennes, dont Desjardins, ont fait face à des limites de retrait et, dans de rares cas, à des guichets temporairement vides; certains guichets de Desjardins au Québec étaient hors service dimanche et lundi soir, avant un retour à la normale mardi matin. La demande a grimpé après qu'Ottawa a recommandé, à la suite d'une vague de cyberattaques, de garder assez d'argent comptant pour 72 heures de dépenses essentielles. La Banque du Canada dit que la demande dépasse le niveau habituel des Fêtes, mais qu'elle a les réserves nécessaires pour y répondre. Un expert de l'Université de Waterloo rappelle qu'un manque de liquidités temporaire n'a rien à voir avec l'insolvabilité, dont il ne voit aucun signe."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309491/banques-canadiennes-argent-comptant-retraits-cyberattaque"
-        },
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/nouvelles/economie/article/la-demande-dargent-comptant-est-superieure-a-la-normale-selon-la-banque-du-canada/"
-        }
-       ]
-      },
-      {
-       "titre": "Washington maintient l'interdiction des puces Nvidia vers la Chine",
-       "paras": [
-        "Le Congrès américain a adopté à l'unanimité l'Export Controls Modernization Act, qui maintient pour au moins 18 mois l'interdiction d'exporter vers la Chine les puces Blackwell de Nvidia et les processeurs de puissance semblable. Donald Trump a dit qu'il signerait la loi dès qu'elle arrivera sur son bureau. Pékin promet des contre-mesures, quelques jours après la prolongation de la trêve commerciale entre les deux pays jusqu'au 10 juillet."
-       ],
-       "sources": [
-        {
-         "nom": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Québec",
-     "items": [
-      {
-       "titre": "Des dizaines de milliers de foyers sans courant la veille de Noël",
-       "paras": [
-        "Les vents ont privé d'électricité environ 59 600 clients d'Hydro-Québec vers midi le 24 décembre, et encore 31 900 vers 21 h. La Montérégie était la plus touchée en soirée, avec 12 778 clients dans le noir, suivie de l'Estrie, du Bas-Saint-Laurent et de Chaudière-Appalaches. Hydro-Québec attribue les pannes au vent et à la végétation qui touche le réseau. Selon Noovo Info, la pluie forte et les rafales de 60 à 70 km/h, jusqu'à 100 km/h sur la côte nord de la Gaspésie, ont balayé la province."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309517/pannes-courant-reveillon-quebec"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/environnement/article/mauvaise-meteo-des-milliers-de-foyers-sans-electricite-a-la-veille-de-noel/"
-        }
-       ]
-      },
-      {
-       "titre": "Airbnb poursuivi pour 22 M$ après l'incendie du Vieux-Montréal",
-       "paras": [
-        "Le propriétaire de l'immeuble de la place d'Youville, ravagé par un incendie qui a fait sept morts en mars 2023, poursuit Airbnb et un de ses locataires pour plus de 22 millions de dollars devant la Cour supérieure. Il reproche à la plateforme de ne pas avoir vérifié l'identité des locataires ni le but de leur séjour, alors que la location de courte durée était interdite dans ce secteur. Le propriétaire fait lui-même face à sept chefs d'homicide involontaire; aucune des allégations n'a été prouvée en cour. Airbnb n'a pas répondu aux demandes des médias."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309536/airbnb-poursuite-incendie-vieux-montreal"
-        },
-        {
-         "nom": "Noovo Info",
-         "url": "https://www.noovo.info/nouvelles/justice/article/incendie-mortel-dans-le-vieux-port-de-montreal-airbnb-poursuivit-pour-22-m/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Ça fait jaser au Québec",
-     "items": [
-      {
-       "titre": "Pas de miracle de Noël pour les skieurs",
-       "paras": [
-        "Seule une poignée des 72 stations de ski du Québec étaient ouvertes le 24 décembre, faute de neige et de froid, et la pluie a forcé la fermeture du mont Saint-Bruno. Mont-Tremblant offrait environ le quart de ses pistes et le Sommet Saint-Sauveur était fermé pour la journée. Plusieurs stations attendent des nuits plus froides pour fabriquer de la neige et rouvrir le 26 décembre. L'Association des stations de ski du Québec dit ne pas s'inquiéter pour l'instant, avec plus de 300 000 abonnements de saison vendus, comme l'an dernier."
-       ],
-       "sources": [
-        {
-         "nom": "Radio-Canada",
-         "url": "https://ici.radio-canada.ca/article/info/2309445/station-ski-fermetures-noel-quebec"
-        }
-       ]
-      },
-      {
-       "titre": "Le père Noël a reçu son autorisation d'entrer au Canada",
-       "paras": [
-        "Comme chaque année, le ministre des Transports, Steven MacKinnon, a autorisé le père Noël à entrer dans l'espace aérien canadien dans une courte vidéo. Cette fois, Rudolph avait avalé la clé du hangar du traîneau, et le ministre a dû livrer une clé de rechange au pôle Nord en avion, en train, en auto et en traversier. Selon le système de suivi du NORAD, le père Noël est entré dans le ciel canadien vers 21 h, au-dessus des Maritimes."
-       ],
-       "sources": [
-        {
-         "nom": "Noovo Info (La Presse Canadienne)",
-         "url": "https://www.noovo.info/nouvelles/societe/article/le-pere-noel-recoit-lautorisation-dentrer-dans-lespace-aerien-canadien/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "nom": "Médias sociaux",
-     "items": [
-      {
-       "titre": "Google teste des publicités dans ses réponses générées par l'IA",
-       "paras": [
-        "Selon des documents rapportés par le Wall Street Journal, Google teste l'ajout de publicités dans AI Overviews et AI Mode, avec de nouveaux formats texte et des carrousels de produits. Le projet interne, appelé « Intentional Discovery », vise les gens qui cherchent un conseil avant de choisir une marque, avec une section « Commandité » et une explication rédigée par Gemini. Les pays visés par le test ne sont pas précisés, et l'article ne mentionne pas le Canada. Par ailleurs, Google interdira en janvier 2027 aux agents IA de se connecter à Display & Video 360 et à d'autres plateformes publicitaires, mais pas à Google Ads."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/"
-        }
-       ]
-      },
-      {
-       "titre": "Un billet de Google reconnaissait que l'IA réduit les clics vers les sites",
-       "paras": [
-        "Un billet du blogue Google Cloud affirmait que beaucoup moins de gens cliquent pour voir la source quand une IA résume les pages, et que l'entente « exploration contre trafic » avec les sites était en train de se briser. Ce constat contredisait la position publique de Google, qui disait les clics stables avec AI Overviews. Google a retiré le billet après qu'il a été relevé par Search Engine Roundtable, sans donner de raison. John Mueller, de Google, a aussi indiqué que plus de 60 % des visites sur certains de ses sites arrivent sans source identifiable."
-       ],
-       "sources": [
-        {
-         "nom": "PPC Land",
-         "url": "https://ppc.land/google-post-admitting-ai-answers-cut-clicks-vanishes-as-hochul-vetoes-bills/"
         }
        ]
       }
